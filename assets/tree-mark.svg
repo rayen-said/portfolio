@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="3D Kinetic Architectural Portfolio Tree Emblem">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#06070A" stroke="#2D333B" stroke-width="1.5"/>
+
+  <!-- Gunmetal pedestal & faceted trunk -->
+  <polygon points="22,54 42,54 38,50 26,50" fill="#161920" stroke="#2D333B" stroke-width="1"/>
+  <polygon points="28,50 32,14 36,50" fill="#262C36" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+
+  <!-- 4 Thematic Faceted Branches -->
+  <polygon points="31,28 14,16 17,21 30,32" fill="#38BDF8" fill-opacity="0.72" stroke="#7DD3FC" stroke-width="0.9"/>
+  <polygon points="33,28 50,16 47,21 34,32" fill="#00629B" stroke="#F5A623" stroke-width="0.9"/>
+  <polygon points="31,37 14,48 18,49 30,41" fill="#D4AF37" stroke="#F3E5AB" stroke-width="0.9"/>
+  <polygon points="33,37 50,48 46,49 34,41" fill="#DC0000" stroke="#FF6B6B" stroke-width="0.9"/>
+
+  <!-- 4 Corner Diamond Nodes -->
+  <rect x="11" y="13" width="6" height="6" rx="1" transform="rotate(45 14 16)" fill="#38BDF8"/>
+  <rect x="47" y="13" width="6" height="6" rx="1" transform="rotate(45 50 16)" fill="#F5A623"/>
+  <rect x="11" y="45" width="6" height="6" rx="1" transform="rotate(45 14 48)" fill="#D4AF37"/>
+  <rect x="47" y="45" width="6" height="6" rx="1" transform="rotate(45 50 48)" fill="#DC0000"/>
+</svg>

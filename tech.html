@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en" class="page-tech">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects & Technical Architecture — Embedded telemetry meshes, distributed full-stack platforms, AIoT systems, and WebAssembly engines.">
+  <title>01 // Projects & Tech — Mohamed Rayen Said</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tree-mark.svg">
+
+  <!-- Typography (with resilient local system font fallbacks in shared.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Clean Modular Pure-CSS Architecture (0% JavaScript) -->
+  <link rel="stylesheet" href="styles/shared.css">
+  <link rel="stylesheet" href="styles/universes.css">
+</head>
+<body class="universe-page universe-tech">
+  <!-- Universe 1 Backdrop: Floating Glowing Programming Language & Framework SVGs -->
+  <div class="universe-backdrop" id="backdrop-tech" aria-hidden="true">
+    <!-- 1. C / C++ -->
+    <div class="drift-icon" data-logo="cpp" style="--x: 6%; --y: 15%; --size: 86px; --alpha: 0.16; --icon-color: #58A6FF; --icon-glow: rgba(88,166,255,0.45); --dur: 18s; --delay: -1s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+        <polygon points="32,6 54,19 54,45 32,58 10,45 10,19"/>
+        <path d="M34 23 A10 10 0 1 0 34 41" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M38 32 H46 M42 28 V36 M48 32 H54 M51 29 V35" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <!-- 2. Python -->
+    <div class="drift-icon drift-icon--deep" data-logo="python" style="--x: 84%; --y: 14%; --size: 84px; --alpha: 0.14; --icon-color: #FFD43B; --icon-glow: rgba(55,118,171,0.5); --dur: 21s; --delay: -5s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 22 V15 C22 11 26 9 32 9 C38 9 42 11 42 15 V26 C42 29 39 31 35 31 H25 C20 31 16 34 16 39 V45 C16 49 19 52 24 52" stroke="#58A6FF"/>
+        <path d="M42 42 V49 C42 53 38 55 32 55 C26 55 22 53 22 49 V38 C22 35 25 33 29 33 H39 C44 33 48 30 48 25 V19 C48 15 45 12 40 12"/>
+        <circle cx="28" cy="15" r="1.8" fill="#58A6FF" stroke="none"/>
+        <circle cx="36" cy="49" r="1.8" fill="currentColor" stroke="none"/>
+      </svg>
+    </div>
+    <!-- 3. Java -->
+    <div class="drift-icon drift-icon--deep" data-logo="java" style="--x: 14%; --y: 74%; --size: 82px; --alpha: 0.12; --icon-color: #F89820; --icon-glow: rgba(248,152,32,0.45); --dur: 22s; --delay: -8s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M26 12 C22 17 30 20 26 25 M35 10 C31 16 40 19 35 25"/>
+        <path d="M18 30 H44 V42 C44 48 39 52 31 52 C23 52 18 48 18 42 Z"/>
+        <path d="M44 33 H49 C52 33 54 35 54 38 C54 41 52 43 49 43 H44"/>
+        <path d="M15 56 H47" stroke="#58A6FF"/>
+      </svg>
+    </div>
+    <!-- 4. TypeScript / JS -->
+    <div class="drift-icon" data-logo="ts" style="--x: 78%; --y: 70%; --size: 80px; --alpha: 0.16; --icon-color: #3178C6; --icon-glow: rgba(49,120,198,0.55); --dur: 19s; --delay: -3s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+        <rect x="10" y="10" width="44" height="44" rx="6"/>
+        <path d="M19 29 H33 M26 29 V46 M46 31 C44 29 38 29 38 33 C38 37 46 37 46 42 C46 46 40 47 37 44" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <!-- 5. Go -->
+    <div class="drift-icon drift-icon--deep" data-logo="go" style="--x: 47%; --y: 12%; --size: 92px; --alpha: 0.12; --icon-color: #00ADD8; --icon-glow: rgba(0,173,216,0.45); --dur: 24s; --delay: -11s;">
+      <svg viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M8 18 H20 M5 24 H18 M10 30 H21"/>
+        <path d="M42 18 C39 14 31 14 29 22 C27 30 33 34 39 33 C43 32 45 29 45 25 H38"/>
+        <ellipse cx="60" cy="24" rx="10" ry="10"/>
+      </svg>
+    </div>
+    <!-- 6. React -->
+    <div class="drift-icon" data-logo="react" style="--x: 88%; --y: 44%; --size: 88px; --alpha: 0.16; --icon-color: #61DAFB; --icon-glow: rgba(97,218,251,0.5); --dur: 17s; --delay: -6s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="32" cy="32" r="4" fill="currentColor" stroke="none"/>
+        <ellipse cx="32" cy="32" rx="24" ry="9.5"/>
+        <ellipse cx="32" cy="32" rx="24" ry="9.5" transform="rotate(60 32 32)"/>
+        <ellipse cx="32" cy="32" rx="24" ry="9.5" transform="rotate(120 32 32)"/>
+      </svg>
+    </div>
+    <!-- 7. Flutter -->
+    <div class="drift-icon drift-icon--deep" data-logo="flutter" style="--x: 8%; --y: 44%; --size: 76px; --alpha: 0.13; --icon-color: #38BDF8; --icon-glow: rgba(56,189,248,0.48); --dur: 20s; --delay: -9s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+        <polygon points="36,8 14,30 21,37 50,8"/>
+        <polygon points="36,30 24,42 36,54 49,54 37,42 49,30"/>
+      </svg>
+    </div>
+    <!-- 8. Git -->
+    <div class="drift-icon" data-logo="git" style="--x: 49%; --y: 82%; --size: 74px; --alpha: 0.15; --icon-color: #F05032; --icon-glow: rgba(240,80,50,0.48); --dur: 19s; --delay: -2s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="14" y="14" width="36" height="36" rx="5" transform="rotate(45 32 32)"/>
+        <path d="M24 20 L32 28 V42 M32 28 L41 37"/>
+        <circle cx="32" cy="28" r="3" fill="currentColor"/>
+        <circle cx="32" cy="42" r="3" fill="currentColor"/>
+        <circle cx="41" cy="37" r="3" fill="currentColor"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="branch-fragment" id="fragment-tech" aria-hidden="true">
+    <svg class="fragment-tendrils" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <path class="tendril-main" vector-effect="non-scaling-stroke" stroke-width="2.6"
+            d="M720 880 C710 660 640 500 420 380 C280 305 150 245 40 170 M720 880 C735 640 820 480 1040 360 C1190 280 1320 220 1420 155"/>
+      <path class="tendril-fine" vector-effect="non-scaling-stroke" stroke-width="1.3"
+            d="M520 430 C390 480 240 550 90 660 M920 420 C1060 475 1210 545 1360 665 M720 520 C620 400 560 280 510 140 M720 520 C820 400 880 280 930 140"/>
+      <circle class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" cx="420" cy="380" r="6"/>
+      <circle class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" cx="1040" cy="360" r="6"/>
+      <circle class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" cx="250" cy="545" r="5"/>
+      <circle class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" cx="1195" cy="540" r="5"/>
+    </svg>
+  </div>
+
+  <!-- ======================================================================
+       WORKSPACE 01: TECH & PROJECTS (#panel-tech — Terminal Dark Mode)
+       ====================================================================== -->
+  <main class="branch-panel" id="panel-tech" aria-labelledby="heading-panel-tech">
+    <div class="panel-topbar">
+      <div class="topbar-left">
+        <a href="index.html#tree" class="back-to-tree">&larr; Back to Tree</a>
+      </div>
+      <span class="panel-workspace-tag">01 // PROJECTS &amp; TECH</span>
+    </div>
+
+    <div class="panel-container">
+      <header class="panel-header">
+        <span class="panel-kicker">Workspace 01 // Terminal Dark Mode</span>
+        <h1 id="heading-panel-tech">Projects &amp; Technical Architecture</h1>
+        <p class="panel-lead">
+          Embedded telemetry meshes, distributed full-stack platforms, computer-vision pipelines, and deterministic
+          WebAssembly engines built with strict engineering discipline.
+        </p>
+      </header>
+
+      <div class="tech-projects-grid">
+        <!-- Project 1 -->
+        <article class="terminal-card float-card">
+          <header class="terminal-titlebar">
+            <div class="terminal-titlebar-left">
+              <span class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </span>
+              <span class="terminal-path">~/projects/smart-grid-iot.sh<span class="terminal-cursor" aria-hidden="true">_</span></span>
+            </div>
+            <span class="terminal-status">LIVE</span>
+          </header>
+
+          <div class="terminal-body">
+            <h3>Smart-Grid IoT Telemetry Controller</h3>
+            <p class="terminal-desc">
+              Real-time power grid monitoring gateway pairing deterministic microcontroller acquisition with live fault
+              isolation, sub-15ms alert routing, and an operator web console.
+            </p>
+
+            <div class="terminal-metrics" aria-label="Project specifications">
+              <div class="terminal-metric">
+                <span class="metric-key">Latency</span>
+                <span class="metric-val">&lt; 11 ms</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Nodes</span>
+                <span class="metric-val">64 Edge</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Uptime</span>
+                <span class="metric-val">99.96%</span>
+              </div>
+            </div>
+
+            <div class="tech-stack-row" aria-label="Technology stack">
+              <span class="tech-pill">C++</span>
+              <span class="tech-pill">ESP32</span>
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">PostgreSQL</span>
+            </div>
+          </div>
+
+          <footer class="terminal-footer">
+            <span class="terminal-lang"><span class="lang-dot lang-dot--cpp" aria-hidden="true"></span>C++ &bull; IoT</span>
+            <a class="github-repo-link" href="https://github.com/portfolio-tree/smart-grid-iot" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              View Source on GitHub &#8599;
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="terminal-card float-card">
+          <header class="terminal-titlebar">
+            <div class="terminal-titlebar-left">
+              <span class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </span>
+              <span class="terminal-path">~/projects/helios-edge-telemetry.sh<span class="terminal-cursor" aria-hidden="true">_</span></span>
+            </div>
+            <span class="terminal-status">PROD</span>
+          </header>
+
+          <div class="terminal-body">
+            <h3>Helios Smart-Grid Edge Telemetry</h3>
+            <p class="terminal-desc">
+              Low-latency embedded sensor mesh streaming real-time power diagnostics and environmental telemetry over
+              encrypted MQTT brokers with on-device fault detection.
+            </p>
+
+            <div class="terminal-metrics" aria-label="Project specifications">
+              <div class="terminal-metric">
+                <span class="metric-key">Latency</span>
+                <span class="metric-val">&lt; 12 ms</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Protocol</span>
+                <span class="metric-val">MQTT / TLS</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Uptime</span>
+                <span class="metric-val">99.94%</span>
+              </div>
+            </div>
+
+            <div class="tech-stack-row" aria-label="Technology stack">
+              <span class="tech-pill">ESP32</span>
+              <span class="tech-pill">FreeRTOS</span>
+              <span class="tech-pill">MQTT</span>
+              <span class="tech-pill">C++</span>
+              <span class="tech-pill">TimescaleDB</span>
+            </div>
+          </div>
+
+          <footer class="terminal-footer">
+            <span class="terminal-lang"><span class="lang-dot lang-dot--cpp" aria-hidden="true"></span>C++ &bull; RTOS</span>
+            <a class="github-repo-link" href="https://github.com/portfolio-tree/helios-edge-telemetry" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              View Source on GitHub &#8599;
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="terminal-card float-card">
+          <header class="terminal-titlebar">
+            <div class="terminal-titlebar-left">
+              <span class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </span>
+              <span class="terminal-path">~/projects/nexus-control-plane.sh<span class="terminal-cursor" aria-hidden="true">_</span></span>
+            </div>
+            <span class="terminal-status">EXIT:0</span>
+          </header>
+
+          <div class="terminal-body">
+            <h3>Nexus Distributed Microservices &amp; HUD</h3>
+            <p class="terminal-desc">
+              Event-driven full-stack control plane uniting a reactive API gateway, role-based zero-trust authentication,
+              and real-time cluster observability panels.
+            </p>
+
+            <div class="terminal-metrics" aria-label="Project specifications">
+              <div class="terminal-metric">
+                <span class="metric-key">Throughput</span>
+                <span class="metric-val">18k req/s</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Auth</span>
+                <span class="metric-val">RBAC + JWT</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Deploy</span>
+                <span class="metric-val">Containers</span>
+              </div>
+            </div>
+
+            <div class="tech-stack-row" aria-label="Technology stack">
+              <span class="tech-pill">Next.js</span>
+              <span class="tech-pill">Spring Boot</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Docker</span>
+              <span class="tech-pill">Redis</span>
+            </div>
+          </div>
+
+          <footer class="terminal-footer">
+            <span class="terminal-lang"><span class="lang-dot lang-dot--ts" aria-hidden="true"></span>TypeScript</span>
+            <a class="github-repo-link" href="https://github.com/portfolio-tree/nexus-control-plane" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              View Source on GitHub &#8599;
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="terminal-card float-card">
+          <header class="terminal-titlebar">
+            <div class="terminal-titlebar-left">
+              <span class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </span>
+              <span class="terminal-path">~/projects/spectre-pcb-vision.sh<span class="terminal-cursor" aria-hidden="true">_</span></span>
+            </div>
+            <span class="terminal-status">EDGE</span>
+          </header>
+
+          <div class="terminal-body">
+            <h3>Spectre Neural PCB Defect Inspector</h3>
+            <p class="terminal-desc">
+              Automated computer-vision quality pipeline flagging solder bridges, tombstoning, and trace misalignment in
+              real time on quantized edge accelerators.
+            </p>
+
+            <div class="terminal-metrics" aria-label="Project specifications">
+              <div class="terminal-metric">
+                <span class="metric-key">Inference</span>
+                <span class="metric-val">42 FPS</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Precision</span>
+                <span class="metric-val">98.6% mAP</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Runtime</span>
+                <span class="metric-val">ONNX FP16</span>
+              </div>
+            </div>
+
+            <div class="tech-stack-row" aria-label="Technology stack">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">ONNX Runtime</span>
+              <span class="tech-pill">OpenCV</span>
+              <span class="tech-pill">FastAPI</span>
+            </div>
+          </div>
+
+          <footer class="terminal-footer">
+            <span class="terminal-lang"><span class="lang-dot lang-dot--py" aria-hidden="true"></span>Python</span>
+            <a class="github-repo-link" href="https://github.com/portfolio-tree/spectre-pcb-vision" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              View Source on GitHub &#8599;
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="terminal-card float-card">
+          <header class="terminal-titlebar">
+            <div class="terminal-titlebar-left">
+              <span class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </span>
+              <span class="terminal-path">~/projects/chronos-wasm-engine.sh<span class="terminal-cursor" aria-hidden="true">_</span></span>
+            </div>
+            <span class="terminal-status">VERIFIED</span>
+          </header>
+
+          <div class="terminal-body">
+            <h3>Chronos Deterministic Query &amp; Trace Engine</h3>
+            <p class="terminal-desc">
+              High-throughput developer telemetry parser compiled to WebAssembly for sub-millisecond trace filtering,
+              dependency graphs, and deterministic state replay.
+            </p>
+
+            <div class="terminal-metrics" aria-label="Project specifications">
+              <div class="terminal-metric">
+                <span class="metric-key">Parse</span>
+                <span class="metric-val">0.8 ms</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Binary</span>
+                <span class="metric-val">64 KB gzip</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Memory</span>
+                <span class="metric-val">Arena Safe</span>
+              </div>
+            </div>
+
+            <div class="tech-stack-row" aria-label="Technology stack">
+              <span class="tech-pill">Rust</span>
+              <span class="tech-pill">WebAssembly</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">GraphQL</span>
+            </div>
+          </div>
+
+          <footer class="terminal-footer">
+            <span class="terminal-lang"><span class="lang-dot lang-dot--rs" aria-hidden="true"></span>Rust / Wasm</span>
+            <a class="github-repo-link" href="https://github.com/portfolio-tree/chronos-wasm-engine" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              View Source on GitHub &#8599;
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="terminal-card float-card">
+          <header class="terminal-titlebar">
+            <div class="terminal-titlebar-left">
+              <span class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </span>
+              <span class="terminal-path">~/projects/aegis-zero-trust-mesh.sh<span class="terminal-cursor" aria-hidden="true">_</span></span>
+            </div>
+            <span class="terminal-status">AUDIT</span>
+          </header>
+
+          <div class="terminal-body">
+            <h3>Aegis Zero-Trust Service Mesh Proxy</h3>
+            <p class="terminal-desc">
+              Lightweight mutual-TLS edge proxy enforcing per-route rate limits, automated certificate rotation, and
+              structured OpenTelemetry span exports across internal clusters.
+            </p>
+
+            <div class="terminal-metrics" aria-label="Project specifications">
+              <div class="terminal-metric">
+                <span class="metric-key">Overhead</span>
+                <span class="metric-val">0.4 ms P99</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Cipher</span>
+                <span class="metric-val">mTLS 1.3</span>
+              </div>
+              <div class="terminal-metric">
+                <span class="metric-key">Traces</span>
+                <span class="metric-val">OTLP gRPC</span>
+              </div>
+            </div>
+
+            <div class="tech-stack-row" aria-label="Technology stack">
+              <span class="tech-pill">Go</span>
+              <span class="tech-pill">gRPC</span>
+              <span class="tech-pill">OpenTelemetry</span>
+              <span class="tech-pill">Docker</span>
+            </div>
+          </div>
+
+          <footer class="terminal-footer">
+            <span class="terminal-lang"><span class="lang-dot lang-dot--go" aria-hidden="true"></span>Go &bull; gRPC</span>
+            <a class="github-repo-link" href="https://github.com/portfolio-tree/aegis-zero-trust-mesh" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              View Source on GitHub &#8599;
+            </a>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======================================================================
+       Persistent Pure-HTML Spotify Playlist Dock (z-index: 9999 — 0% JS)
+       ====================================================================== -->
+  <details class="spotify-dock">
+    <summary class="spotify-dock-pill" aria-label="Toggle Spotify studio playlist player">
+      <span class="dock-mini-vinyl" aria-hidden="true"></span>
+      <span class="dock-pill-meta">
+        <span class="dock-now-playing">
+          <span class="dock-pulse-dot" aria-hidden="true"></span>
+          Now Playing
+        </span>
+        <span class="dock-label-closed">Studio Playlist</span>
+        <span class="dock-label-open">Hide Player</span>
+      </span>
+      <span class="dock-chevron" aria-hidden="true">&#9652;</span>
+    </summary>
+
+    <div class="spotify-dock-panel">
+      <div class="spotify-panel-bar">
+        <span class="spotify-panel-title">Studio Soundtrack // Spotify</span>
+        <span class="spotify-panel-badge">0% JS</span>
+      </div>
+      <!-- REPLACE_WITH_YOUR_SPOTIFY_PLAYLIST_URL -->
+      <iframe
+        class="spotify-embed-frame"
+        title="Living Portfolio Tree Spotify Playlist"
+        src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0XUsuxWHRQd?utm_source=generator&amp;theme=0"
+        width="100%"
+        height="352"
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </div>
+  </details>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Mediterranean Dusk acrylic canvas painting">
+  <defs>
+    <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="48%" stop-color="#9F1239"/>
+      <stop offset="82%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="seaWash" x1="0" y1="168" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="52%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="272" cy="146" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="42%" stop-color="#F59E0B" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Layered gouache sky & sea -->
+  <rect width="420" height="175" fill="url(#skyWash)"/>
+  <rect y="168" width="420" height="132" fill="url(#seaWash)"/>
+
+  <!-- Warm ochre sun & painterly aura -->
+  <circle cx="272" cy="146" r="72" fill="url(#sunGlow)"/>
+  <circle cx="272" cy="146" r="28" fill="#FEF3C7" fill-opacity="0.92"/>
+
+  <!-- Painterly cloud brushstrokes -->
+  <path d="M 24 64 Q 112 36 218 68 Q 312 94 398 54" fill="none" stroke="#F5EFE6" stroke-opacity="0.22" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 52 104 Q 148 86 236 112" fill="none" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Warm coastal cliff & cream Mediterranean architecture silhouette -->
+  <path d="M 0 176 L 0 124 L 46 116 L 82 132 L 136 126 L 178 158 L 214 176 Z" fill="#1C1917"/>
+  <rect x="28" y="120" width="26" height="32" fill="#F5EFE6" fill-opacity="0.9"/>
+  <path d="M 28 120 Q 41 106 54 120 Z" fill="#F5EFE6"/>
+  <rect x="64" y="132" width="32" height="28" fill="#E7DFD3" fill-opacity="0.88"/>
+  <rect x="74" y="140" width="8" height="12" rx="4" fill="#1D4ED8"/>
+  <rect x="108" y="138" width="24" height="24" fill="#F5EFE6" fill-opacity="0.82"/>
+
+  <!-- Shimmering impasto water reflections -->
+  <g stroke-linecap="round">
+    <line x1="226" y1="186" x2="318" y2="186" stroke="#FDE68A" stroke-width="4" stroke-opacity="0.72"/>
+    <line x1="240" y1="202" x2="302" y2="202" stroke="#F59E0B" stroke-width="3.5" stroke-opacity="0.62"/>
+    <line x1="212" y1="220" x2="328" y2="220" stroke="#F59E0B" stroke-width="3" stroke-opacity="0.45"/>
+    <line x1="36" y1="214" x2="156" y2="214" stroke="#60A5FA" stroke-width="4" stroke-opacity="0.32"/>
+    <line x1="78" y1="244" x2="220" y2="244" stroke="#93C5FD" stroke-width="3.5" stroke-opacity="0.28"/>
+    <line x1="254" y1="258" x2="378" y2="258" stroke="#E11D48" stroke-width="4" stroke-opacity="0.3"/>
+  </g>
+</svg>

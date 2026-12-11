@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="en" class="page-landing">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="3D Interactive Portfolio Tree — A spatial, zero-JavaScript personal portfolio built with pure HTML5, CSS3 3D transforms, and Cross-Document View Transitions.">
+  <title>Mohamed Rayen Said — 3D Living Portfolio Tree</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tree-mark.svg">
+
+  <!-- Typography (with resilient local system font fallbacks in shared.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Clean Modular Pure-CSS Architecture (0% JavaScript) -->
+  <link rel="stylesheet" href="styles/shared.css">
+  <link rel="stylesheet" href="styles/landing.css">
+</head>
+<body class="landing-page">
+  <!-- ======================================================================
+       Hero Intro Section & Sticky Scroll Fly-Through Track (0% JS)
+       ====================================================================== -->
+  <section id="hero-intro" class="hero-scroll-track" aria-label="Introduction — Mohamed Rayen Said">
+    <div class="hero-sticky-stage">
+      <div class="hero-grid">
+        <!-- Left Column: Architectural Intro Copy -->
+        <div class="hero-intro-col">
+          <span class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            // SYSTEM ARCHITECT &amp; BUILDER
+          </span>
+
+          <div class="hero-headline-group">
+            <h1 class="hero-title">
+              Mohamed Rayen Said
+              <span class="hero-title-accent">Engineering Resilient Software, AIoT &amp; Venture Systems</span>
+            </h1>
+          </div>
+
+          <p class="hero-bio">
+            <strong>Software &amp; Embedded Systems Engineer</strong>, startup <strong>COO &amp; Co-Founder</strong>, and
+            <strong>IEEE Student Leadership</strong> organizer building full-stack platforms, edge AIoT hardware, and high-trust technical communities.
+          </p>
+
+          <div class="hero-pillars" aria-label="Core disciplines">
+            <span class="hero-pillar-tag">Full-Stack &amp; AIoT</span>
+            <span class="hero-pillar-tag">Startup COO</span>
+            <span class="hero-pillar-tag">IEEE Leadership</span>
+          </div>
+
+          <a href="#tree" class="hero-scroll-cue">
+            <span>Scroll to Enter the Tree</span>
+            <span class="hero-scroll-arrow" aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+
+        <!-- Right Column: Pure-CSS 3D Three-Layer Holographic Profile Card -->
+        <div class="hero-card-col">
+          <div class="holo-card-scene">
+            <article class="holo-card" aria-label="Interactive 3D Profile Card — Mohamed Rayen Said">
+              <!-- LAYER 1 — Background: Dev Symbols Alone Receive TCG Prismatic Holofoil -->
+              <div class="holo-layer holo-layer--bg" aria-hidden="true">
+                <div class="holo-symbols-stage">
+                  <div class="holo-symbols-base"></div>
+                  <div class="holo-symbols-foil">
+                    <div class="holo-symbols-diffraction"></div>
+                    <div class="holo-symbols-sparkles"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LAYER 2 — Middle: Standalone Transparent Glassmorphism Pane -->
+              <div class="holo-layer holo-layer--glass" aria-hidden="true">
+                <div class="holo-glass-refraction">
+                  <div class="holo-symbols-base"></div>
+                  <div class="holo-symbols-foil">
+                    <div class="holo-symbols-diffraction"></div>
+                    <div class="holo-symbols-sparkles"></div>
+                  </div>
+                </div>
+                <div class="holo-glass-frost"></div>
+              </div>
+
+              <!-- Invisible 5x5 Tilt, Parallax & Diffraction Sensors (25 Zones — 0% JS) -->
+              <div class="holo-tilt-grid" aria-hidden="true">
+                <div class="tilt-cell" data-r="1" data-c="1"></div>
+                <div class="tilt-cell" data-r="1" data-c="2"></div>
+                <div class="tilt-cell" data-r="1" data-c="3"></div>
+                <div class="tilt-cell" data-r="1" data-c="4"></div>
+                <div class="tilt-cell" data-r="1" data-c="5"></div>
+                <div class="tilt-cell" data-r="2" data-c="1"></div>
+                <div class="tilt-cell" data-r="2" data-c="2"></div>
+                <div class="tilt-cell" data-r="2" data-c="3"></div>
+                <div class="tilt-cell" data-r="2" data-c="4"></div>
+                <div class="tilt-cell" data-r="2" data-c="5"></div>
+                <div class="tilt-cell" data-r="3" data-c="1"></div>
+                <div class="tilt-cell" data-r="3" data-c="2"></div>
+                <div class="tilt-cell" data-r="3" data-c="3"></div>
+                <div class="tilt-cell" data-r="3" data-c="4"></div>
+                <div class="tilt-cell" data-r="3" data-c="5"></div>
+                <div class="tilt-cell" data-r="4" data-c="1"></div>
+                <div class="tilt-cell" data-r="4" data-c="2"></div>
+                <div class="tilt-cell" data-r="4" data-c="3"></div>
+                <div class="tilt-cell" data-r="4" data-c="4"></div>
+                <div class="tilt-cell" data-r="4" data-c="5"></div>
+                <div class="tilt-cell" data-r="5" data-c="1"></div>
+                <div class="tilt-cell" data-r="5" data-c="2"></div>
+                <div class="tilt-cell" data-r="5" data-c="3"></div>
+                <div class="tilt-cell" data-r="5" data-c="4"></div>
+                <div class="tilt-cell" data-r="5" data-c="5"></div>
+              </div>
+
+              <!-- LAYER 3 — Foreground: Photo Cutout + Bottom Nameplate (Untouched by Glass & Foil) -->
+              <div class="holo-layer holo-layer--fg">
+                <img
+                  class="holo-portrait"
+                  src="assets/profile-pic.webp"
+                  alt="Mohamed Rayen Said"
+                  width="1752"
+                  height="2336"
+                  decoding="async"
+                  fetchpriority="high">
+
+                <footer class="holo-card-footer holo-nameplate">
+                  <div class="holo-name-row">
+                    <h2 class="holo-card-name">Mohamed Rayen Said</h2>
+                    <button
+                      type="button"
+                      class="holo-contact-btn"
+                      popovertarget="hero-contact-popover">
+                      Contact
+                    </button>
+                  </div>
+                  
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll-Driven 3D Flying Tree Relics (8 Pure Inline SVGs — pointer-events: none) -->
+      <div class="hero-fly-layer" aria-hidden="true">
+        <!-- 1. Top-Left Tech: Cyan Glowing {...} Code Block & PCB Circuit Node -->
+        <div class="hero-fly-relic fly-relic--tech-code">
+          <svg viewBox="0 0 120 84" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="8" width="76" height="52" rx="7" fill="rgba(7, 20, 34, 0.82)" stroke="#38BDF8" stroke-width="1.6"/>
+            <line x1="6" y1="21" x2="82" y2="21" stroke="rgba(56, 189, 248, 0.5)" stroke-width="1.1"/>
+            <circle cx="15" cy="14.5" r="2" fill="#38BDF8"/>
+            <circle cx="23" cy="14.5" r="2" fill="#7DD3FC"/>
+            <text x="44" y="45" text-anchor="middle" fill="#BAE6FD" font-family="monospace" font-size="18" font-weight="700">{...}</text>
+            <!-- PCB Circuit Trace & Open-Circle Terminal Pad -->
+            <polyline points="82,36 98,36 108,48 108,68" stroke="#38BDF8" stroke-width="1.6"/>
+            <polyline points="56,60 56,74 88,74" stroke="#7DD3FC" stroke-width="1.35"/>
+            <circle cx="108" cy="72" r="4" fill="#05070A" stroke="#38BDF8" stroke-width="1.8"/>
+            <circle cx="92" cy="74" r="3.2" fill="#05070A" stroke="#BAE6FD" stroke-width="1.6"/>
+          </svg>
+        </div>
+
+        <!-- 2. Upper-Left Tech: Wireframe 3D Isometric Cube & </> Node -->
+        <div class="hero-fly-relic fly-relic--tech-cube">
+          <svg viewBox="0 0 74 74" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linejoin="round">
+            <polygon points="37,6 64,21 64,53 37,68 10,53 10,21" fill="rgba(56, 189, 248, 0.12)"/>
+            <polyline points="10,21 37,36 64,21"/>
+            <line x1="37" y1="36" x2="37" y2="68"/>
+            <polyline points="10,53 37,36 64,53" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+            <circle cx="37" cy="6" r="2.6" fill="#E0F2FE" stroke="none"/>
+            <circle cx="37" cy="36" r="2.6" fill="#38BDF8" stroke="none"/>
+          </svg>
+        </div>
+
+        <!-- 3. Top-Right IEEE: Faceted 3D IEEE Blue & Gold Crystal Diamond -->
+        <div class="hero-fly-relic fly-relic--ieee-diamond">
+          <svg viewBox="0 0 88 106" fill="none" stroke-linejoin="round">
+            <polygon points="44,6 76,48 44,98 12,48" fill="rgba(0, 98, 155, 0.72)" stroke="#F5A623" stroke-width="1.8"/>
+            <polygon points="44,6 59,48 44,98 29,48" fill="rgba(56, 189, 248, 0.28)" stroke="#FEF08A" stroke-width="1.2"/>
+            <polyline points="12,48 29,48 59,48 76,48" stroke="#FEF08A" stroke-width="1.3"/>
+            <line x1="44" y1="6" x2="44" y2="98" stroke="rgba(224, 242, 254, 0.78)" stroke-width="1.1"/>
+            <!-- Orbiting Gold Constellation Node -->
+            <line x1="76" y1="48" x2="84" y2="26" stroke="#F5A623" stroke-width="1.1" stroke-dasharray="3 2"/>
+            <circle cx="84" cy="24" r="3" fill="#FEF08A"/>
+          </svg>
+        </div>
+
+        <!-- 4. Upper-Right IEEE: Crisp IEEE Gold/Blue Kite Emblem & Mesh Shard -->
+        <div class="hero-fly-relic fly-relic--ieee-kite">
+          <svg viewBox="0 0 74 78" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="37,6 66,36 37,72 8,36" fill="rgba(0, 48, 82, 0.84)" stroke="#F5A623" stroke-width="1.75"/>
+            <polygon points="37,14 58,36 37,62 16,36" fill="none" stroke="rgba(56, 189, 248, 0.55)" stroke-width="1"/>
+            <path d="M37,20 V55 M29,29 L37,19 L45,29" stroke="#FEF08A" stroke-width="1.9"/>
+            <ellipse cx="37" cy="39" rx="14" ry="6.2" stroke="#7DD3FC" stroke-width="1.5"/>
+            <circle cx="37" cy="39" r="2.6" fill="#F5A623" stroke="none"/>
+          </svg>
+        </div>
+
+        <!-- 5. Bottom-Left Achievements: Metallic Gold Laurel Leaf Sprig -->
+        <div class="hero-fly-relic fly-relic--gold-laurel">
+          <svg viewBox="0 0 120 76" fill="none" stroke-linejoin="round">
+            <defs>
+              <linearGradient id="fly-gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#B8860B"/>
+              </linearGradient>
+            </defs>
+            <path d="M12,62 C44,54 74,38 106,14" stroke="#F6DE88" stroke-width="2" stroke-linecap="round"/>
+            <path d="M32,54 C24,38 28,28 38,24 C44,36 42,46 32,54 Z" fill="url(#fly-gold-grad)" stroke="#FFF9DF" stroke-width="0.9"/>
+            <path d="M56,44 C50,28 56,18 66,16 C70,28 66,38 56,44 Z" fill="url(#fly-gold-grad)" stroke="#FFF9DF" stroke-width="0.9"/>
+            <path d="M82,30 C78,16 84,8 94,8 C96,18 92,26 82,30 Z" fill="url(#fly-gold-grad)" stroke="#FFF9DF" stroke-width="0.9"/>
+            <path d="M44,52 C54,60 64,62 72,56 C64,48 54,48 44,52 Z" fill="url(#fly-gold-grad)" stroke="#FFF9DF" stroke-width="0.9"/>
+            <path d="M70,38 C82,44 92,44 98,36 C90,30 80,32 70,38 Z" fill="url(#fly-gold-grad)" stroke="#FFF9DF" stroke-width="0.9"/>
+            <!-- 4-Point Champagne Star Glint -->
+            <path d="M108,12 C109,17 111,19 116,20 C111,21 109,23 108,28 C107,23 105,21 100,20 C105,19 107,17 108,12 Z" fill="#FFF3C4"/>
+          </svg>
+        </div>
+
+        <!-- 6. Lower-Left Achievements: Metallic Gold Trophy & Beveled Shard -->
+        <div class="hero-fly-relic fly-relic--gold-trophy">
+          <svg viewBox="0 0 84 86" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <defs>
+              <linearGradient id="fly-gold-trophy-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#B8860B"/>
+              </linearGradient>
+            </defs>
+            <path d="M24,18 H15 C14,29 19,36 27,38 M60,18 H69 C70,29 65,36 57,38" stroke="#F6DE88" stroke-width="2.2"/>
+            <path d="M23,13 H61 L57,34 C55,44 49,50 42,50 C35,50 29,44 27,34 Z" fill="url(#fly-gold-trophy-grad)" stroke="#FFF9DF" stroke-width="1.3"/>
+            <rect x="38" y="50" width="8" height="14" fill="#D4AF37" stroke="#FFF3C4" stroke-width="0.9"/>
+            <polygon points="26,64 58,64 62,74 22,74" fill="url(#fly-gold-trophy-grad)" stroke="#FFF3C4" stroke-width="1.1"/>
+          </svg>
+        </div>
+
+        <!-- 7. Mid-Right Personal: Rosso Corsa F1 Racing Helmet & Slipstream -->
+        <div class="hero-fly-relic fly-relic--f1-helmet">
+          <svg viewBox="0 0 112 72" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Dynamic Speed Slipstream Lines -->
+            <line x1="78" y1="22" x2="108" y2="22" stroke="#FF4747" stroke-width="1.8" opacity="0.85"/>
+            <line x1="84" y1="34" x2="110" y2="34" stroke="#FFFFFF" stroke-width="1.3" opacity="0.55"/>
+            <line x1="74" y1="48" x2="104" y2="48" stroke="#DC0000" stroke-width="1.8" opacity="0.8"/>
+            <!-- Aerodynamic F1 Helmet Facing Left -->
+            <path d="M74,46 C74,23 61,10 43,10 C26,10 17,20 15,35 L12,48 C12,55 17,59 25,59 H65 C71,59 74,54 74,46 Z"
+                  fill="#B91C1C" stroke="#FF5C5C" stroke-width="1.8"/>
+            <path d="M68,28 C57,18 42,15 24,19" stroke="#FFFFFF" stroke-width="2.8" opacity="0.9"/>
+            <path d="M66,51 H22" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8"/>
+            <path d="M48,27 H17 L14,39 H48 C53,39 54,27 48,27 Z" fill="#0B0F17" stroke="#E2E8F0" stroke-width="1.5"/>
+            <path d="M44,31 H22" stroke="#38BDF8" stroke-width="1.5" opacity="0.85"/>
+          </svg>
+        </div>
+
+        <!-- 8. Lower-Right Personal: Waving Checkered Flag Ribbon & Paintbrush Red Streak -->
+        <div class="hero-fly-relic fly-relic--flag-brush">
+          <svg viewBox="0 0 136 84" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Flowing Rosso Corsa Red Paint Streak -->
+            <path d="M6,68 C34,54 62,48 92,40 C106,36 118,32 128,24 C112,40 94,48 64,58 C38,66 20,72 4,76 Z" fill="#DC0000"/>
+            <path d="M18,62 C46,50 74,44 104,34" stroke="#FF5C5C" stroke-width="1.8"/>
+            <!-- Waving Checkered Flag -->
+            <line x1="48" y1="64" x2="36" y2="14" stroke="#CBD5E1" stroke-width="2.2"/>
+            <path d="M36,15 C25,11 16,19 4,15 L10,41 C22,45 31,37 42,41 Z" fill="#0F131A" stroke="#E2E8F0" stroke-width="1.3"/>
+            <polygon points="36,15 27,14 29,23 38,24" fill="#F8FAFC"/>
+            <polygon points="19,16 10,16 12,24 21,24" fill="#F8FAFC"/>
+            <polygon points="29,23 21,24 23,32 31,31" fill="#F8FAFC"/>
+            <polygon points="12,24 6,25 8,33 14,32" fill="#F8FAFC"/>
+            <polygon points="40,32 31,31 33,39 42,41" fill="#F8FAFC"/>
+            <polygon points="23,32 14,32 16,40 25,39" fill="#F8FAFC"/>
+            <!-- Artist Paintbrush Tip Sweeping Left -->
+            <path d="M126,10 L96,34 L91,28 L121,5 C124,4 127,7 126,10 Z" fill="#7C2D12" stroke="#FDBA74" stroke-width="1.1"/>
+            <polygon points="96,34 91,28 85,33 90,39" fill="#CBD5E1" stroke="#64748B" stroke-width="1"/>
+            <path d="M85,33 L90,39 C84,45 78,46 72,47 C74,40 78,36 85,33 Z" fill="#DC0000" stroke="#FF6B6B" stroke-width="1.1"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       3D Kinetic Architectural Tree Stage (#tree-stage)
+       ====================================================================== -->
+  <main id="tree" class="tree-stage" aria-label="3D Kinetic Architectural Portfolio Tree Stage">
+    <header class="stage-hud">
+      <h2 class="stage-title">The Living Portfolio Tree</h2>
+      <p class="stage-subtitle">3D Kinetic Architectural Installation // Select a Glowing Node to Engage</p>
+    </header>
+
+    <div class="tree-rig">
+      <!-- Layer 1: Depth Layer (translateZ(-30px)) — Quadrant Radial Ambient Glows & Binary Matrix -->
+      <div class="tree-depth-layer" aria-hidden="true">
+        <svg class="tree-depth-svg" viewBox="0 0 1400 800">
+          <defs>
+            <radialGradient id="kt-halo-tech" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20"/>
+              <stop offset="56%" stop-color="#0284C7" stop-opacity="0.07"/>
+              <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="kt-halo-ieee" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00629B" stop-opacity="0.28"/>
+              <stop offset="52%" stop-color="#F5A623" stop-opacity="0.08"/>
+              <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="kt-halo-achieve" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.20"/>
+              <stop offset="56%" stop-color="#FFF3C4" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="kt-halo-personal" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#DC0000" stop-opacity="0.22"/>
+              <stop offset="56%" stop-color="#7F0000" stop-opacity="0.07"/>
+              <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="kt-floor-shadow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#000000" stop-opacity="0.94"/>
+              <stop offset="60%" stop-color="#080B10" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Low-Opacity Radial Ambient Glows Behind Each Quadrant -->
+          <ellipse class="depth-halo depth-halo--tech" cx="425" cy="295" rx="295" ry="175" fill="url(#kt-halo-tech)"/>
+          <ellipse class="depth-halo depth-halo--ieee" cx="975" cy="285" rx="300" ry="175" fill="url(#kt-halo-ieee)"/>
+          <ellipse class="depth-halo depth-halo--achieve" cx="440" cy="545" rx="290" ry="170" fill="url(#kt-halo-achieve)"/>
+          <ellipse class="depth-halo depth-halo--personal" cx="965" cy="545" rx="300" ry="170" fill="url(#kt-halo-personal)"/>
+
+          <!-- Floating Binary Matrix Blocks Behind Quadrant 1 (Tech) -->
+          <g fill="rgba(56, 189, 248, 0.34)" font-family="monospace" font-size="10.5" letter-spacing="1.6">
+            <text x="424" y="182">01110101</text>
+            <text x="424" y="195">10101101</text>
+            <text x="424" y="208">11010011</text>
+            <text x="424" y="221">01011001</text>
+          </g>
+          <g fill="rgba(56, 189, 248, 0.28)" font-family="monospace" font-size="10" letter-spacing="1.5">
+            <text x="530" y="370">11100010</text>
+            <text x="530" y="382">01110100</text>
+            <text x="530" y="394">01010000</text>
+            <text x="530" y="406">11001101</text>
+          </g>
+
+          <!-- Grounding Floor Contact Shadow Beneath 3D Mechanical Pedestal -->
+          <ellipse cx="700" cy="722" rx="330" ry="56" fill="url(#kt-floor-shadow)"/>
+        </svg>
+      </div>
+
+      <!-- Layer 2: Core Sculpted Tree Layer (translateZ(0px)) — Master 1400 x 800 SVG (Pass 1 Geometry) -->
+      <div class="tree-core-layer" aria-hidden="true">
+        <svg class="tree-core-svg" viewBox="0 0 1400 800">
+          <defs>
+            <!-- Perspective Floor Grid Radial Fade Mask into #05070A -->
+            <radialGradient id="kt-floor-fade-grad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+              <stop offset="46%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+              <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+            </radialGradient>
+            <mask id="kt-floor-fade-mask">
+              <ellipse cx="700" cy="730" rx="600" ry="126" fill="url(#kt-floor-fade-grad)"/>
+            </mask>
+
+            <!-- Gunmetal / Obsidian Core, Isometric Crown Blades & Pedestal Gradients -->
+            <linearGradient id="kt-grad-blade-lit" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#5B6B84" stop-opacity="0.9"/>
+              <stop offset="48%" stop-color="#2D3748" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#141923" stop-opacity="0.94"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-blade-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#3A465A" stop-opacity="0.88"/>
+              <stop offset="55%" stop-color="#1E2532" stop-opacity="0.92"/>
+              <stop offset="100%" stop-color="#0E121A" stop-opacity="0.96"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-blade-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#232B39" stop-opacity="0.92"/>
+              <stop offset="100%" stop-color="#0B0E14" stop-opacity="0.96"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-core-col" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#384357"/>
+              <stop offset="50%" stop-color="#1F2633"/>
+              <stop offset="100%" stop-color="#0E1219"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-pedestal-deck" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#343F52"/>
+              <stop offset="50%" stop-color="#1F2633"/>
+              <stop offset="100%" stop-color="#131720"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-pedestal-cyl" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2C3545"/>
+              <stop offset="32%" stop-color="#1C222D"/>
+              <stop offset="70%" stop-color="#11151E"/>
+              <stop offset="100%" stop-color="#1B212C"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-pedestal-wall-lit" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#333E52"/>
+              <stop offset="100%" stop-color="#121720"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-pedestal-wall-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#1D2430"/>
+              <stop offset="100%" stop-color="#0A0D12"/>
+            </linearGradient>
+
+            <!-- Branch 1 (Top-Left Tech): Translucent Glowing Cyan Crystal / Glass Gradients -->
+            <linearGradient id="kt-grad-cyan-upper" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.86"/>
+              <stop offset="42%" stop-color="#38BDF8" stop-opacity="0.56"/>
+              <stop offset="100%" stop-color="#0284C7" stop-opacity="0.34"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-cyan-core" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.62"/>
+              <stop offset="52%" stop-color="#0EA5E9" stop-opacity="0.40"/>
+              <stop offset="100%" stop-color="#0369A1" stop-opacity="0.28"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-cyan-under" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0284C7" stop-opacity="0.64"/>
+              <stop offset="55%" stop-color="#075985" stop-opacity="0.46"/>
+              <stop offset="100%" stop-color="#082F49" stop-opacity="0.38"/>
+            </linearGradient>
+
+            <!-- Branch 2 (Top-Right IEEE): Deep IEEE Blue (#00629B) & Glowing Gold Wireframe Gradients -->
+            <linearGradient id="kt-grad-ieee-lit" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0088D1" stop-opacity="0.94"/>
+              <stop offset="100%" stop-color="#00629B" stop-opacity="0.92"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-ieee-core" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00629B" stop-opacity="0.92"/>
+              <stop offset="100%" stop-color="#00446E" stop-opacity="0.92"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-ieee-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00446E" stop-opacity="0.94"/>
+              <stop offset="100%" stop-color="#00233B" stop-opacity="0.96"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-ieee-mesh-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00629B" stop-opacity="0.46"/>
+              <stop offset="100%" stop-color="#002642" stop-opacity="0.22"/>
+            </linearGradient>
+
+            <!-- Branch 3 & Left Roots (Achievements): Brushed Metallic Gold (#FFF3C4 -> #B8860B) -->
+            <linearGradient id="kt-grad-gold-bevel-top" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FFF3C4"/>
+              <stop offset="36%" stop-color="#F6DE88"/>
+              <stop offset="74%" stop-color="#D4AF37"/>
+              <stop offset="100%" stop-color="#B8860B"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-gold-bevel-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F8E49E"/>
+              <stop offset="48%" stop-color="#D4AF37"/>
+              <stop offset="100%" stop-color="#B8860B"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-gold-bevel-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#B8860B"/>
+              <stop offset="52%" stop-color="#7E5906"/>
+              <stop offset="100%" stop-color="#452E02"/>
+            </linearGradient>
+
+            <!-- Branch 4 & Right Roots (Personal): 2x2 Twill Carbon-Fiber Weave & Rosso Corsa Red -->
+            <pattern id="carbon-weave" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+              <rect width="11" height="11" fill="#0D0F14"/>
+              <rect x="0" y="0" width="5.5" height="5.5" fill="#1F2430"/>
+              <rect x="5.5" y="5.5" width="5.5" height="5.5" fill="#1F2430"/>
+              <rect x="0" y="0" width="5.5" height="2.2" fill="#2D3545"/>
+              <rect x="5.5" y="5.5" width="5.5" height="2.2" fill="#2D3545"/>
+              <path d="M0 5.5 H11 M5.5 0 V11" stroke="rgba(255,255,255,0.09)" stroke-width="0.6"/>
+            </pattern>
+            <linearGradient id="kt-grad-rosso-bright" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FF4747"/>
+              <stop offset="42%" stop-color="#DC0000"/>
+              <stop offset="100%" stop-color="#8C0000"/>
+            </linearGradient>
+            <linearGradient id="kt-grad-rosso-deep" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#D40000"/>
+              <stop offset="55%" stop-color="#8C0000"/>
+              <stop offset="100%" stop-color="#450000"/>
+            </linearGradient>
+
+            <!-- Crisp Spectral Glow Filters -->
+            <filter id="kt-glow-cyan" x="-25%" y="-25%" width="150%" height="150%">
+              <feGaussianBlur stdDeviation="3.4" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+            <filter id="kt-glow-gold" x="-25%" y="-25%" width="150%" height="150%">
+              <feGaussianBlur stdDeviation="2.8" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+            <filter id="kt-glow-red" x="-25%" y="-25%" width="150%" height="150%">
+              <feGaussianBlur stdDeviation="3.0" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- ================================================================
+               1. 3D Isometric Mechanical Gear / Platform Pedestal & Floor Grid
+               ================================================================ -->
+          <g class="tree-pedestal-group">
+            <!-- Subtle Low-Horizon 1-Point Perspective Floor Grid Fading into #05070A -->
+            <g mask="url(#kt-floor-fade-mask)" fill="none" stroke="rgba(148, 163, 184, 0.16)" stroke-width="1">
+              <!-- 15 Converging Perspective Floor Rays (Vanishing Apex 700, 595) -->
+              <line x1="468" y1="672" x2="90" y2="796"/>
+              <line x1="502" y1="672" x2="178" y2="796"/>
+              <line x1="536" y1="672" x2="266" y2="796"/>
+              <line x1="569" y1="672" x2="354" y2="796"/>
+              <line x1="602" y1="672" x2="440" y2="796"/>
+              <line x1="635" y1="672" x2="526" y2="796"/>
+              <line x1="668" y1="672" x2="613" y2="796"/>
+              <line x1="700" y1="672" x2="700" y2="796"/>
+              <line x1="732" y1="672" x2="787" y2="796"/>
+              <line x1="765" y1="672" x2="874" y2="796"/>
+              <line x1="798" y1="672" x2="960" y2="796"/>
+              <line x1="831" y1="672" x2="1046" y2="796"/>
+              <line x1="864" y1="672" x2="1134" y2="796"/>
+              <line x1="898" y1="672" x2="1222" y2="796"/>
+              <line x1="932" y1="672" x2="1310" y2="796"/>
+              <!-- Foreshortened Horizontal Perspective Floor Lines -->
+              <line x1="210" y1="674" x2="1190" y2="674" stroke-opacity="0.5"/>
+              <line x1="185" y1="684" x2="1215" y2="684" stroke-opacity="0.62"/>
+              <line x1="160" y1="696" x2="1240" y2="696" stroke-opacity="0.74"/>
+              <line x1="140" y1="710" x2="1260" y2="710" stroke-opacity="0.86"/>
+              <line x1="120" y1="726" x2="1280" y2="726" stroke-opacity="0.94"/>
+              <line x1="105" y1="745" x2="1295" y2="745" stroke-opacity="0.88"/>
+              <line x1="95" y1="767" x2="1305" y2="767" stroke-opacity="0.76"/>
+              <line x1="85" y1="792" x2="1315" y2="792" stroke-opacity="0.58"/>
+            </g>
+
+            <!-- Rear Stepped Gear Projections Behind Upper Plinth -->
+            <g fill="#141821" stroke="#313B4D" stroke-width="1" stroke-linejoin="round">
+              <polygon points="512,684 536,672 562,676 544,689"/>
+              <polygon points="578,668 616,662 632,668 596,675"/>
+              <polygon points="768,668 784,662 822,668 804,675"/>
+              <polygon points="838,676 864,672 888,684 856,689"/>
+            </g>
+
+            <!-- Outer Concentric 3D Gear-Wheel Drum (cy=698, rx=192, ry=38) -->
+            <path d="M508,698 A192,38 0 0,0 892,698 L892,714 A192,38 0 0,1 508,714 Z"
+                  fill="url(#kt-grad-pedestal-cyl)" stroke="#2F3849" stroke-width="1.2"/>
+            <ellipse cx="700" cy="698" rx="192" ry="38" fill="url(#kt-grad-pedestal-deck)" stroke="#445269" stroke-width="1.25"/>
+            <!-- Concentric Machined Inner Gear Groove -->
+            <ellipse cx="700" cy="698" rx="164" ry="31" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+
+            <!-- Broad Extruded Crenellated Isometric Gear Cogs (Matching Reference Pedestal) -->
+            <g stroke-linejoin="round">
+              <!-- Far-Left Broad Gear Block -->
+              <polygon points="486,690 518,684 528,697 492,704" fill="#323D50" stroke="#53637E" stroke-width="1.1"/>
+              <polygon points="486,690 492,704 492,719 486,705" fill="url(#kt-grad-pedestal-wall-lit)" stroke="#333E50" stroke-width="1"/>
+              <polygon points="492,704 528,697 528,712 492,719" fill="#181E28" stroke="#313B4C" stroke-width="1"/>
+
+              <!-- Front-Left Broad Extruded Gear Block (with Recessed Bevel Slot) -->
+              <polygon points="524,710 564,704 584,718 544,725" fill="#2E384A" stroke="#4D5C76" stroke-width="1.1"/>
+              <polygon points="524,710 544,725 544,741 524,726" fill="url(#kt-grad-pedestal-wall-lit)" stroke="#323D4F" stroke-width="1"/>
+              <polygon points="544,725 584,718 584,734 544,741" fill="#171D27" stroke="#303A4B" stroke-width="1"/>
+              <polygon points="538,712 562,708 572,715 548,719" fill="#0F131A" stroke="#4A586E" stroke-width="0.9"/>
+
+              <!-- Center-Left Mechanical Cog -->
+              <polygon points="598,722 642,719 652,732 608,735" fill="#283141" stroke="#47556D" stroke-width="1.1"/>
+              <polygon points="598,722 608,735 608,750 598,737" fill="#212835" stroke="#2F394A" stroke-width="1"/>
+              <polygon points="608,735 652,732 652,747 608,750" fill="#141922" stroke="#2C3545" stroke-width="1"/>
+
+              <!-- Center-Front Rectangular Keystone Cog (Dividing Gold Left & Red Right) -->
+              <polygon points="674,722 726,722 730,735 670,735" fill="#2A3343" stroke="#53627B" stroke-width="1.15"/>
+              <polygon points="670,735 730,735 730,752 670,752" fill="url(#kt-grad-pedestal-wall-dark)" stroke="#3C475C" stroke-width="1.1"/>
+              <rect x="680" y="739" width="40" height="8" rx="1" fill="#0A0D12" stroke="#384357" stroke-width="0.9"/>
+
+              <!-- Center-Right Mechanical Cog -->
+              <polygon points="758,719 802,722 792,735 748,732" fill="#1F2633" stroke="#3B475C" stroke-width="1.1"/>
+              <polygon points="748,732 792,735 792,750 748,747" fill="#121720" stroke="#2B3444" stroke-width="1"/>
+              <polygon points="792,735 802,722 802,737 792,750" fill="#0B0E14" stroke="#242C3A" stroke-width="1"/>
+
+              <!-- Front-Right Broad Extruded Gear Block (with Recessed Bevel Slot) -->
+              <polygon points="836,704 876,710 856,725 816,718" fill="#1C222E" stroke="#394458" stroke-width="1.1"/>
+              <polygon points="816,718 856,725 856,741 816,734" fill="#11151E" stroke="#293242" stroke-width="1"/>
+              <polygon points="856,725 876,710 876,726 856,741" fill="#0A0D13" stroke="#222936" stroke-width="1"/>
+              <polygon points="838,708 862,712 852,719 828,715" fill="#0B0E14" stroke="#3B4659" stroke-width="0.9"/>
+
+              <!-- Far-Right Broad Gear Block -->
+              <polygon points="882,684 914,690 908,704 872,697" fill="#181E29" stroke="#333E50" stroke-width="1.1"/>
+              <polygon points="872,697 908,704 908,719 872,712" fill="#0E1219" stroke="#252D3B" stroke-width="1"/>
+              <polygon points="908,704 914,690 914,705 908,719" fill="#080B10" stroke="#1E2531" stroke-width="1"/>
+            </g>
+
+            <!-- Upper Concentric Stepped Root-Plinth Ring -->
+            <path d="M554,688 A146,26 0 0,0 846,688 L846,696 A146,26 0 0,1 554,696 Z"
+                  fill="#171C26" stroke="#3D495E" stroke-width="1.1"/>
+            <ellipse cx="700" cy="688" rx="146" ry="26" fill="url(#kt-grad-pedestal-deck)" stroke="#53627B" stroke-width="1.2"/>
+            <ellipse cx="700" cy="688" rx="122" ry="20" fill="#0A0D13" stroke="#343E51" stroke-width="1.1"/>
+
+            <!-- Glowing Gold Circuit Traces on Left Half of Pedestal -->
+            <g class="pedestal-traces-gold" fill="none" stroke="#FFE082" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" filter="url(#kt-glow-gold)">
+              <!-- Concentric Gold Energy Track on Left Gear Deck -->
+              <path d="M674,724 A168,31 0 0,1 524,696" stroke="#F5C451" stroke-width="1.7"/>
+              <!-- Radial & Stepped Gold PCB Traces onto Left Cogs -->
+              <polyline points="668,712 652,724 624,728 624,740"/>
+              <polyline points="620,706 588,714 562,718 552,732"/>
+              <polyline points="576,698 544,702 512,698 504,710"/>
+              <polyline points="690,715 690,728 678,735"/>
+              <!-- Gold Circuit Vias / Terminal Pads -->
+              <circle cx="624" cy="741" r="2.3" fill="#FFF3C4" stroke="#D4AF37" stroke-width="1"/>
+              <circle cx="552" cy="733" r="2.4" fill="#FFF3C4" stroke="#D4AF37" stroke-width="1"/>
+              <circle cx="504" cy="711" r="2.2" fill="#FFF3C4" stroke="#D4AF37" stroke-width="1"/>
+              <circle cx="588" cy="714" r="1.8" fill="#FFF3C4" stroke="none"/>
+              <circle cx="652" cy="724" r="1.8" fill="#FFF3C4" stroke="none"/>
+            </g>
+
+            <!-- Glowing Red Circuit Traces on Right Half of Pedestal -->
+            <g class="pedestal-traces-red" fill="none" stroke="#FF3B3B" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" filter="url(#kt-glow-red)">
+              <!-- Concentric Red Energy Track on Right Gear Deck -->
+              <path d="M726,724 A168,31 0 0,0 876,696" stroke="#EE1D23" stroke-width="1.7"/>
+              <!-- Radial & Stepped Red PCB Traces onto Right Cogs -->
+              <polyline points="732,712 748,724 776,728 776,740"/>
+              <polyline points="780,706 812,714 838,718 848,732"/>
+              <polyline points="824,698 856,702 888,698 896,710"/>
+              <polyline points="710,715 710,728 722,735"/>
+              <!-- Red Circuit Vias / Terminal Pads -->
+              <circle cx="776" cy="741" r="2.3" fill="#FF7070" stroke="#DC0000" stroke-width="1"/>
+              <circle cx="848" cy="733" r="2.4" fill="#FF7070" stroke="#DC0000" stroke-width="1"/>
+              <circle cx="896" cy="711" r="2.2" fill="#FF7070" stroke="#DC0000" stroke-width="1"/>
+              <circle cx="812" cy="714" r="1.8" fill="#FF7070" stroke="none"/>
+              <circle cx="748" cy="724" r="1.8" fill="#FF7070" stroke="none"/>
+            </g>
+          </g>
+
+          <!-- ================================================================
+               2. Central Vertical Gunmetal Core & Angular 45° Isometric Spires
+               ================================================================ -->
+          <g class="tree-trunk-faceted" stroke-linejoin="round">
+            <!-- Twin Central Vertical Gunmetal Structural Core Pillars & Dark Axis Cleft -->
+            <polygon points="682,340 697,340 697,694 684,694" fill="url(#kt-grad-core-col)" stroke="rgba(203,213,225,0.28)" stroke-width="0.9"/>
+            <polygon points="703,320 718,320 718,694 703,694" fill="url(#kt-grad-blade-dark)" stroke="rgba(203,213,225,0.24)" stroke-width="0.9"/>
+            <!-- Dark Central Architectural Shadow Cleft (x = 697..703) -->
+            <rect x="697" y="328" width="6" height="368" fill="#05070A"/>
+            <!-- 3D Beveled Central Gunmetal Foot Anchoring Core to Pedestal -->
+            <polygon points="703,664 718,672 732,704 704,706" fill="#2A3343" stroke="#64748B" stroke-width="1"/>
+            <polygon points="718,672 732,704 740,702 722,666" fill="#12161E" stroke="#475569" stroke-width="0.9"/>
+
+            <!-- Angular 45°-Slanted Isometric Crystal / Gunmetal Crown Blade Spires -->
+            <!-- 1. Upper-Left Floating-Stem Parallelogram Crystal Plate -->
+            <polygon points="647,232 656,238 656,356 647,348" fill="url(#kt-grad-blade-dark)" stroke="#64748B" stroke-width="1"/>
+            <polygon points="620,172 656,198 656,252 620,226" fill="url(#kt-grad-blade-lit)" stroke="#CBD5E1" stroke-width="1.25"/>
+            <polygon points="626,182 650,199 650,242 626,225" fill="none" stroke="rgba(226,232,240,0.34)" stroke-width="0.85"/>
+
+            <!-- 2. Mid-Left Tall 45°-Slanted Architectural Blade -->
+            <polygon points="656,158 684,184 684,274 668,290 668,366 656,354" fill="url(#kt-grad-blade-mid)" stroke="#CBD5E1" stroke-width="1.2"/>
+            <polygon points="651,164 656,158 656,354 651,349" fill="#475569" stroke="#94A3B8" stroke-width="0.85"/>
+            <polyline points="662,172 678,187 678,270 662,286" fill="none" stroke="rgba(226,232,240,0.3)" stroke-width="0.85"/>
+
+            <!-- 3. Tallest Center-Right Vertical Spire Blade (Apex 716, 126) -->
+            <polygon points="695,148 716,126 716,258 704,270 704,336 695,336" fill="url(#kt-grad-blade-lit)" stroke="#E2E8F0" stroke-width="1.3"/>
+            <polygon points="689,154 695,148 695,336 689,330" fill="#1E2532" stroke="#94A3B8" stroke-width="0.9"/>
+            <polyline points="701,152 710,142 710,254 700,264" fill="none" stroke="rgba(241,245,249,0.42)" stroke-width="0.9"/>
+
+            <!-- 4. Center-Front Iconic Isometric Z-Chevron Crystal Blade -->
+            <polygon points="702,222 674,250 674,296 692,278 692,374 702,364" fill="url(#kt-grad-blade-lit)" stroke="#E2E8F0" stroke-width="1.25"/>
+            <polygon points="692,278 674,296 679,302 692,289" fill="#151B25" stroke="#64748B" stroke-width="0.85"/>
+            <polyline points="698,232 679,251 679,286" fill="none" stroke="rgba(224,242,254,0.48)" stroke-width="0.9"/>
+
+            <!-- 5. Right Stepped Isometric Window Blade -->
+            <polygon points="716,188 745,216 745,308 725,328 725,372 716,362" fill="url(#kt-grad-blade-mid)" stroke="#CBD5E1" stroke-width="1.2"/>
+            <polygon points="722,204 738,220 738,300 722,316" fill="#0B0E14" stroke="#94A3B8" stroke-width="0.95"/>
+            <line x1="725" y1="328" x2="725" y2="372" stroke="#E2E8F0" stroke-width="1"/>
+          </g>
+
+          <!-- ================================================================
+               3. Split-Material Continuous Roots & Forged Collar Cuffs
+               ================================================================ -->
+          <!-- Left Side: Metallic Gold Faceted Roots Anchoring Firmly into Pedestal -->
+          <g class="tree-roots-gold" stroke="#FFF8DC" stroke-width="0.85" stroke-linejoin="round">
+            <!-- Far-Left Wide Flared Metallic Gold Root Buttress -->
+            <polygon points="668,616 620,664 636,670 678,628" fill="url(#kt-grad-gold-bevel-top)"/>
+            <polygon points="620,664 568,690 594,694 636,670" fill="url(#kt-grad-gold-bevel-top)"/>
+            <polygon points="636,670 594,694 612,698 652,672" fill="url(#kt-grad-gold-bevel-shadow)"/>
+            <polygon points="678,628 636,670 652,672 686,634" fill="url(#kt-grad-gold-bevel-shadow)"/>
+
+            <!-- Primary Front-Left Heavy Beveled Gold Root Claw -->
+            <polygon points="676,596 654,650 672,656 692,606" fill="url(#kt-grad-gold-bevel-top)"/>
+            <polygon points="654,650 618,704 644,708 672,656" fill="url(#kt-grad-gold-bevel-top)"/>
+            <polygon points="672,656 644,708 658,706 684,658" fill="url(#kt-grad-gold-bevel-shadow)"/>
+            <polygon points="692,606 672,656 684,658 696,612" fill="url(#kt-grad-gold-bevel-mid)"/>
+
+            <!-- Inner-Left Gold Root Anchor Next to Central Cleft -->
+            <polygon points="695,612 680,666 694,670 697,620" fill="url(#kt-grad-gold-bevel-mid)"/>
+            <polygon points="680,666 668,700 686,700 694,670" fill="url(#kt-grad-gold-bevel-top)"/>
+            <polygon points="694,670 686,700 696,698 697,670" fill="url(#kt-grad-gold-bevel-shadow)"/>
+
+            <!-- Forged Gunmetal/Gold Diagonal Structural Collar Cuff (Left Waist) -->
+            <polygon points="652,620 696,586 697,603 656,636" fill="#1C222E" stroke="#F5DC82" stroke-width="1.1"/>
+            <line x1="656" y1="627" x2="695" y2="595" stroke="#94A3B8" stroke-width="0.9"/>
+          </g>
+
+          <!-- Right Side: Dark Carbon-Fiber / Glowing Red-Edged Faceted Roots -->
+          <g class="tree-roots-carbon" stroke-linejoin="round">
+            <!-- Outer-Right Wide Flared Carbon-Fiber Root Buttress -->
+            <polygon points="732,616 780,664 764,670 722,628" fill="url(#carbon-weave)" stroke="#FF3B3B" stroke-width="1.15"/>
+            <polygon points="780,664 834,690 808,694 764,670" fill="url(#carbon-weave)" stroke="#FF3B3B" stroke-width="1.15"/>
+            <polygon points="764,670 808,694 790,698 748,672" fill="#0A0C12" stroke="#DC0000" stroke-width="0.95"/>
+            <polygon points="722,628 764,670 748,672 714,634" fill="#0B0E14" stroke="#DC0000" stroke-width="0.95"/>
+
+            <!-- Primary Front-Right Heavy Carbon-Fiber Root Claw -->
+            <polygon points="724,596 746,650 728,656 708,606" fill="url(#carbon-weave)" stroke="#FF3B3B" stroke-width="1.15"/>
+            <polygon points="746,650 784,704 758,708 728,656" fill="url(#carbon-weave)" stroke="#FF2E2E" stroke-width="1.15"/>
+            <polygon points="728,656 758,708 744,706 716,658" fill="#0B0E15" stroke="#DC0000" stroke-width="0.95"/>
+            <polygon points="708,606 728,656 716,658 704,612" fill="#10141D" stroke="#DC0000" stroke-width="0.9"/>
+
+            <!-- Inner-Right Carbon-Fiber Root Anchor -->
+            <polygon points="705,612 720,666 706,670 703,620" fill="url(#carbon-weave)" stroke="#FF2E2E" stroke-width="1.05"/>
+            <polygon points="720,666 732,700 714,700 706,670" fill="url(#carbon-weave)" stroke="#FF3B3B" stroke-width="1.1"/>
+
+            <!-- Glowing Red Ridge Seams Along Carbon Roots -->
+            <g fill="none" stroke="#FF3B3B" stroke-width="1.35" stroke-linecap="round" filter="url(#kt-glow-red)">
+              <polyline points="732,616 780,664 834,690"/>
+              <polyline points="724,596 746,650 784,704"/>
+              <polyline points="708,606 728,656 758,708"/>
+            </g>
+
+            <!-- Forged Carbon/Gunmetal Diagonal Structural Collar Cuff (Right Waist) -->
+            <polygon points="704,586 748,620 744,636 703,603" fill="#161B25" stroke="#FF4747" stroke-width="1.1"/>
+            <line x1="705" y1="595" x2="744" y2="627" stroke="#64748B" stroke-width="0.9"/>
+          </g>
+
+          <!-- ================================================================
+               4. Branch 1 (Top-Left Tech): Angular Curving Cyan Crystal Polygons
+               ================================================================ -->
+          <g class="branch-group branch-tech" id="branch-group-tech">
+            <g stroke="#7DD3FC" stroke-width="1.1" stroke-linejoin="round">
+              <!-- Crystal Trunk Socket Anchored Against Upper-Left Core (674..695, 380..452) -->
+              <polygon points="695,382 674,394 674,434 695,452" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="674,394 648,370 642,394 674,434" fill="url(#kt-grad-cyan-core)"/>
+              <polygon points="674,434 642,394 648,412 695,452" fill="url(#kt-grad-cyan-under)"/>
+
+              <!-- Segment 1: Steep 38° Faceted Crystal Climb to Elbow (588, 314..350) -->
+              <polygon points="648,370 588,314 584,332 642,394" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="642,394 584,332 586,350 648,412" fill="url(#kt-grad-cyan-under)"/>
+
+              <!-- Segment 2: Horizontal Crystal Bridge (588 -> 482, y=314..348) -->
+              <polygon points="588,314 534,316 532,331 584,332" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="584,332 532,331 530,348 586,350" fill="url(#kt-grad-cyan-core)"/>
+              <polygon points="534,316 482,316 484,330 532,331" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="532,331 484,330 482,346 530,348" fill="url(#kt-grad-cyan-under)"/>
+
+              <!-- Fork A: Upper Diagonal Crystal Limb Passing Behind 01 Card & Anchoring Beacon (274, 255) -->
+              <polygon points="498,316 440,282 430,294 484,330" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="440,282 372,256 368,269 430,294" fill="url(#kt-grad-cyan-core)"/>
+              <polygon points="372,256 314,250 314,262 368,269" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="314,250 274,255 314,262" fill="url(#kt-grad-cyan-upper)"/>
+              <!-- Secondary Upper Crystal Spurs -->
+              <polygon points="558,315 516,284 514,296 544,316" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="444,296 396,296 402,304 440,304" fill="url(#kt-grad-cyan-core)"/>
+
+              <!-- Fork B: Mid Horizontal Crystal Spear (482 -> 322, 352) + Upper Needle -->
+              <polygon points="484,330 424,344 426,356 482,346" fill="url(#kt-grad-cyan-upper)"/>
+              <polygon points="424,344 366,348 368,358 426,356" fill="url(#kt-grad-cyan-core)"/>
+              <polygon points="366,348 322,352 368,358" fill="url(#kt-grad-cyan-upper)"/>
+              <!-- Upper Horizontal Crystal Needle -->
+              <polygon points="414,342 352,334 358,342 406,348" fill="url(#kt-grad-cyan-upper)"/>
+
+              <!-- Fork C: Lower Sweeping Crystal Sub-Branch (468 -> 358, 392) & Inner Twig -->
+              <polygon points="472,346 414,386 418,396 482,348" fill="url(#kt-grad-cyan-core)"/>
+              <polygon points="414,386 358,392 418,396" fill="url(#kt-grad-cyan-under)"/>
+              <polygon points="524,346 486,374 490,382 534,348" fill="url(#kt-grad-cyan-core)"/>
+              <polygon points="486,374 446,378 490,382" fill="url(#kt-grad-cyan-under)"/>
+            </g>
+
+            <!-- Specular Glowing Cyan Crystal Facet Ridge -->
+            <polyline points="692,418 642,382 584,332 532,331 484,330 434,288 370,262 314,256 274,255"
+                      fill="none" stroke="#E0F2FE" stroke-width="1.4" filter="url(#kt-glow-cyan)"/>
+            <polyline points="484,330 424,350 366,353 322,352"
+                      fill="none" stroke="#BAE6FD" stroke-width="1.15" opacity="0.9"/>
+
+            <!-- Pass 2: Internal PCB Circuit Traces & Open-Circle Terminal Pads -->
+            <g fill="none" stroke="#38BDF8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+              <!-- Internal Crystal-Core PCB Traces -->
+              <polyline points="684,424 640,386 588,339 494,339 426,352 356,352"/>
+              <polyline points="678,402 590,322 504,322 442,288"/>
+              <!-- Outrigger 45/90-Degree PCB Circuit Branches -->
+              <polyline points="552,306 530,286 490,286"/>
+              <polyline points="596,354 572,374 532,374"/>
+              <polyline points="556,350 534,370 502,370"/>
+              <polyline points="454,360 426,398 374,398"/>
+              <polyline points="374,358 348,378 302,378"/>
+              <!-- Upper & Left Card-Framing PCB Bus Traces -->
+              <polyline points="354,214 398,214 416,196 416,174"/>
+              <polyline points="348,200 384,200 402,182 402,174"/>
+              <polyline points="244,296 244,328 326,328 344,344"/>
+              <polyline points="326,328 326,342"/>
+            </g>
+            <!-- Open-Circle Terminal Pads (Solder Vias) -->
+            <g fill="#05070A" stroke="#38BDF8" stroke-width="1.5" filter="url(#kt-glow-cyan)">
+              <circle cx="488" cy="286" r="2.8"/>
+              <circle cx="530" cy="374" r="2.6"/>
+              <circle cx="500" cy="370" r="2.5"/>
+              <circle cx="372" cy="398" r="2.8"/>
+              <circle cx="300" cy="378" r="2.8"/>
+              <circle cx="416" cy="172" r="2.8"/>
+              <circle cx="402" cy="172" r="2.4"/>
+              <circle cx="244" cy="294" r="2.8"/>
+              <circle cx="354" cy="352" r="2.4"/>
+              <circle cx="588" cy="339" r="2.4"/>
+              <circle cx="494" cy="339" r="2.4"/>
+            </g>
+
+            <!-- Pass 2: Translucent Glassmorphic Code/Terminal Window Behind 01 Node Card -->
+            <g class="tech-terminal-backdrop">
+              <rect x="234" y="176" width="114" height="96" rx="7"
+                    fill="rgba(7, 20, 34, 0.76)" stroke="#38BDF8" stroke-width="1.25" filter="url(#kt-glow-cyan)"/>
+              <line x1="234" y1="191" x2="348" y2="191" stroke="rgba(56, 189, 248, 0.48)" stroke-width="1"/>
+              <!-- Traffic-Light Window Controls -->
+              <circle cx="244" cy="183.5" r="2.1" fill="#EF4444"/>
+              <circle cx="252" cy="183.5" r="2.1" fill="#F59E0B"/>
+              <circle cx="260" cy="183.5" r="2.1" fill="#10B981"/>
+              <!-- Terminal Code Lines & Prompt -->
+              <text x="242" y="206" fill="#7DD3FC" font-family="monospace" font-size="9" font-weight="700">&lt; &gt;</text>
+              <line x1="242" y1="216" x2="294" y2="216" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" opacity="0.82"/>
+              <line x1="250" y1="224" x2="314" y2="224" stroke="#7DD3FC" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+              <line x1="250" y1="232" x2="288" y2="232" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" opacity="0.58"/>
+              <line x1="242" y1="240" x2="274" y2="240" stroke="#BAE6FD" stroke-width="1.4" stroke-linecap="round" opacity="0.52"/>
+              <text x="242" y="262" fill="#38BDF8" font-family="monospace" font-size="9.5" opacity="0.85">}</text>
+            </g>
+
+            <circle cx="274" cy="255" r="4.2" fill="#38BDF8" stroke="#E0F2FE" stroke-width="1.3" filter="url(#kt-glow-cyan)"/>
+          </g>
+
+          <!-- ================================================================
+               5. Branch 2 (Top-Right IEEE): Curving Triangular Wireframe Mesh
+                  (Glowing Gold Edges + Deep IEEE Blue #00629B Facets)
+               ================================================================ -->
+          <g class="branch-group branch-ieee" id="branch-group-ieee">
+            <!-- Fine Inner Under-Arm Structural Tendril -->
+            <polyline points="736,398 768,366 798,358" fill="none" stroke="#38BDF8" stroke-width="1.1" opacity="0.55"/>
+
+            <g stroke="#F5A623" stroke-width="1.2" stroke-linejoin="round">
+              <!-- Segment 1: Steep Emergence Up-Right Out of Trunk Cleft (703,404..474 -> 744,342..386) -->
+              <polygon points="703,408 742,344 748,368" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="703,408 748,368 703,444" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="703,444 748,368 754,386" fill="url(#kt-grad-ieee-shadow)"/>
+              <polygon points="703,444 754,386 703,474" fill="url(#kt-grad-ieee-mesh-glass)"/>
+
+              <!-- Segment 2: Curving Arched Shoulder Bend (742..826, 310..386) -->
+              <polygon points="742,344 784,318 788,338" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="742,344 788,338 748,368" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="748,368 788,338 794,354" fill="url(#kt-grad-ieee-shadow)"/>
+              <polygon points="748,368 794,354 754,386" fill="url(#kt-grad-ieee-core)"/>
+
+              <polygon points="784,318 828,310 828,326" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="784,318 828,326 788,338" fill="url(#kt-grad-ieee-mesh-glass)"/>
+              <polygon points="788,338 828,326 830,342" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="788,338 830,342 794,354" fill="url(#kt-grad-ieee-shadow)"/>
+
+              <!-- Segment 3: Horizontal Triangulated Truss Bridge (828 -> 928, 310..342) -->
+              <polygon points="828,310 880,312 878,326" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="828,310 878,326 828,326" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="828,326 878,326 878,342" fill="url(#kt-grad-ieee-shadow)"/>
+              <polygon points="828,326 878,342 830,342" fill="url(#kt-grad-ieee-mesh-glass)"/>
+
+              <polygon points="880,312 928,310 924,325" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="880,312 924,325 878,326" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="878,326 924,325 928,340" fill="url(#kt-grad-ieee-shadow)"/>
+              <polygon points="878,326 928,340 878,342" fill="url(#kt-grad-ieee-core)"/>
+
+              <!-- Fork A: Primary Up-Right Triangulated Limb Passing Behind 02 Card,
+                   Poking Sharp Spire Out Above Card (1052, 188) & Anchoring Beacon (1122, 244) -->
+              <polygon points="928,310 976,268 982,284" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="928,310 982,284 924,325" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="976,268 1018,224 1024,240" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="976,268 1024,240 982,284" fill="url(#kt-grad-ieee-mesh-glass)"/>
+              <!-- Spire Tip Emerging Above Top-Right of 02 Card -->
+              <polygon points="1018,224 1054,188 1024,240" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="1024,240 1054,188 1034,234" fill="url(#kt-grad-ieee-shadow)"/>
+              <!-- Right Connector Facet Arm Anchoring Directly Into 02 Diamond (1122, 244) -->
+              <polygon points="1024,240 1076,236 1076,248 1020,252" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="1076,236 1122,244 1076,248" fill="url(#kt-grad-ieee-lit)"/>
+
+              <!-- Fork B: Outer-Right Triangulated Sub-Limb (924 -> 1088, 366) & Upward Twig -->
+              <polygon points="924,325 988,330 984,344" fill="url(#kt-grad-ieee-core)"/>
+              <polygon points="924,325 984,344 928,340" fill="url(#kt-grad-ieee-shadow)"/>
+              <polygon points="988,330 1044,348 1038,358" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="988,330 1038,358 984,344" fill="url(#kt-grad-ieee-mesh-glass)"/>
+              <polygon points="1044,348 1088,366 1038,358" fill="url(#kt-grad-ieee-core)"/>
+              <!-- Upward Triangulated Gold/Blue Twig -->
+              <polygon points="974,330 1018,302 1002,328" fill="url(#kt-grad-ieee-lit)"/>
+              <polygon points="988,330 1018,302 1002,328" fill="url(#kt-grad-ieee-shadow)"/>
+            </g>
+
+            <!-- Glowing Gold Wireframe Ridge Spine -->
+            <polyline points="703,444 748,368 788,338 828,326 878,326 924,325 982,284 1024,240 1076,242 1122,244"
+                      fill="none" stroke="#FEF08A" stroke-width="1.35" filter="url(#kt-glow-gold)"/>
+
+            <!-- Pass 2: Constellation Network of Interconnected Glowing Gold / Cyan Nodes Around 02 -->
+            <g class="ieee-constellation-net">
+              <!-- Outer Right & Top-Right Constellation Web Surrounding 02 Node Card & Diamond -->
+              <g fill="none" stroke="rgba(245, 166, 35, 0.62)" stroke-width="1.05">
+                <polyline points="1018,196 1068,168 1128,184 1156,238 1136,294 1078,316 1044,284"/>
+                <line x1="1068" y1="168" x2="1122" y2="244"/>
+                <line x1="1128" y1="184" x2="1122" y2="244"/>
+                <line x1="1156" y1="238" x2="1122" y2="244"/>
+                <line x1="1136" y1="294" x2="1122" y2="244"/>
+                <line x1="1078" y1="316" x2="1122" y2="244"/>
+                <line x1="1078" y1="316" x2="1018" y2="302"/>
+                <line x1="1068" y1="168" x2="1084" y2="212"/>
+              </g>
+              <!-- Secondary Cyan Cross-Chords & Inner Constellation Triad -->
+              <g fill="none" stroke="rgba(56, 189, 248, 0.48)" stroke-width="0.95">
+                <polyline points="1068,168 1156,238 1078,316"/>
+                <polyline points="758,262 794,244 824,274 782,288 758,262"/>
+                <line x1="794" y1="244" x2="782" y2="288"/>
+                <line x1="898" y1="276" x2="942" y2="294"/>
+                <line x1="942" y1="294" x2="984" y2="334"/>
+              </g>
+              <!-- Interconnected Glowing Gold & Cyan Constellation Nodes -->
+              <g filter="url(#kt-glow-gold)">
+                <polygon points="1128,176 1134,184 1128,192 1122,184" fill="#FEF08A" stroke="#F5A623" stroke-width="1"/>
+                <polygon points="1078,308 1084,316 1078,324 1072,316" fill="#F5A623" stroke="#FEF08A" stroke-width="1"/>
+                <circle cx="1018" cy="196" r="2.8" fill="#F5A623"/>
+                <circle cx="1044" cy="284" r="2.6" fill="#F5A623"/>
+                <circle cx="794" cy="244" r="2.6" fill="#F5A623"/>
+                <circle cx="942" cy="294" r="2.5" fill="#F5A623"/>
+              </g>
+              <g filter="url(#kt-glow-cyan)">
+                <polygon points="1068,161 1074,168 1068,175 1062,168" fill="#38BDF8" stroke="#E0F2FE" stroke-width="0.9"/>
+                <polygon points="1136,287 1142,294 1136,301 1130,294" fill="#38BDF8" stroke="#E0F2FE" stroke-width="0.9"/>
+                <circle cx="1156" cy="238" r="2.8" fill="#7DD3FC"/>
+                <circle cx="758" cy="262" r="2.4" fill="#38BDF8"/>
+                <circle cx="782" cy="288" r="2.2" fill="#38BDF8"/>
+                <circle cx="824" cy="274" r="2.4" fill="#7DD3FC"/>
+              </g>
+            </g>
+
+            <circle cx="1122" cy="244" r="4.2" fill="#F5A623" stroke="#FEF08A" stroke-width="1.3" filter="url(#kt-glow-gold)"/>
+          </g>
+
+          <!-- ================================================================
+               6. Branch 3 (Bottom-Left Achievements): Continuous Bowed Gold Trunk
+                  -> High Faceted Shoulder Knee -> S-Curve Forks & Trophy Ledge
+               ================================================================ -->
+          <g class="branch-group branch-achievements" id="branch-group-achievements">
+            <g stroke="#FFF8DC" stroke-width="0.85" stroke-linejoin="round">
+              <!-- Bowed Brushed-Gold Left Trunk Wall Rising From Collar Cuff (y=614 -> 468) -->
+              <polygon points="664,616 676,540 695,542 696,608" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="676,540 666,488 688,492 695,542" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <polygon points="666,488 650,454 686,466 688,492" fill="url(#kt-grad-gold-bevel-top)"/>
+              <!-- Deep Shadow Under-Vault Curves on Left Trunk Inner Side -->
+              <polygon points="656,620 656,542 676,540 666,616" fill="url(#kt-grad-gold-bevel-shadow)"/>
+              <polygon points="656,542 652,494 666,488 676,540" fill="url(#kt-grad-gold-bevel-shadow)"/>
+
+              <!-- Muscular High Gold Shoulder Peak / Arch Knee (650,454 -> 610,442 -> 568,444) -->
+              <polygon points="650,454 610,442 612,458 654,474" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="654,474 612,458 608,476 666,496" fill="url(#kt-grad-gold-bevel-shadow)"/>
+              <polygon points="610,442 568,444 574,460 612,458" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="612,458 574,460 572,478 608,476" fill="url(#kt-grad-gold-bevel-mid)"/>
+
+              <!-- Diagonal S-Curve Descent Left (568,444 -> 494,482 -> 434,508) -->
+              <polygon points="568,444 494,482 502,496 574,460" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="574,460 502,496 504,510 572,478" fill="url(#kt-grad-gold-bevel-shadow)"/>
+              <polygon points="494,482 434,508 442,518 502,496" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="502,496 442,518 444,528 504,510" fill="url(#kt-grad-gold-bevel-shadow)"/>
+
+              <!-- Flat Horizontal Beveled Upper Branch Ledge (Ready for Pass 2 Golden Trophy) -->
+              <polygon points="532,466 458,468 464,476 520,476" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="464,476 520,476 512,482 468,482" fill="url(#kt-grad-gold-bevel-shadow)"/>
+
+              <!-- Inner Lower Curving Gold Sub-Twig -->
+              <polygon points="534,494 510,526 518,530 544,492" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <polygon points="510,526 486,542 518,530" fill="url(#kt-grad-gold-bevel-shadow)"/>
+
+              <!-- Fork A: Outer Graceful Up-Curving Reverse Gold Limb (434,508 -> 334,470) + Lateral Twig -->
+              <polygon points="434,508 380,490 384,500 442,518" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="380,490 334,470 384,500" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="384,500 334,470 376,506 436,522" fill="url(#kt-grad-gold-bevel-shadow)"/>
+              <!-- Lateral Gold Twig -->
+              <polygon points="384,498 322,504 334,510 386,506" fill="url(#kt-grad-gold-bevel-mid)"/>
+
+              <!-- Fork B: Card-Engaging Gold Limb Behind 03 Card -> Lower Tip (394,636) & Beacon (312,578) -->
+              <polygon points="444,522 414,562 426,568 452,526" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <polygon points="414,562 394,636 426,568" fill="url(#kt-grad-gold-bevel-shadow)"/>
+              <polygon points="414,562 394,636 410,584" fill="url(#kt-grad-gold-bevel-top)"/>
+              <!-- Crisp Gold Connector Arm Anchoring Directly Into 03 Diamond (312, 578) -->
+              <polygon points="418,566 354,572 354,583 414,580" fill="url(#kt-grad-gold-bevel-top)"/>
+              <polygon points="354,572 312,578 354,583" fill="url(#kt-grad-gold-bevel-top)"/>
+            </g>
+
+            <!-- Specular Brushed-Gold Ridge Highlight -->
+            <polyline points="688,588 684,540 676,490 654,462 612,454 574,458 500,492 440,514 382,496 334,470"
+                      fill="none" stroke="#FFF9DF" stroke-width="1.25" opacity="0.92" filter="url(#kt-glow-gold)"/>
+            <polyline points="444,522 418,572 354,578 312,578"
+                      fill="none" stroke="#FFF3C4" stroke-width="1.15" opacity="0.88"/>
+
+            <!-- Pass 2: Golden Laurel Leaves Sprouting Along Metallic Gold Limbs -->
+            <g class="achieve-laurels" stroke="#FFF9DF" stroke-width="0.65" stroke-linejoin="round">
+              <!-- Outer Upper-Left Fork Laurel Leaves -->
+              <path d="M396,494 C386,478 386,468 396,462 C404,472 404,484 396,494 Z" fill="url(#kt-grad-gold-bevel-top)"/>
+              <path d="M366,484 C354,470 354,458 364,452 C374,462 374,474 366,484 Z" fill="url(#kt-grad-gold-bevel-top)"/>
+              <path d="M342,474 C330,464 326,454 334,446 C344,454 348,464 342,474 Z" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <path d="M364,504 C350,510 342,518 346,526 C358,522 366,514 364,504 Z" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <path d="M340,504 C326,506 318,512 320,520 C332,518 340,512 340,504 Z" fill="url(#kt-grad-gold-bevel-top)"/>
+              <!-- Inner Underside Arch Curving Golden Laurel Sprig -->
+              <path d="M532,508 C550,514 568,504 584,486" fill="none" stroke="#F6DE88" stroke-width="1.2"/>
+              <path d="M542,510 C536,522 542,530 550,528 C552,518 548,512 542,510 Z" fill="url(#kt-grad-gold-bevel-top)"/>
+              <path d="M556,508 C554,520 562,526 570,522 C568,512 562,508 556,508 Z" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <path d="M568,500 C570,510 580,514 586,508 C582,498 574,498 568,500 Z" fill="url(#kt-grad-gold-bevel-top)"/>
+              <path d="M556,504 C548,494 552,484 560,484 C564,492 562,500 556,504 Z" fill="url(#kt-grad-gold-bevel-top)"/>
+              <path d="M570,496 C566,484 574,476 582,478 C582,488 578,494 570,496 Z" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <!-- Lower Emerging Gold Laurel Leaves Beneath 03 Card -->
+              <path d="M416,608 C404,618 400,632 406,642 C418,634 422,620 416,608 Z" fill="url(#kt-grad-gold-bevel-top)"/>
+              <path d="M430,608 C428,620 434,630 442,634 C446,622 440,612 430,608 Z" fill="url(#kt-grad-gold-bevel-mid)"/>
+              <path d="M398,608 C384,612 376,622 378,632 C390,628 398,618 398,608 Z" fill="url(#kt-grad-gold-bevel-mid)"/>
+            </g>
+
+            <!-- Pass 2: Detailed Golden Trophy + Laurel Wreath Perched on Upper Branch Ledge (y=467) -->
+            <g class="achieve-trophy-perch" filter="url(#kt-glow-gold)">
+              <!-- Ceremonial Wreath Framing Trophy -->
+              <g fill="none" stroke="#F6DE88" stroke-width="1.35" stroke-linecap="round">
+                <path d="M475,456 C462,446 462,424 475,414"/>
+                <path d="M511,456 C524,446 524,424 511,414"/>
+              </g>
+              <g fill="#FFF3C4" stroke="#B8860B" stroke-width="0.55">
+                <ellipse cx="465" cy="444" rx="4.2" ry="2" transform="rotate(-35 465 444)"/>
+                <ellipse cx="464" cy="433" rx="4.4" ry="2" transform="rotate(-12 464 433)"/>
+                <ellipse cx="468" cy="422" rx="4.2" ry="2" transform="rotate(24 468 422)"/>
+                <ellipse cx="521" cy="444" rx="4.2" ry="2" transform="rotate(35 521 444)"/>
+                <ellipse cx="522" cy="433" rx="4.4" ry="2" transform="rotate(12 522 433)"/>
+                <ellipse cx="518" cy="422" rx="4.2" ry="2" transform="rotate(-24 518 422)"/>
+              </g>
+              <!-- Trophy Handles -->
+              <path d="M480,420 H472 C471,429 475,435 481,436" fill="none" stroke="#F6DE88" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M506,420 H514 C515,429 511,435 505,436" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>
+              <!-- Sculpted 3D Metallic Gold Chalice Cup -->
+              <path d="M479,416 H507 L504,432 C503,440 498,444 493,444 C488,444 483,440 482,432 Z"
+                    fill="url(#kt-grad-gold-bevel-top)" stroke="#FFF9DF" stroke-width="0.9"/>
+              <path d="M493,416 H507 L504,432 C503,440 498,444 493,444 Z"
+                    fill="url(#kt-grad-gold-bevel-shadow)" opacity="0.45"/>
+              <!-- Trophy Stem & Stepped Plinth Perched Flush on Gold Ledge -->
+              <rect x="490" y="444" width="6" height="10" fill="url(#kt-grad-gold-bevel-mid)" stroke="#FFF3C4" stroke-width="0.6"/>
+              <polygon points="481,454 505,454 508,461 478,461" fill="url(#kt-grad-gold-bevel-top)" stroke="#FFF3C4" stroke-width="0.7"/>
+              <rect x="474" y="461" width="38" height="6" rx="1" fill="url(#kt-grad-gold-bevel-shadow)" stroke="#F6DE88" stroke-width="0.8"/>
+            </g>
+
+            <!-- Sleek Architectural Gold Dossier Callout Plaques Above Limbs -->
+            <g fill="rgba(212, 175, 55, 0.14)" stroke="#F6DE88" stroke-width="1">
+              <polygon points="546,404 594,404 606,418 558,418"/>
+              <line x1="556" y1="411" x2="592" y2="411" stroke="#FFF3C4" stroke-width="0.9" opacity="0.75"/>
+              <polygon points="562,424 608,424 614,434 568,434"/>
+              <rect x="366" y="432" width="58" height="16" rx="2"/>
+              <line x1="373" y1="440" x2="415" y2="440" stroke="#FFF3C4" stroke-width="1.1"/>
+              <rect x="378" y="452" width="62" height="18" rx="2" fill="rgba(18, 15, 8, 0.72)"/>
+              <line x1="386" y1="461" x2="428" y2="461" stroke="#F6DE88" stroke-width="1"/>
+            </g>
+
+            <!-- Pass 2: Luminous Gold-Bordered Certificate / Plaque Graphics Behind 03 Node Card -->
+            <g class="achieve-certificate-backdrop">
+              <!-- Orthogonal Callout Leader Stem -->
+              <polyline points="292,514 292,492 318,492" fill="none" stroke="#F6DE88" stroke-width="1.1" opacity="0.82"/>
+              <circle cx="320" cy="492" r="2.2" fill="#FFF3C4"/>
+              <!-- Upper-Left Luminous Gold Certificate Plaque -->
+              <rect x="246" y="514" width="96" height="64" rx="4"
+                    fill="rgba(28, 22, 10, 0.76)" stroke="#F6DE88" stroke-width="1.3" filter="url(#kt-glow-gold)"/>
+              <rect x="251" y="519" width="86" height="54" rx="2.5"
+                    fill="none" stroke="rgba(255, 243, 196, 0.42)" stroke-width="0.8"/>
+              <line x1="258" y1="530" x2="318" y2="530" stroke="#FFF3C4" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="258" y1="539" x2="326" y2="539" stroke="#F6DE88" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+              <line x1="258" y1="546" x2="314" y2="546" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round" opacity="0.75"/>
+              <line x1="258" y1="553" x2="300" y2="553" stroke="#D4AF37" stroke-width="1.1" stroke-linecap="round" opacity="0.65"/>
+              <!-- Lower-Left Signed Honors Certificate with Ribbon Seal -->
+              <rect x="280" y="594" width="94" height="52" rx="4"
+                    fill="rgba(22, 18, 9, 0.8)" stroke="#D4AF37" stroke-width="1.2"/>
+              <rect x="285" y="599" width="84" height="42" rx="2"
+                    fill="none" stroke="rgba(255, 243, 196, 0.3)" stroke-width="0.75"/>
+              <line x1="292" y1="609" x2="348" y2="609" stroke="#F6DE88" stroke-width="1.3" opacity="0.75"/>
+              <line x1="292" y1="617" x2="336" y2="617" stroke="#D4AF37" stroke-width="1.1" opacity="0.6"/>
+              <!-- Handwritten Gold Signature Flourish & Wax Seal -->
+              <path d="M294,634 C298,626 304,638 310,630 C314,626 316,635 324,632" fill="none" stroke="#FFF3C4" stroke-width="1.15" stroke-linecap="round"/>
+              <circle cx="352" cy="630" r="5" fill="url(#kt-grad-gold-bevel-top)" stroke="#FFF9DF" stroke-width="0.8"/>
+              <polyline points="349,635 347,642 352,639 357,642 355,635" fill="#D4AF37" stroke="none"/>
+            </g>
+
+            <circle cx="312" cy="578" r="4.2" fill="#FFF3C4" stroke="#B8860B" stroke-width="1.4" filter="url(#kt-glow-gold)"/>
+          </g>
+
+          <!-- ================================================================
+               7. Branch 4 (Bottom-Right Personal): Sweeping S-Wave Carbon-Fiber
+                  Ribbon Intertwined with Rosso Corsa Red Aerodynamic Ribbons
+               ================================================================ -->
+          <g class="branch-group branch-personal" id="branch-group-personal">
+            <!-- Fine Upper Aerodynamic Filaments Above First Crest -->
+            <path d="M744,452 C776,422 812,416 848,424" fill="none" stroke="#FF4747" stroke-width="1.4" stroke-linecap="round" opacity="0.72"/>
+            <path d="M754,460 C786,434 824,428 860,434" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1" stroke-linecap="round"/>
+
+            <!-- Under-Weaving Deep Rosso Corsa Ribbon Behind Carbon Valley -->
+            <path d="M826,456 C868,488 914,518 968,518 C1018,516 1062,494 1098,464
+                     C1056,484 1012,502 966,502 C918,502 874,474 838,448 Z"
+                  fill="url(#kt-grad-rosso-deep)" opacity="0.95"/>
+
+            <!-- Primary Sweeping S-Wave Woven Carbon-Fiber Ribbon (Rise Crest -> Valley -> Flare Up-Right) -->
+            <g stroke-linejoin="round">
+              <!-- Main S-Wave Carbon-Fiber Body -->
+              <path d="M704,518 C734,462 778,438 832,448 C886,458 922,504 974,504 C1022,504 1058,484 1092,466
+                       C1056,494 1016,520 966,520 C912,520 874,478 824,472 C776,466 738,496 704,568 Z"
+                    fill="url(#carbon-weave)" stroke="rgba(226,232,240,0.34)" stroke-width="1.15"/>
+              <!-- Crisp Lower Bevel Rim Along Carbon S-Wave -->
+              <path d="M704,554 C736,488 776,462 826,466 C876,472 914,514 968,514 C1016,514 1054,492 1092,466
+                       C1056,494 1016,520 966,520 C912,520 874,478 824,472 C776,466 738,496 704,568 Z"
+                    fill="rgba(5,7,10,0.55)" stroke="rgba(255,59,59,0.48)" stroke-width="0.9"/>
+
+              <!-- Secondary Lower Carbon Sub-Limb Engaging 04 Card & Beacon (1100, 578) -->
+              <path d="M810,474 C856,504 896,536 942,566 C984,592 1034,586 1100,578
+                       C1036,596 978,604 930,576 C886,548 848,512 802,482 Z"
+                    fill="url(#carbon-weave)" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+            </g>
+
+            <!-- Intertwined Flowing Rosso Corsa Red Aerodynamic & Painterly Brushstroke Ribbons -->
+            <!-- Ribbon 1: Wraps Over First Crest & Flicks Upper Wing-Flare Tongue (924, 442) -->
+            <path d="M704,528 C736,456 782,424 844,442 C874,450 902,448 926,442
+                     C898,460 864,462 832,452 C780,438 738,472 704,548 Z"
+                  fill="url(#kt-grad-rosso-bright)"/>
+
+            <!-- Ribbon 2: Broad Dynamic Brushstroke Swooping Through Valley & Flaring Up-Right -->
+            <path d="M824,446 C874,470 916,514 978,508 C1028,502 1066,482 1098,464
+                     C1072,494 1030,520 974,524 C914,528 872,488 818,460 Z"
+                  fill="url(#kt-grad-rosso-bright)" opacity="0.96"/>
+            <!-- Split Painterly Brushstroke Flicks at Upper-Right Tip -->
+            <path d="M982,504 C1022,492 1054,468 1076,446 C1058,472 1028,496 992,510 Z"
+                  fill="url(#kt-grad-rosso-bright)" opacity="0.88"/>
+
+            <!-- Ribbon 3: Flowing Red Painterly Tail Sweeping Behind & Out Beneath 04 Card (1056, 644) -->
+            <path d="M832,484 C880,524 918,572 968,608 C1002,632 1032,642 1062,644
+                     C1024,650 984,642 946,616 C902,584 868,534 822,492 Z"
+                  fill="url(#kt-grad-rosso-bright)" opacity="0.92"/>
+            <!-- Red Connector Spur Anchoring Directly Into 04 Diamond Beacon (1100, 578) -->
+            <path d="M966,574 C1014,574 1058,574 1100,578 C1058,584 1014,586 962,584 Z"
+                  fill="url(#kt-grad-rosso-bright)"/>
+
+            <!-- Glowing Rosso Corsa Specular Edge Filaments -->
+            <path d="M708,532 C740,460 784,432 842,446 C872,454 900,452 924,444"
+                  fill="none" stroke="#FF6B6B" stroke-width="1.45" stroke-linecap="round" filter="url(#kt-glow-red)"/>
+            <path d="M840,464 C886,494 926,518 980,514 C1028,510 1064,490 1096,466"
+                  fill="none" stroke="#FF5C5C" stroke-width="1.5" stroke-linecap="round" filter="url(#kt-glow-red)"/>
+
+            <!-- Pass 2: Dynamic Red Paint Streak Trailing From Paintbrush Tip & Speed Accents -->
+            <path d="M1044,442 C1024,464 996,486 958,504 C990,494 1022,476 1054,452 Z"
+                  fill="url(#kt-grad-rosso-bright)" opacity="0.92" filter="url(#kt-glow-red)"/>
+            <circle cx="1062" cy="436" r="2.2" fill="#FF4747" opacity="0.85"/>
+            <circle cx="1074" cy="444" r="1.6" fill="#FF6B6B" opacity="0.75"/>
+            <path d="M852,516 C892,506 936,522 978,536" fill="none" stroke="rgba(255, 71, 71, 0.36)" stroke-width="1.1" stroke-dasharray="5 5"/>
+
+            <circle cx="1100" cy="578" r="4.2" fill="#DC0000" stroke="#FFE4E4" stroke-width="1.3" filter="url(#kt-glow-red)"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Layer 3: Floating Pure-SVG Relics & Clickable Node Cards Layer (translateZ(45px)) -->
+      <div class="tree-ui-layer">
+        <!-- ================= QUADRANT 1 RELICS: PROJECTS & TECH ================= -->
+        <!-- Floating Glowing {...} Icon + Micro Tech HUD Block -->
+        <div class="tree-relic relic--tech" data-relic="code-braces" aria-hidden="true" style="--rx: 41.4%; --ry: 24.4%; --rw: 74px; --rdur: 5.4s; --rdelay: -0.7s;">
+          <svg viewBox="0 0 88 76" fill="none">
+            <text x="12" y="24" fill="#7DD3FC" font-family="monospace" font-size="22" font-weight="700" letter-spacing="1">{...}</text>
+            <rect x="6" y="32" width="76" height="38" rx="4" fill="rgba(7, 18, 30, 0.78)" stroke="rgba(56, 189, 248, 0.65)" stroke-width="1.2"/>
+            <line x1="12" y1="42" x2="66" y2="42" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="12" y1="50" x2="56" y2="50" stroke="#7DD3FC" stroke-width="1.1" stroke-linecap="round" opacity="0.75"/>
+            <line x1="12" y1="58" x2="70" y2="58" stroke="#38BDF8" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+            <circle cx="74" cy="42" r="2" fill="#38BDF8"/>
+          </svg>
+        </div>
+
+        <!-- Floating Glowing </> Code Tag Pill -->
+        <div class="tree-relic relic--tech" data-relic="code-slash" aria-hidden="true" style="--rx: 21.8%; --ry: 38.0%; --rw: 54px; --rdur: 6.1s; --rdelay: -2.2s;">
+          <svg viewBox="0 0 64 36" fill="none">
+            <rect x="1.5" y="1.5" width="61" height="33" rx="6" fill="rgba(7, 18, 30, 0.8)" stroke="#38BDF8" stroke-width="1.35"/>
+            <text x="32" y="23" text-anchor="middle" fill="#BAE6FD" font-family="monospace" font-size="14" font-weight="700">&lt;/&gt;</text>
+          </svg>
+        </div>
+
+        <!-- Floating Wireframe 3D Isometric Cube -->
+        <div class="tree-relic relic--tech" data-relic="wireframe-cube" aria-hidden="true" style="--rx: 27.8%; --ry: 40.6%; --rw: 42px; --rdur: 5.7s; --rdelay: -3.6s;">
+          <svg viewBox="0 0 52 52" fill="none" stroke="#38BDF8" stroke-width="1.45" stroke-linejoin="round">
+            <polygon points="26,5 45,15.5 45,36.5 26,47 7,36.5 7,15.5" fill="rgba(56, 189, 248, 0.1)"/>
+            <polyline points="7,15.5 26,26 45,15.5"/>
+            <line x1="26" y1="26" x2="26" y2="47"/>
+            <polyline points="7,36.5 26,26 45,36.5" stroke-opacity="0.4" stroke-dasharray="2.5 2.5"/>
+            <circle cx="26" cy="5" r="2" fill="#BAE6FD" stroke="none"/>
+            <circle cx="26" cy="26" r="2" fill="#38BDF8" stroke="none"/>
+            <circle cx="45" cy="15.5" r="1.8" fill="#BAE6FD" stroke="none"/>
+            <circle cx="7" cy="15.5" r="1.8" fill="#BAE6FD" stroke="none"/>
+          </svg>
+        </div>
+
+        <!-- ================= QUADRANT 2 RELICS: IEEE & VOLUNTEERING ================= -->
+        <!-- Floating Geodesic Wireframe Polyhedron Near Upper-Right Spire -->
+        <div class="tree-relic relic--ieee" data-relic="ieee-polyhedron" aria-hidden="true" style="--rx: 54.6%; --ry: 23.2%; --rw: 46px; --rdur: 6.2s; --rdelay: -1.4s;">
+          <svg viewBox="0 0 56 56" fill="none" stroke-linejoin="round">
+            <polygon points="28,4 48,16 48,40 28,52 8,40 8,16" fill="rgba(0, 98, 155, 0.16)" stroke="#38BDF8" stroke-width="1.2"/>
+            <polygon points="28,4 42,26 28,52 14,26" fill="rgba(0, 98, 155, 0.22)" stroke="#F5A623" stroke-width="1.1"/>
+            <polyline points="8,16 42,26 48,16 M8,40 14,26 48,40 M14,26 42,26" stroke="rgba(253, 230, 138, 0.65)" stroke-width="0.9"/>
+            <circle cx="28" cy="4" r="2.2" fill="#FEF08A"/>
+            <circle cx="48" cy="16" r="2" fill="#38BDF8"/>
+            <circle cx="8" cy="16" r="2" fill="#38BDF8"/>
+            <circle cx="28" cy="52" r="2.2" fill="#F5A623"/>
+          </svg>
+        </div>
+
+        <!-- Floating Hero Faceted 3D Crystal Diamond Above IEEE Arch -->
+        <div class="tree-relic relic--ieee" data-relic="ieee-crystal-hero" aria-hidden="true" style="--rx: 59.0%; --ry: 36.8%; --rw: 38px; --rdur: 5.5s; --rdelay: -2.8s;">
+          <svg viewBox="0 0 50 74" fill="none" stroke-linejoin="round">
+            <polygon points="25,4 44,34 25,70 6,34" fill="rgba(0, 98, 155, 0.58)" stroke="#F5A623" stroke-width="1.4"/>
+            <polygon points="25,4 34,34 25,70 16,34" fill="rgba(56, 189, 248, 0.28)" stroke="#FEF08A" stroke-width="1"/>
+            <polyline points="6,34 16,34 34,34 44,34" stroke="#FEF08A" stroke-width="1.1"/>
+            <line x1="25" y1="4" x2="25" y2="70" stroke="rgba(224, 242, 254, 0.72)" stroke-width="0.9"/>
+          </svg>
+        </div>
+
+        <!-- Pair of Floating Faceted 3D Crystal Diamonds Beneath IEEE Truss -->
+        <div class="tree-relic relic--ieee" data-relic="ieee-crystal-duo" aria-hidden="true" style="--rx: 64.2%; --ry: 45.4%; --rw: 112px; --rdur: 6.4s; --rdelay: -0.5s;">
+          <svg viewBox="0 0 120 48" fill="none" stroke-linejoin="round">
+            <!-- Left Suspended Crystal -->
+            <polygon points="18,4 30,22 18,44 6,22" fill="rgba(0, 98, 155, 0.65)" stroke="#F5A623" stroke-width="1.3"/>
+            <polyline points="18,4 18,44 M6,22 30,22" stroke="#7DD3FC" stroke-width="0.9"/>
+            <!-- Right Suspended Crystal -->
+            <polygon points="100,8 111,24 100,42 89,24" fill="rgba(0, 98, 155, 0.65)" stroke="#F5A623" stroke-width="1.3"/>
+            <polyline points="100,8 100,42 M89,24 111,24" stroke="#FEF08A" stroke-width="0.9"/>
+          </svg>
+        </div>
+
+        <!-- Crisp Floating IEEE Kite / Diamond Emblem -->
+        <div class="tree-relic relic--ieee" data-relic="ieee-kite" aria-hidden="true" style="--rx: 73.0%; --ry: 40.4%; --rw: 46px; --rdur: 5.2s; --rdelay: -3.4s;">
+          <svg viewBox="0 0 56 60" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="28,4 50,28 28,56 6,28" fill="rgba(0, 42, 74, 0.84)" stroke="#F5A623" stroke-width="1.6"/>
+            <polygon points="28,10 44,28 28,49 12,28" fill="none" stroke="rgba(56, 189, 248, 0.55)" stroke-width="0.9"/>
+            <!-- IEEE Upward Arrow & Orbiting Ring Cue -->
+            <path d="M28,15 V43 M22,22 L28,14 L34,22" stroke="#FEF08A" stroke-width="1.75"/>
+            <ellipse cx="28" cy="30" rx="11.5" ry="5.2" stroke="#7DD3FC" stroke-width="1.35"/>
+            <circle cx="28" cy="30" r="2.2" fill="#F5A623" stroke="none"/>
+          </svg>
+        </div>
+
+        <!-- ================= QUADRANT 3 RELICS: ACHIEVEMENTS ================= -->
+        <!-- Floating 4-Point Champagne-Gold Star Glints -->
+        <div class="tree-relic relic--achievements" data-relic="gold-stars-upper" aria-hidden="true" style="--rx: 31.8%; --ry: 51.8%; --rw: 38px; --rdur: 5.1s; --rdelay: -1.1s;">
+          <svg viewBox="0 0 46 42" fill="none">
+            <path d="M16,4 C17,12 20,15 28,16 C20,17 17,20 16,28 C15,20 12,17 4,16 C12,15 15,12 16,4 Z" fill="#FFF3C4" stroke="#D4AF37" stroke-width="0.9"/>
+            <path d="M35,20 C35.5,25 37,26.5 42,27 C37,27.5 35.5,29 35,34 C34.5,29 33,27.5 28,27 C33,26.5 34.5,25 35,20 Z" fill="#F6DE88"/>
+          </svg>
+        </div>
+        <div class="tree-relic relic--achievements" data-relic="gold-stars-lower" aria-hidden="true" style="--rx: 19.6%; --ry: 63.2%; --rw: 34px; --rdur: 5.9s; --rdelay: -2.9s;">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20,5 C21,14 24,17 33,18 C24,19 21,22 20,31 C19,22 16,19 7,18 C16,17 19,14 20,5 Z" fill="#FFF3C4" stroke="#B8860B" stroke-width="0.9"/>
+          </svg>
+        </div>
+
+        <!-- ================= QUADRANT 4 RELICS: PERSONAL & PASSIONS ================= -->
+        <!-- 1. Sharp F1 Racing Helmet -->
+        <div class="tree-relic relic--personal" data-relic="f1-helmet" aria-hidden="true" style="--rx: 63.6%; --ry: 52.8%; --rw: 48px; --rdur: 5.3s; --rdelay: -1.6s;">
+          <svg viewBox="0 0 64 52" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Rosso Corsa Aerodynamic Shell -->
+            <path d="M10,36 C10,18 20,8 34,8 C47,8 54,16 55,28 L57,38 C57,43 53,46 47,46 H17 C12,46 10,42 10,36 Z"
+                  fill="#B91C1C" stroke="#FF5C5C" stroke-width="1.6"/>
+            <!-- White Racing Livery Stripe -->
+            <path d="M14,24 C22,16 34,13 48,16" stroke="#FFFFFF" stroke-width="2.4" opacity="0.9"/>
+            <path d="M15,40 H48" stroke="#FFFFFF" stroke-width="1.6" opacity="0.8"/>
+            <!-- Smoked Iridium Visor & Specular Highlight -->
+            <path d="M29,22 H53 L55,31 H29 C25,31 24,22 29,22 Z" fill="#0B0F17" stroke="#E2E8F0" stroke-width="1.3"/>
+            <path d="M32,25 H49" stroke="#38BDF8" stroke-width="1.3" opacity="0.8"/>
+            <!-- Aero Chin Vent -->
+            <line x1="44" y1="36" x2="52" y2="36" stroke="#FCA5A5" stroke-width="1.3"/>
+          </svg>
+        </div>
+
+        <!-- 2A. First Waving Checkered Flag (Upper) -->
+        <div class="tree-relic relic--personal" data-relic="checkered-flag-top" aria-hidden="true" style="--rx: 68.0%; --ry: 54.8%; --rw: 52px; --rdur: 5.8s; --rdelay: -0.9s;">
+          <svg viewBox="0 0 68 58" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="16" y1="52" x2="26" y2="10" stroke="#CBD5E1" stroke-width="2.2"/>
+            <circle cx="26.5" cy="9" r="2.2" fill="#F8FAFC"/>
+            <!-- Waving Cloth Silhouette -->
+            <path d="M26,11 C36,6 45,14 58,10 L53,34 C41,38 32,30 21,35 Z" fill="#0F131A" stroke="#E2E8F0" stroke-width="1.2"/>
+            <!-- Waving Checkered Squares -->
+            <polygon points="26,11 34,9 32,17 24,19" fill="#F8FAFC"/>
+            <polygon points="42,10 50,11 48,19 40,18" fill="#F8FAFC"/>
+            <polygon points="32,17 40,18 38,26 30,25" fill="#F8FAFC"/>
+            <polygon points="48,19 56,18 54,26 46,27" fill="#F8FAFC"/>
+            <polygon points="22,27 30,25 28,33 21,35" fill="#F8FAFC"/>
+            <polygon points="38,26 46,27 44,34 36,33" fill="#F8FAFC"/>
+          </svg>
+        </div>
+
+        <!-- 2B. Second Waving Checkered Flag (Lower Arch) -->
+        <div class="tree-relic relic--personal" data-relic="checkered-flag-low" aria-hidden="true" style="--rx: 59.8%; --ry: 61.6%; --rw: 42px; --rdur: 6.3s; --rdelay: -3.1s;">
+          <svg viewBox="0 0 60 52" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="46" y1="48" x2="36" y2="10" stroke="#94A3B8" stroke-width="2"/>
+            <path d="M36,11 C27,8 19,16 8,13 L13,34 C24,37 31,29 41,32 Z" fill="#0F131A" stroke="#CBD5E1" stroke-width="1.15"/>
+            <polygon points="36,11 28,10 30,18 38,19" fill="#F8FAFC"/>
+            <polygon points="21,12 13,13 15,20 23,19" fill="#F8FAFC"/>
+            <polygon points="30,18 23,19 25,26 32,25" fill="#F8FAFC"/>
+            <polygon points="15,20 9,21 11,28 17,27" fill="#F8FAFC"/>
+            <polygon points="39,25 32,25 34,31 41,32" fill="#F8FAFC"/>
+            <polygon points="25,26 17,27 19,33 27,32" fill="#F8FAFC"/>
+          </svg>
+        </div>
+
+        <!-- 3. Artist Paintbrush Trailing a Red Paint Streak -->
+        <div class="tree-relic relic--personal" data-relic="paintbrush" aria-hidden="true" style="--rx: 74.4%; --ry: 54.6%; --rw: 54px; --rdur: 5.5s; --rdelay: -2.1s;">
+          <svg viewBox="0 0 68 58" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Sweeping Red Paint Streak -->
+            <path d="M6,50 C14,44 20,38 26,34 C22,42 15,49 4,54 Z" fill="#DC0000"/>
+            <!-- Wooden Brush Handle -->
+            <path d="M58,8 L31,32 L26,27 L53,4 C56,3 59,5 58,8 Z" fill="#7C2D12" stroke="#FDBA74" stroke-width="1"/>
+            <!-- Metallic Ferrule -->
+            <polygon points="31,32 26,27 21,31 26,36" fill="#CBD5E1" stroke="#64748B" stroke-width="0.9"/>
+            <!-- Red-Loaded Tapered Bristles -->
+            <path d="M21,31 L26,36 C21,42 15,43 10,44 C12,38 15,34 21,31 Z" fill="#DC0000" stroke="#FF6B6B" stroke-width="1"/>
+          </svg>
+        </div>
+
+        <!-- 4. Bold Italic Motorsport Driver Numbers: 33, 44 & 16 -->
+        <div class="tree-relic relic--personal" data-relic="driver-33" aria-hidden="true" style="--rx: 80.8%; --ry: 58.2%; --rw: 42px; --rdur: 5.9s; --rdelay: -0.4s;">
+          <svg viewBox="0 0 54 32" fill="none">
+            <text x="27" y="25" text-anchor="middle" fill="#FF2E2E" stroke="#7F0404" stroke-width="0.8" font-family="'Space Grotesk', sans-serif" font-size="25" font-weight="800" font-style="italic" letter-spacing="-1">33</text>
+          </svg>
+        </div>
+        <div class="tree-relic relic--personal" data-relic="driver-44" aria-hidden="true" style="--rx: 74.6%; --ry: 62.6%; --rw: 40px; --rdur: 6.2s; --rdelay: -2.6s;">
+          <svg viewBox="0 0 54 32" fill="none">
+            <text x="27" y="25" text-anchor="middle" fill="#EF4444" stroke="#450A0A" stroke-width="0.8" font-family="'Space Grotesk', sans-serif" font-size="25" font-weight="800" font-style="italic" letter-spacing="-1">44</text>
+          </svg>
+        </div>
+        <div class="tree-relic relic--personal" data-relic="driver-16" aria-hidden="true" style="--rx: 73.2%; --ry: 70.6%; --rw: 40px; --rdur: 5.4s; --rdelay: -3.9s;">
+          <svg viewBox="0 0 54 32" fill="none">
+            <text x="27" y="25" text-anchor="middle" fill="#FFFFFF" stroke="#DC0000" stroke-width="1.1" font-family="'Space Grotesk', sans-serif" font-size="25" font-weight="800" font-style="italic" letter-spacing="-1">16</text>
+          </svg>
+        </div>
+
+        <!-- 5. Vinyl Record Peeking Out of an Album Sleeve + Lower Vinyl Disc Cue -->
+        <div class="tree-relic relic--personal" data-relic="vinyl-sleeve" aria-hidden="true" style="--rx: 66.2%; --ry: 69.6%; --rw: 58px; --rdur: 5.7s; --rdelay: -1.3s;">
+          <svg viewBox="0 0 70 52" fill="none">
+            <!-- Vinyl LP Peeking Out -->
+            <circle cx="46" cy="26" r="19" fill="#0E1015" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
+            <circle cx="46" cy="26" r="14.5" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="0.9"/>
+            <circle cx="46" cy="26" r="10.5" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.9"/>
+            <circle cx="46" cy="26" r="6" fill="#DC0000" stroke="#FF6B6B" stroke-width="0.8"/>
+            <circle cx="46" cy="26" r="1.8" fill="#05070A"/>
+            <!-- Tilted Graphic Red & Black Album Sleeve -->
+            <g transform="rotate(-8 22 26)">
+              <rect x="6" y="7" width="34" height="38" rx="2.5" fill="#7F1D1D" stroke="#FF4747" stroke-width="1.3"/>
+              <polygon points="6,26 40,14 40,45 6,45" fill="#18080B" opacity="0.65"/>
+              <line x1="11" y1="15" x2="29" y2="15" stroke="#FFFFFF" stroke-width="1.8" opacity="0.85"/>
+              <line x1="11" y1="21" x2="23" y2="21" stroke="#FCA5A5" stroke-width="1.2"/>
+            </g>
+          </svg>
+        </div>
+        <div class="tree-relic relic--personal" data-relic="vinyl-disc-low" aria-hidden="true" style="--rx: 76.0%; --ry: 78.2%; --rw: 36px; --rdur: 6.5s; --rdelay: -4.1s;">
+          <svg viewBox="0 0 44 44" fill="none">
+            <circle cx="22" cy="22" r="19" fill="#0E1015" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/>
+            <circle cx="22" cy="22" r="14" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="0.9"/>
+            <circle cx="22" cy="22" r="9.5" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.9"/>
+            <circle cx="22" cy="22" r="5.5" fill="#DC0000"/>
+            <circle cx="22" cy="22" r="1.6" fill="#05070A"/>
+          </svg>
+        </div>
+
+        <!-- 6. Subtle FC Barcelona & Club Africain Crest Cues -->
+        <div class="tree-relic relic--personal" data-relic="fcb-crest" aria-hidden="true" style="--rx: 68.8%; --ry: 79.4%; --rw: 34px; --rdur: 6.0s; --rdelay: -1.9s;">
+          <svg viewBox="0 0 42 46" fill="none" stroke-linejoin="round">
+            <path d="M6,7 H36 V25 C36,34 29,40 21,43 C13,40 6,34 6,25 Z" fill="#0A1224" stroke="#EDBB00" stroke-width="1.5"/>
+            <path d="M7,23 H35" stroke="#EDBB00" stroke-width="1.6"/>
+            <!-- Blaugrana Stripes -->
+            <rect x="9" y="24" width="4.5" height="13" fill="#004D98"/>
+            <rect x="14.5" y="24" width="4.5" height="16" fill="#A50044"/>
+            <rect x="20" y="24" width="4.5" height="17" fill="#004D98"/>
+            <rect x="25.5" y="24" width="4.5" height="15" fill="#A50044"/>
+            <text x="21" y="18.5" text-anchor="middle" fill="#EDBB00" font-family="monospace" font-size="8.5" font-weight="700">FCB</text>
+          </svg>
+        </div>
+        <div class="tree-relic relic--personal" data-relic="ca-crest" aria-hidden="true" style="--rx: 80.2%; --ry: 80.8%; --rw: 36px; --rdur: 5.6s; --rdelay: -3.3s;">
+          <svg viewBox="0 0 44 44" fill="none" stroke-linejoin="round">
+            <path d="M7,7 H37 V24 C37,33 30,38 22,41 C14,38 7,33 7,24 Z" fill="#180709" stroke="#FFFFFF" stroke-width="1.4"/>
+            <!-- Club Africain Red & White Diagonal Stripes -->
+            <path d="M9,26 L27,9 M11,33 L35,11 M18,38 L35,21" stroke="#E30613" stroke-width="3.2"/>
+            <path d="M10,18 L20,9 M14,35 L35,16" stroke="#FFFFFF" stroke-width="1.4" opacity="0.88"/>
+            <text x="22" y="25" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="800">CA</text>
+          </svg>
+        </div>
+
+        <!-- ================= 4 CLICKABLE GLOWING NODE CARDS ================= -->
+        <!-- 1. Top-Left: Projects & Tech (Glowing Cyan Diamond #38BDF8) -->
+        <a href="tech.html" class="corner-node corner-node--left corner-node--tech node-tech">
+          <span class="node-beacon" aria-hidden="true">
+            <span class="node-beacon-diamond"></span>
+          </span>
+          <span class="node-plaque">
+            <span class="node-code">01 // PROJECTS &amp; TECH</span>
+            <span class="node-meta-sub">Terminal Workspace &amp; Tech Stack</span>
+          </span>
+        </a>
+
+        <!-- 2. Top-Right: IEEE & Volunteering (Glowing Gold & IEEE Blue Diamond) -->
+        <a href="ieee.html" class="corner-node corner-node--right corner-node--ieee node-ieee">
+          <span class="node-beacon" aria-hidden="true">
+            <span class="node-beacon-diamond"></span>
+          </span>
+          <span class="node-plaque">
+            <span class="node-code">02 // IEEE &amp; VOLUNTEERING</span>
+            <span class="node-meta-sub">Leadership, Societies &amp; Global Grid</span>
+          </span>
+        </a>
+
+        <!-- 3. Bottom-Left: Achievements (Glowing Warm Gold Diamond #D4AF37) -->
+        <a href="achievements.html" class="corner-node corner-node--left corner-node--achievements node-achievements">
+          <span class="node-beacon" aria-hidden="true">
+            <span class="node-beacon-diamond"></span>
+          </span>
+          <span class="node-plaque">
+            <span class="node-code">03 // ACHIEVEMENTS</span>
+            <span class="node-meta-sub">Editorial Honors &amp; Dossiers</span>
+          </span>
+        </a>
+
+        <!-- 4. Bottom-Right: Personal & Passions (Glowing Rosso Corsa Red Diamond #DC0000) -->
+        <a href="personal.html" class="corner-node corner-node--right corner-node--personal node-personal">
+          <span class="node-beacon" aria-hidden="true">
+            <span class="node-beacon-diamond"></span>
+          </span>
+          <span class="node-plaque">
+            <span class="node-code">04 // PERSONAL &amp; PASSIONS</span>
+            <span class="node-meta-sub">Studio, F1, Art &amp; Vinyl Crate</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <p class="stage-kbd-hint">Click any node to engage theme</p>
+  </main>
+
+  <!-- ======================================================================
+       Native HTML Hero Contact Modal (#hero-contact-popover — 0% JS)
+       ====================================================================== -->
+  <div id="hero-contact-popover" class="hero-contact-popover" popover aria-labelledby="hero-contact-title">
+    <div class="hero-popover-sheet">
+      <header class="hero-popover-bar">
+        <span class="hero-popover-kicker">// DIRECT CHANNELS &bull; @RAYENSAID</span>
+        <button
+          type="button"
+          class="hero-popover-close"
+          popovertarget="hero-contact-popover"
+          popovertargetaction="hide"
+          aria-label="Close contact dialog">
+          ESC &times;
+        </button>
+      </header>
+
+      <div class="hero-popover-body">
+        <h3 id="hero-contact-title">Connect with Mohamed Rayen Said</h3>
+        <p class="hero-popover-lead">
+          Open to software architecture, AIoT &amp; embedded engineering collaborations, venture partnerships, and IEEE technical initiatives.
+        </p>
+
+        <div class="hero-contact-links">
+          <a class="hero-contact-link" href="mailto:rayen.said@example.com">
+            <span class="hero-contact-label">
+              <span class="hero-contact-k">Email</span>
+              <span class="hero-contact-v">rayen.said@example.com</span>
+            </span>
+            <span class="hero-contact-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a class="hero-contact-link" href="https://github.com/rayensaid" target="_blank" rel="noopener noreferrer">
+            <span class="hero-contact-label">
+              <span class="hero-contact-k">GitHub</span>
+              <span class="hero-contact-v">github.com/rayensaid</span>
+            </span>
+            <span class="hero-contact-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+
+          <a class="hero-contact-link" href="https://linkedin.com/in/rayensaid" target="_blank" rel="noopener noreferrer">
+            <span class="hero-contact-label">
+              <span class="hero-contact-k">LinkedIn</span>
+              <span class="hero-contact-v">linkedin.com/in/rayensaid</span>
+            </span>
+            <span class="hero-contact-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Persistent Pure-HTML Spotify Playlist Dock (z-index: 9999 — 0% JS)
+       ====================================================================== -->
+  <details class="spotify-dock">
+    <summary class="spotify-dock-pill" aria-label="Toggle Spotify studio playlist player">
+      <span class="dock-mini-vinyl" aria-hidden="true"></span>
+      <span class="dock-pill-meta">
+        <span class="dock-now-playing">
+          <span class="dock-pulse-dot" aria-hidden="true"></span>
+          Now Playing
+        </span>
+        <span class="dock-label-closed">Studio Playlist</span>
+        <span class="dock-label-open">Hide Player</span>
+      </span>
+      <span class="dock-chevron" aria-hidden="true">&#9652;</span>
+    </summary>
+
+    <div class="spotify-dock-panel">
+      <div class="spotify-panel-bar">
+        <span class="spotify-panel-title">Studio Soundtrack // Spotify</span>
+        <span class="spotify-panel-badge">0% JS</span>
+      </div>
+      <!-- REPLACE_WITH_YOUR_SPOTIFY_PLAYLIST_URL -->
+      <iframe
+        class="spotify-embed-frame"
+        title="Living Portfolio Tree Spotify Playlist"
+        src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0XUsuxWHRQd?utm_source=generator&amp;theme=0"
+        width="100%"
+        height="352"
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </div>
+  </details>
+</body>
+</html>

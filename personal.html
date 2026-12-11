@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" class="page-personal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Studio, Hobbies & Easter Eggs — Framed painting studies, Formula 1 pit-wall telemetry, football heritage badges, and a 3D CSS vinyl crate.">
+  <title>04 // Personal & Passions — Mohamed Rayen Said</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tree-mark.svg">
+
+  <!-- Typography (with resilient local system font fallbacks in shared.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Clean Modular Pure-CSS Architecture (0% JavaScript) -->
+  <link rel="stylesheet" href="styles/shared.css">
+  <link rel="stylesheet" href="styles/universes.css">
+</head>
+<body class="universe-page universe-personal">
+  <!-- Universe 4 Backdrop: Sporty / Artsy Red Floating Cues (Painting, F1, Motorsport, FCB & CA) -->
+  <div class="universe-backdrop" id="backdrop-personal" aria-hidden="true">
+    <!-- 1. Paintbrush & Paint-Splatter Silhouette -->
+    <div class="drift-icon" data-logo="paintbrush" style="--x: 6%; --y: 16%; --size: 94px; --alpha: 0.16; --icon-color: #FDE68A; --icon-glow: rgba(255,215,0,0.35); --dur: 20s; --delay: -2s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M50 10 L26 34 L30 38 L54 14 Z"/>
+        <path d="M26 34 C19 35 15 41 14 49 C22 48 28 45 30 38 Z"/>
+        <circle cx="14" cy="24" r="3" fill="currentColor" stroke="none"/>
+        <circle cx="22" cy="18" r="2" fill="currentColor" stroke="none"/>
+        <circle cx="44" cy="46" r="2.5" fill="currentColor" stroke="none"/>
+      </svg>
+    </div>
+    <!-- 2. F1 Racing Helmet -->
+    <div class="drift-icon" data-logo="f1-helmet" style="--x: 84%; --y: 15%; --size: 98px; --alpha: 0.17; --icon-color: #FFFFFF; --icon-glow: rgba(255,242,0,0.42); --dur: 18s; --delay: -5s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 38 C12 21 23 12 36 12 C48 12 54 20 54 31 L56 42 C56 46 53 49 48 49 H18 C14 49 12 45 12 38 Z"/>
+        <path d="M32 25 H53 L55 34 H32 C28 34 27 25 32 25 Z" fill="rgba(255,242,0,0.2)"/>
+        <path d="M16 39 H49"/>
+      </svg>
+    </div>
+    <!-- 3. F1 Speed Emblem & Checkered Flag -->
+    <div class="drift-icon drift-icon--deep" data-logo="f1-flag" style="--x: 46%; --y: 12%; --size: 104px; --alpha: 0.14; --icon-color: #FFFFFF; --icon-glow: rgba(255,255,255,0.35); --dur: 22s; --delay: -9s;">
+      <svg viewBox="0 0 90 56" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 38 L26 16 H52 M18 38 L32 22 H48 M56 16 L40 38"/>
+        <rect x="60" y="14" width="22" height="16"/>
+        <path d="M60 22 H82 M67 14 V30 M75 14 V30 M60 14 V44"/>
+      </svg>
+    </div>
+    <!-- 4. Apex Curb Stripes, Racing Line Arc & Sector Markers (LH44, CL16, MV33) -->
+    <div class="drift-icon drift-icon--deep" data-logo="apex-curb" style="--x: 8%; --y: 50%; --size: 112px; --alpha: 0.14; --icon-color: #FFF200; --icon-glow: rgba(255,242,0,0.3); --dur: 24s; --delay: -4s;">
+      <svg viewBox="0 0 110 74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M8 54 C30 20 68 18 102 44" stroke="#FFFFFF" stroke-dasharray="6 5"/>
+        <path d="M14 58 C34 28 66 26 96 48" stroke-width="3.2"/>
+        <text x="16" y="16" fill="#FFFFFF" stroke="none" font-family="monospace" font-size="8.5" font-weight="700" letter-spacing="1.2">LH44 // CL16 // MV33</text>
+      </svg>
+    </div>
+    <!-- 5. FC Barcelona Blaugrana Shield Cue -->
+    <div class="drift-icon" data-logo="fcb-crest" style="--x: 13%; --y: 80%; --size: 90px; --alpha: 0.16; --icon-color: #EDBB00; --icon-glow: rgba(0,77,152,0.55); --dur: 21s; --delay: -7s;">
+      <svg viewBox="0 0 64 72" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M10 10 H54 V42 C54 54 44 62 32 67 C20 62 10 54 10 42 Z"/>
+        <path d="M10 34 H54 M22 34 V61 M32 34 V66 M42 34 V61" stroke="#60A5FA"/>
+        <text x="32" y="26" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.2">FCB</text>
+      </svg>
+    </div>
+    <!-- 6. Club Africain Red & White Diagonal Crest Cue -->
+    <div class="drift-icon" data-logo="ca-crest" style="--x: 82%; --y: 76%; --size: 92px; --alpha: 0.17; --icon-color: #FFFFFF; --icon-glow: rgba(255,255,255,0.4); --dur: 19s; --delay: -3s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="32" cy="32" r="24"/>
+        <path d="M15 49 L49 15 M10 38 L38 10 M26 54 L54 26" stroke-width="2.2"/>
+        <text x="32" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1.5">CA 1920</text>
+      </svg>
+    </div>
+    <!-- 7. Secondary Right Motorsport Sector Telemetry Cue -->
+    <div class="drift-icon drift-icon--deep" data-logo="sector-telemetry" style="--x: 86%; --y: 48%; --size: 96px; --alpha: 0.13; --icon-color: #FCA5A5; --icon-glow: rgba(220,0,0,0.45); --dur: 23s; --delay: -10s;">
+      <svg viewBox="0 0 96 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <rect x="6" y="10" width="84" height="44" rx="6"/>
+        <path d="M16 40 L30 24 L42 34 L58 18 L80 30"/>
+        <text x="48" y="49" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="8" font-weight="700" letter-spacing="1.2">APEX // DRS</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="branch-fragment" id="fragment-personal" aria-hidden="true">
+    <svg class="fragment-tendrils" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <path class="tendril-main" vector-effect="non-scaling-stroke" stroke-width="2.8"
+            d="M720 880 C760 680 880 560 1100 475 C1240 420 1345 370 1425 300 M720 880 C680 680 560 560 340 475 C200 420 95 370 15 300"/>
+      <path class="tendril-fine" vector-effect="non-scaling-stroke" stroke-width="1.4"
+            d="M920 555 C1060 630 1200 710 1375 815 M520 555 C380 630 240 710 65 815 M720 580 C780 430 860 300 985 160 M720 580 C660 430 580 300 455 160"/>
+      <circle class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" cx="1100" cy="475" r="6"/>
+      <circle class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" cx="340" cy="475" r="6"/>
+      <circle class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" cx="720" cy="580" r="6"/>
+    </svg>
+  </div>
+
+  <!-- ======================================================================
+       WORKSPACE 04: PERSONAL & PASSIONS (#panel-personal — Matte Charcoal)
+       ====================================================================== -->
+  <main class="branch-panel" id="panel-personal" aria-labelledby="heading-panel-personal">
+    <div class="panel-topbar">
+      <div class="topbar-left">
+        <a href="index.html#tree" class="back-to-tree">&larr; Back to Tree</a>
+      </div>
+      <span class="panel-workspace-tag">04 // PERSONAL &amp; PASSIONS</span>
+    </div>
+
+    <div class="panel-container">
+      <header class="panel-header">
+        <span class="panel-kicker">Workspace 04 // Studio &amp; Motorsport Craft</span>
+        <h1 id="heading-panel-personal">Personal Studio, Hobbies &amp; Easter Eggs</h1>
+        <p class="panel-lead">
+          Framed painting studies, Formula 1 pit-wall telemetry and driver tributes, football heritage badges, and a
+          spinning 3D vinyl crate crafted entirely in CSS.
+        </p>
+      </header>
+
+      <div class="personal-grid">
+        <!-- Top Full-Width Stage: F1 5-Red-Lights Start Gantry -->
+        <div class="personal-span-stage float-card">
+          <div class="f1-gantry" tabindex="0" role="region" aria-label="Formula 1 five red lights start gantry — hover or focus to trigger lights out sequence">
+            <div class="f1-gantry-head">
+              <span class="f1-gantry-title">FIA F1 Start Gantry // Formation Lap Ready</span>
+              <span class="f1-gantry-hint">Hover or Focus to Trigger Sequence</span>
+            </div>
+
+            <div class="gantry-truss" aria-hidden="true">
+              <div class="gantry-pod">
+                <span class="gantry-lens"></span>
+                <span class="gantry-lens gantry-lamp"></span>
+              </div>
+              <div class="gantry-pod">
+                <span class="gantry-lens"></span>
+                <span class="gantry-lens gantry-lamp"></span>
+              </div>
+              <div class="gantry-pod">
+                <span class="gantry-lens"></span>
+                <span class="gantry-lens gantry-lamp"></span>
+              </div>
+              <div class="gantry-pod">
+                <span class="gantry-lens"></span>
+                <span class="gantry-lens gantry-lamp"></span>
+              </div>
+              <div class="gantry-pod">
+                <span class="gantry-lens"></span>
+                <span class="gantry-lens gantry-lamp"></span>
+              </div>
+            </div>
+
+            <div class="gantry-footer">
+              <span class="gantry-go-banner">Lights out and away we go!</span>
+              <div class="gantry-sector-dots" aria-hidden="true">
+                <span class="sector-pill sector-pill--green">S1 28.4</span>
+                <span class="sector-pill sector-pill--green">S2 31.1</span>
+                <span class="sector-pill sector-pill--purple">S3 18.9</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 04.A: Painting Studio -->
+        <article class="studio-card studio-card--painting float-card">
+          <div class="studio-card-meta">
+            <span>Studio Easel // Painting</span>
+            <span class="studio-badge">04.A</span>
+          </div>
+          <h3>Canvas Studies &amp; Studio Sketches</h3>
+          <p>
+            Outside terminals and circuit boards, painting grounds my eye for color harmony, light gradients, and
+            tactile composition&mdash;framed here with layered museum matting.
+          </p>
+
+          <div class="painting-gallery">
+            <figure class="framed-artwork">
+              <div class="picture-frame">
+                <div class="picture-aperture">
+                  <img src="assets/art-mediterranean-dusk.svg" alt="Mediterranean Dusk acrylic study in cobalt, crimson, and warm ochre" width="420" height="300" loading="lazy">
+                </div>
+              </div>
+              <figcaption class="artwork-placard">
+                <span class="artwork-title">Mediterranean Dusk</span>
+                <span class="artwork-medium">Acrylic &amp; Gouache on Canvas</span>
+              </figcaption>
+            </figure>
+
+            <figure class="framed-artwork">
+              <div class="picture-frame">
+                <div class="picture-aperture">
+                  <img src="assets/art-circuit-study.svg" alt="Apex and Canopy ink and watercolor study combining tree branches with racing lines" width="420" height="300" loading="lazy">
+                </div>
+              </div>
+              <figcaption class="artwork-placard">
+                <span class="artwork-title">Apex &amp; Canopy Study</span>
+                <span class="artwork-medium">Ink, Charcoal &amp; Crimson Wash</span>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Card 04.B: F1 Pit Wall Telemetry Toggle -->
+        <article class="studio-card f1-telemetry-card float-card">
+          <div class="studio-card-meta">
+            <span>F1 Pit Wall // Live Telemetry</span>
+            <span class="studio-badge">04.B</span>
+          </div>
+          <h3>Constructor Livery Telemetry Deck</h3>
+          <p>
+            Toggle between Scuderia Ferrari and Oracle Red Bull Racing liveries below&mdash;driven entirely by CSS
+            radio buttons and <code>:has()</code> custom property switching.
+          </p>
+
+          <fieldset class="livery-toggle-group">
+            <legend class="sr-only">Choose Formula 1 pit wall livery</legend>
+
+            <input class="sr-only" type="radio" name="f1-livery" id="livery-ferrari" value="ferrari" checked>
+            <label class="livery-pill" for="livery-ferrari">
+              <span class="livery-swatch livery-swatch--ferrari" aria-hidden="true"></span>
+              Scuderia Ferrari
+            </label>
+
+            <input class="sr-only" type="radio" name="f1-livery" id="livery-redbull" value="redbull">
+            <label class="livery-pill" for="livery-redbull">
+              <span class="livery-swatch livery-swatch--redbull" aria-hidden="true"></span>
+              Oracle Red Bull Racing
+            </label>
+          </fieldset>
+
+          <div class="telemetry-team-banner telemetry-team-ferrari">
+            <span class="team-code">SCUDERIA FERRARI // SF-26 MARANELLO</span>
+            <span class="tire-compound">
+              <span class="tire-ring" aria-hidden="true"></span>
+              SOFT C5
+            </span>
+          </div>
+
+          <div class="telemetry-team-banner telemetry-team-redbull">
+            <span class="team-code">ORACLE RED BULL RACING // RB22 PIT WALL</span>
+            <span class="tire-compound">
+              <span class="tire-ring tire-ring--medium" aria-hidden="true"></span>
+              MEDIUM C3
+            </span>
+          </div>
+
+          <div class="f1-rpm-strip" aria-hidden="true">
+            <span class="rpm-led"></span>
+            <span class="rpm-led"></span>
+            <span class="rpm-led"></span>
+            <span class="rpm-led"></span>
+            <span class="rpm-led rpm-led--red"></span>
+            <span class="rpm-led rpm-led--red"></span>
+            <span class="rpm-led rpm-led--red"></span>
+            <span class="rpm-led rpm-led--red"></span>
+            <span class="rpm-led rpm-led--purple"></span>
+            <span class="rpm-led rpm-led--purple"></span>
+            <span class="rpm-led rpm-led--purple"></span>
+            <span class="rpm-led rpm-led--purple"></span>
+          </div>
+
+          <div class="f1-telemetry-grid">
+            <div class="f1-metric">
+              <span class="f1-metric-k">Speed Trap</span>
+              <span class="f1-metric-v f1-metric-v--accent">342 KM/H</span>
+            </div>
+            <div class="f1-metric">
+              <span class="f1-metric-k">Gear / RPM</span>
+              <span class="f1-metric-v">8TH // 12,140</span>
+            </div>
+            <div class="f1-metric">
+              <span class="f1-metric-k">Qualifying Lap</span>
+              <span class="f1-metric-v f1-metric-v--accent">1:18.402</span>
+            </div>
+            <div class="f1-metric">
+              <span class="f1-metric-k">Aero / ERS</span>
+              <span class="f1-metric-v">DRS OPEN &bull; 98%</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 04.C: F1 Driver 3D Flip Badges (LH44, CL16, MV33) -->
+        <article class="studio-card float-card">
+          <div class="studio-card-meta">
+            <span>F1 Drivers // 3D Flip Tributes</span>
+            <span class="studio-badge">04.C</span>
+          </div>
+          <h3>Grid Icons: LH44, CL16 &amp; MV33</h3>
+          <p>
+            Hover or focus any racing number badge to flip it 180&deg; in true CSS 3D space and reveal driver colors
+            and a personal motorsport tribute.
+          </p>
+
+          <div class="driver-badges-grid">
+            <!-- LH44 -->
+            <div class="driver-flip driver-flip--lh44" tabindex="0" role="group" aria-label="LH44 Lewis Hamilton 3D tribute badge">
+              <div class="driver-flip-inner">
+                <div class="driver-face driver-face--front">
+                  <span class="driver-code">LH44</span>
+                  <span class="driver-num">44</span>
+                  <span class="driver-front-cue">Flip 180&deg; &rarr;</span>
+                </div>
+                <div class="driver-face driver-face--back">
+                  <span class="driver-name">Lewis Hamilton</span>
+                  <p class="driver-quote">&ldquo;Still I Rise&rdquo; &mdash; wet-weather artistry, tire-whispering mastery, and 7x world champion poise.</p>
+                  <span class="driver-tag">LH44 // ICON</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- CL16 -->
+            <div class="driver-flip driver-flip--cl16" tabindex="0" role="group" aria-label="CL16 Charles Leclerc 3D tribute badge">
+              <div class="driver-flip-inner">
+                <div class="driver-face driver-face--front">
+                  <span class="driver-code">CL16</span>
+                  <span class="driver-num">16</span>
+                  <span class="driver-front-cue">Flip 180&deg; &rarr;</span>
+                </div>
+                <div class="driver-face driver-face--back">
+                  <span class="driver-name">Charles Leclerc</span>
+                  <p class="driver-quote">&ldquo;Il Predestinato&rdquo; &mdash; fearless one-lap pace on the ragged edge from Monaco to Monza.</p>
+                  <span class="driver-tag">CL16 // FERRARI</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- MV33 -->
+            <div class="driver-flip driver-flip--mv33" tabindex="0" role="group" aria-label="MV33 Max Verstappen 3D tribute badge">
+              <div class="driver-flip-inner">
+                <div class="driver-face driver-face--front">
+                  <span class="driver-code">MV33</span>
+                  <span class="driver-num">33</span>
+                  <span class="driver-front-cue">Flip 180&deg; &rarr;</span>
+                </div>
+                <div class="driver-face driver-face--back">
+                  <span class="driver-name">Max Verstappen</span>
+                  <p class="driver-quote">&ldquo;Simply Lovely&rdquo; &mdash; metronomic lap precision, late-braking conviction, and relentless racecraft.</p>
+                  <span class="driver-tag">MV33 // RED BULL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 04.D: Formative Milestones & Football Clubs -->
+        <article class="studio-card float-card">
+          <div class="studio-card-meta">
+            <span>Marking Points &amp; Football</span>
+            <span class="studio-badge">04.D</span>
+          </div>
+          <h3>Formative Milestones &amp; Club Heritage</h3>
+
+          <ol class="marking-points-list">
+            <li class="marking-point">
+              <span class="marking-era">Spark // Hardware Curiosity</span>
+              <span class="marking-text">Took apart my first radio and microcontroller kit, discovering how code bends physical hardware.</span>
+            </li>
+            <li class="marking-point">
+              <span class="marking-era">Craft // Late-Night Studio</span>
+              <span class="marking-text">Paired engineering semesters with acrylic painting and typography sketchbooks for creative balance.</span>
+            </li>
+            <li class="marking-point">
+              <span class="marking-era">Passion // Matchday Rhythm</span>
+              <span class="marking-text">Shaped by the collective energy of stadium football&mdash;from historic Tunis derbies to European nights.</span>
+            </li>
+          </ol>
+
+          <div class="football-easter-eggs">
+            <!-- FC Barcelona -->
+            <div class="club-easter-egg club-badge--fcb" tabindex="0" role="group" aria-label="FC Barcelona easter egg badge" aria-describedby="fcb-motto-tooltip">
+              <span id="fcb-motto-tooltip" class="fcb-tooltip" role="tooltip">M&eacute;s que un club</span>
+              <div class="fcb-ribbon" aria-hidden="true"></div>
+              <div class="club-body">
+                <span class="fcb-crest-3d" aria-hidden="true">FCB</span>
+                <div>
+                  <span class="club-name">FC Barcelona</span>
+                  <span class="club-sub">Blaugrana &bull; Hover for motto</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Club Africain -->
+            <div class="club-easter-egg club-badge--ca" tabindex="0" role="group" aria-label="Club Africain red and white easter egg banner">
+              <div class="ca-banner" aria-hidden="true"></div>
+              <div class="club-body">
+                <span class="ca-crest" aria-hidden="true">CA</span>
+                <div>
+                  <span class="club-name">Club Africain</span>
+                  <span class="club-sub">Bab Jedid &bull; Est. 1920</span>
+                </div>
+              </div>
+              <p class="ca-caption">El Ghalia &mdash; Red &amp; White pride, timeless devotion, and Tunis football heritage.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bottom Full-Width Stage: Music 3D Vinyl Crate -->
+        <div class="personal-span-stage float-card">
+          <section class="vinyl-crate-panel" aria-labelledby="heading-vinyl-crate">
+            <header class="vinyl-crate-header">
+              <div>
+                <span class="panel-kicker">Audio Crate // Heavy Rotation</span>
+                <h3 id="heading-vinyl-crate">3D Vinyl Crate &amp; Favorite Artists</h3>
+              </div>
+              <span class="vinyl-crate-sub">Hover or focus any sleeve to slide &amp; spin its vinyl record</span>
+            </header>
+
+            <div class="vinyl-crate-grid">
+              <!-- 1. Tame Impala -->
+              <div class="vinyl-slot vinyl-slot--tame" tabindex="0" role="group" aria-label="Tame Impala vinyl record sleeve">
+                <div class="vinyl-disc" aria-hidden="true">
+                  <div class="vinyl-rotor"></div>
+                </div>
+                <div class="vinyl-sleeve sleeve--tame">
+                  <div class="sleeve-top">
+                    <span>LP 01 // PSYCH</span>
+                    <span>33 RPM</span>
+                  </div>
+                  <div class="sleeve-title-block">
+                    <span class="sleeve-artist">Tame Impala</span>
+                    <span class="sleeve-era">CURRENTS // IRIDESCENT WAVES</span>
+                  </div>
+                  <div class="sleeve-reveal">
+                    <span class="reveal-kicker">Favorite Track</span>
+                    <span class="reveal-track">&ldquo;Let It Happen&rdquo;</span>
+                    <p class="reveal-lyric">&ldquo;All this running around&hellip;&rdquo; &mdash; shimmering synth currents for late-night builds.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Travis Scott / Cactus Jack -->
+              <div class="vinyl-slot vinyl-slot--travis" tabindex="0" role="group" aria-label="Travis Scott and Cactus Jack vinyl record sleeve">
+                <div class="vinyl-disc" aria-hidden="true">
+                  <div class="vinyl-rotor"></div>
+                </div>
+                <div class="vinyl-sleeve sleeve--travis">
+                  <div class="sleeve-top">
+                    <span>LP 02 // RODEO</span>
+                    <span>CJ-01</span>
+                  </div>
+                  <span class="cactus-stamp">CACTUS JACK</span>
+                  <div class="sleeve-title-block">
+                    <span class="sleeve-artist">Travis Scott</span>
+                    <span class="sleeve-era">CACTUS JACK // DESERT SONICS</span>
+                  </div>
+                  <div class="sleeve-reveal">
+                    <span class="reveal-kicker">Favorite Track</span>
+                    <span class="reveal-track">&ldquo;90210&rdquo;</span>
+                    <p class="reveal-lyric">Cactus Jack nocturnal beat switches, distorted guitars, and panoramic atmosphere.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. KTYB -->
+              <div class="vinyl-slot vinyl-slot--ktyb" tabindex="0" role="group" aria-label="KTYB Tunisian underground hip-hop vinyl sleeve">
+                <div class="vinyl-disc" aria-hidden="true">
+                  <div class="vinyl-rotor"></div>
+                </div>
+                <div class="vinyl-sleeve sleeve--ktyb">
+                  <div class="sleeve-top">
+                    <span>SIDE A // TUNIS</span>
+                    <span>TAPE 03</span>
+                  </div>
+                  <div class="ktyb-cassette-reels" aria-hidden="true">
+                    <span class="reel-hub"></span>
+                    <span class="reel-hub"></span>
+                  </div>
+                  <div class="sleeve-title-block">
+                    <span class="sleeve-artist">KTYB</span>
+                    <span class="sleeve-era">UNDERGROUND // TUNISIAN HIP-HOP</span>
+                  </div>
+                  <div class="sleeve-reveal">
+                    <span class="reveal-kicker">Heavy Rotation</span>
+                    <span class="reveal-track">&ldquo;Mouch Kifhom&rdquo;</span>
+                    <p class="reveal-lyric">Raw Tunis underground cadence, boom-bap grit, and razor-sharp lyrical flow.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. The Alchemist -->
+              <div class="vinyl-slot vinyl-slot--alchemist" tabindex="0" role="group" aria-label="The Alchemist vintage 45rpm vinyl record sleeve">
+                <div class="vinyl-disc" aria-hidden="true">
+                  <div class="vinyl-rotor"></div>
+                </div>
+                <div class="vinyl-sleeve sleeve--alchemist">
+                  <div class="sleeve-top">
+                    <span>ALC RECORDS</span>
+                    <span>45 RPM</span>
+                  </div>
+                  <div class="sleeve-title-block">
+                    <span class="sleeve-artist">The Alchemist</span>
+                    <span class="sleeve-era">SAMPLE DIGGING // CRATE WAX</span>
+                  </div>
+                  <div class="sleeve-reveal">
+                    <span class="reveal-kicker">Favorite Cut</span>
+                    <span class="reveal-track">&ldquo;E. Coli&rdquo; (ft. Earl)</span>
+                    <p class="reveal-lyric">Dusty vinyl soul chops, hypnotic drumless loops, and pure crate-digging alchemy.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5. Kanye West -->
+              <div class="vinyl-slot vinyl-slot--kanye" tabindex="0" role="group" aria-label="Kanye West minimalist high-fashion vinyl record sleeve">
+                <div class="vinyl-disc" aria-hidden="true">
+                  <div class="vinyl-rotor"></div>
+                </div>
+                <div class="vinyl-sleeve sleeve--kanye">
+                  <div class="sleeve-top">
+                    <span>ARCHIVE // ERA</span>
+                    <span>LP 05</span>
+                  </div>
+                  <div class="sleeve-title-block">
+                    <span class="sleeve-artist">Kanye West</span>
+                    <span class="sleeve-era">MINIMALIST PALETTE // MAXIMAL SOUND</span>
+                  </div>
+                  <div class="sleeve-reveal">
+                    <span class="reveal-kicker">Favorite Track</span>
+                    <span class="reveal-track">&ldquo;Runaway&rdquo;</span>
+                    <p class="reveal-lyric">One stark piano key evolving into cinematic, genre-defining production architecture.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 6. Kendrick Lamar -->
+              <div class="vinyl-slot vinyl-slot--kendrick" tabindex="0" role="group" aria-label="Kendrick Lamar editorial crimson and monochrome vinyl sleeve">
+                <div class="vinyl-disc" aria-hidden="true">
+                  <div class="vinyl-rotor"></div>
+                </div>
+                <div class="vinyl-sleeve sleeve--kendrick">
+                  <div class="sleeve-top">
+                    <span>EDITORIAL // PRESS</span>
+                    <span>LP 06</span>
+                  </div>
+                  <div class="sleeve-title-block">
+                    <span class="sleeve-artist">Kendrick Lamar</span>
+                    <span class="sleeve-era">MONOCHROME &amp; CRIMSON // LYRICISM</span>
+                  </div>
+                  <div class="sleeve-reveal">
+                    <span class="reveal-kicker">Favorite Track</span>
+                    <span class="reveal-track">&ldquo;PRIDE.&rdquo;</span>
+                    <p class="reveal-lyric">Pulitzer-winning storytelling, shifting tempos, and surgical verse structure.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======================================================================
+       Persistent Pure-HTML Spotify Playlist Dock (z-index: 9999 — 0% JS)
+       ====================================================================== -->
+  <details class="spotify-dock">
+    <summary class="spotify-dock-pill" aria-label="Toggle Spotify studio playlist player">
+      <span class="dock-mini-vinyl" aria-hidden="true"></span>
+      <span class="dock-pill-meta">
+        <span class="dock-now-playing">
+          <span class="dock-pulse-dot" aria-hidden="true"></span>
+          Now Playing
+        </span>
+        <span class="dock-label-closed">Studio Playlist</span>
+        <span class="dock-label-open">Hide Player</span>
+      </span>
+      <span class="dock-chevron" aria-hidden="true">&#9652;</span>
+    </summary>
+
+    <div class="spotify-dock-panel">
+      <div class="spotify-panel-bar">
+        <span class="spotify-panel-title">Studio Soundtrack // Spotify</span>
+        <span class="spotify-panel-badge">0% JS</span>
+      </div>
+      <!-- REPLACE_WITH_YOUR_SPOTIFY_PLAYLIST_URL -->
+      <iframe
+        class="spotify-embed-frame"
+        title="Living Portfolio Tree Spotify Playlist"
+        src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0XUsuxWHRQd?utm_source=generator&amp;theme=0"
+        width="100%"
+        height="352"
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </div>
+  </details>
+</body>
+</html>

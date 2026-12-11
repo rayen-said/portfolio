@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" class="page-ieee">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IEEE & Volunteering Journey — Student Branch leadership, IEEE Day worldwide sprints, technical workshops, and Region 8 conference impact.">
+  <title>02 // IEEE & Volunteering — Mohamed Rayen Said</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tree-mark.svg">
+
+  <!-- Typography (with resilient local system font fallbacks in shared.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Clean Modular Pure-CSS Architecture (0% JavaScript) -->
+  <link rel="stylesheet" href="styles/shared.css">
+  <link rel="stylesheet" href="styles/universes.css">
+</head>
+<body class="universe-page universe-ieee">
+  <!-- Universe 2 Backdrop: Floating Glowing IEEE & Technical Society Outline SVGs -->
+  <div class="universe-backdrop" id="backdrop-ieee" aria-hidden="true">
+    <!-- 1. IEEE Master Kite Logo -->
+    <div class="drift-icon" data-logo="ieee-kite" style="--x: 7%; --y: 16%; --size: 92px; --alpha: 0.16; --icon-color: #FFFFFF; --icon-glow: rgba(56,189,248,0.55); --dur: 20s; --delay: -2s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="32,6 54,28 32,58 10,28"/>
+        <path d="M32 14 V48 M23 24 L32 15 L41 24 M21 34 C26 29 38 29 43 34"/>
+      </svg>
+    </div>
+    <!-- 2. IEEE Day Emblem -->
+    <div class="drift-icon" data-logo="ieee-day" style="--x: 84%; --y: 15%; --size: 90px; --alpha: 0.17; --icon-color: #F5A623; --icon-glow: rgba(245,166,35,0.5); --dur: 18s; --delay: -6s;">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="32" cy="32" r="14"/>
+        <ellipse cx="32" cy="32" rx="7" ry="14"/>
+        <path d="M18 32 H46 M32 8 V14 M32 50 V56 M8 32 H14 M50 32 H56 M15 15 L19 19 M45 45 L49 49 M49 15 L45 19 M19 45 L15 49"/>
+      </svg>
+    </div>
+    <!-- 3. IEEE PES (Power & Energy Society) -->
+    <div class="drift-icon drift-icon--deep" data-logo="ieee-pes" style="--x: 47%; --y: 12%; --size: 96px; --alpha: 0.13; --icon-color: #BAE6FD; --icon-glow: rgba(56,189,248,0.45); --dur: 23s; --delay: -10s;">
+      <svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="6" y="8" width="68" height="48" rx="8"/>
+        <path d="M16 32 Q24 18 32 32 T48 32 T64 32"/>
+        <path d="M36 16 L31 28 H39 L34 40" stroke="#F5A623"/>
+        <text x="40" y="51" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.5">IEEE PES</text>
+      </svg>
+    </div>
+    <!-- 4. IEEE IAS (Industry Applications Society) -->
+    <div class="drift-icon drift-icon--deep" data-logo="ieee-ias" style="--x: 9%; --y: 52%; --size: 92px; --alpha: 0.13; --icon-color: #FFFFFF; --icon-glow: rgba(56,189,248,0.42); --dur: 22s; --delay: -4s;">
+      <svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="40" cy="27" r="11"/>
+        <circle cx="40" cy="27" r="4"/>
+        <path d="M40 12 V16 M40 38 V42 M25 27 H29 M51 27 H55 M29 16 L32 19 M48 35 L51 38 M51 16 L48 19 M32 35 L29 38"/>
+        <text x="40" y="56" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.5">IEEE IAS</text>
+      </svg>
+    </div>
+    <!-- 5. IEEE IES (Industrial Electronics Society) -->
+    <div class="drift-icon" data-logo="ieee-ies" style="--x: 86%; --y: 48%; --size: 92px; --alpha: 0.15; --icon-color: #7DD3FC; --icon-glow: rgba(56,189,248,0.48); --dur: 19s; --delay: -8s;">
+      <svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="24" y="13" width="32" height="26" rx="4"/>
+        <path d="M32 7 V13 M40 7 V13 M48 7 V13 M32 39 V45 M40 39 V45 M48 39 V45 M16 21 H24 M16 31 H24 M56 21 H64 M56 31 H64"/>
+        <path d="M32 26 H36 L39 20 L43 32 L46 26 H49"/>
+        <text x="40" y="57" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.5">IEEE IES</text>
+      </svg>
+    </div>
+    <!-- 6. IEEE Computer Society -->
+    <div class="drift-icon" data-logo="ieee-cs" style="--x: 16%; --y: 80%; --size: 96px; --alpha: 0.15; --icon-color: #FFFFFF; --icon-glow: rgba(245,166,35,0.42); --dur: 21s; --delay: -12s;">
+      <svg viewBox="0 0 84 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="42,8 62,20 62,36 42,48 22,36 22,20"/>
+        <path d="M34 23 L28 28 L34 33 M50 23 L56 28 L50 33 M44 21 L40 35"/>
+        <text x="42" y="59" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="8.5" font-weight="700" letter-spacing="1.2">IEEE CS</text>
+      </svg>
+    </div>
+    <!-- 7. IEEE RAS (Robotics & Automation Society) -->
+    <div class="drift-icon drift-icon--deep" data-logo="ieee-ras" style="--x: 78%; --y: 79%; --size: 92px; --alpha: 0.13; --icon-color: #BAE6FD; --icon-glow: rgba(56,189,248,0.45); --dur: 24s; --delay: -3s;">
+      <svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 44 H56 M32 44 L36 28 L50 18 L57 22"/>
+        <circle cx="36" cy="28" r="4"/>
+        <circle cx="50" cy="18" r="3.5"/>
+        <path d="M56 17 L62 15 M57 22 L62 25"/>
+        <text x="40" y="57" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.5">IEEE RAS</text>
+      </svg>
+    </div>
+    <!-- 8. IEEE WIE (Women in Engineering) -->
+    <div class="drift-icon drift-icon--deep" data-logo="ieee-wie" style="--x: 49%; --y: 83%; --size: 88px; --alpha: 0.12; --icon-color: #F5A623; --icon-glow: rgba(245,166,35,0.4); --dur: 20s; --delay: -7s;">
+      <svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="40" cy="25" r="14"/>
+        <path d="M28 21 C34 29 46 29 52 21 M28 29 C34 21 46 21 52 29"/>
+        <text x="40" y="54" text-anchor="middle" fill="currentColor" stroke="none" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.5">IEEE WIE</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="branch-fragment" id="fragment-ieee" aria-hidden="true">
+    <svg class="fragment-tendrils" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <path class="tendril-main" vector-effect="non-scaling-stroke" stroke-width="2.6"
+            d="M720 880 C740 650 840 470 1080 340 C1220 265 1330 210 1420 145 M720 880 C690 670 590 520 360 420 C220 355 110 300 30 235"/>
+      <path class="tendril-fine" vector-effect="non-scaling-stroke" stroke-width="1.4"
+            d="M890 445 C1020 520 1160 600 1350 725 M550 510 C420 585 260 665 110 755 M720 490 C780 360 850 250 960 135"/>
+      <polygon class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" points="1080,331 1089,340 1080,349 1071,340"/>
+      <polygon class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" points="360,411 369,420 360,429 351,420"/>
+      <polygon class="tendril-node" vector-effect="non-scaling-stroke" stroke-width="1.6" points="1160,591 1169,600 1160,609 1151,600"/>
+    </svg>
+  </div>
+
+  <!-- ======================================================================
+       WORKSPACE 02: IEEE & VOLUNTEERING (#panel-ieee — Deep IEEE Navy & Gold)
+       ====================================================================== -->
+  <main class="branch-panel" id="panel-ieee" aria-labelledby="heading-panel-ieee">
+    <div class="panel-topbar">
+      <div class="topbar-left">
+        <a href="index.html#tree" class="back-to-tree">&larr; Back to Tree</a>
+      </div>
+      <span class="panel-workspace-tag">02 // IEEE &amp; VOLUNTEERING</span>
+    </div>
+
+    <div class="panel-container">
+      <header class="panel-header">
+        <div class="ieee-header-emblem">
+          <span class="ieee-header-kite" aria-hidden="true"></span>
+          <span class="panel-kicker">Workspace 02 // Global Network &amp; Leadership</span>
+        </div>
+        <h1 id="heading-panel-ieee">IEEE &amp; Volunteering Journey</h1>
+        <p class="panel-lead">
+          Tracing Student Branch executive governance, IEEE Day worldwide sprints, embedded engineering bootcamps, and
+          Region 8 conference leadership across partner campuses.
+        </p>
+      </header>
+
+      <div class="ieee-grid">
+        <!-- IEEE Milestone 02.A -->
+        <article class="ieee-card float-card">
+          <div class="ieee-card-top">
+            <div class="ieee-identity">
+              <span class="ieee-kite-crest" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18M6 9l6-6 6 6M7 15h10"/>
+                </svg>
+              </span>
+              <div class="ieee-period-wrap">
+                <span class="ieee-period">2025 &ndash; 2026 // Executive Role</span>
+                <span class="ieee-org">IEEE Student Branch &bull; Technical Operations</span>
+              </div>
+            </div>
+            <span class="ieee-global-pin">
+              <span class="ieee-pin-beacon" aria-hidden="true"></span>
+              Local // Campus Hub
+            </span>
+          </div>
+
+          <h3>IEEE Student Branch Executive Leadership</h3>
+          <p class="ieee-summary-text">
+            Directed annual technical strategy across four active societies (CS, RAS, WIE, PES), scaling peer
+            mentorship pipelines and cross-chapter engineering initiatives.
+          </p>
+
+          <ol class="ieee-subtimeline" aria-label="Leadership term milestones">
+            <li class="ieee-substep">
+              <span class="substep-tag">Q1 // Charter</span>
+              <span class="substep-label">Unified 4 technical chapters</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">Q2 // Growth</span>
+              <span class="substep-label">Freshman onboarding track</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">Q3 // Summit</span>
+              <span class="substep-label">Annual leadership showcase</span>
+            </li>
+          </ol>
+
+          <details class="ieee-drawer">
+            <summary class="ieee-drawer-summary">
+              <span class="drawer-text-closed">Expand Event Story, Metrics &amp; Snapshot</span>
+              <span class="drawer-text-open">Collapse Event Drawer</span>
+              <span class="drawer-toggle-badge" aria-hidden="true">&#9662;</span>
+            </summary>
+
+            <div class="ieee-drawer-panel">
+              <p class="ieee-story">
+                Coordinated weekly chapter syncs, industry sponsor outreach, and hands-on technical calendars to
+                transform the Student Branch into a year-round engineering incubator with measurable project
+                deliverables every semester.
+              </p>
+
+              <div class="ieee-metrics" aria-label="Impact metrics">
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">180+</span>
+                  <span class="ieee-metric-label">Members</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">4</span>
+                  <span class="ieee-metric-label">Chapters</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">92%</span>
+                  <span class="ieee-metric-label">Retention</span>
+                </div>
+              </div>
+
+              <figure class="ieee-snapshot">
+                <img src="assets/ieee-photo-leadership.svg" alt="IEEE Student Branch annual leadership summit connecting CS, RAS, WIE, and PES chapters" width="640" height="280" loading="lazy">
+                <figcaption>Student Branch ExCom Summit &mdash; Cross-chapter technical governance architecture.</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+
+        <!-- IEEE Milestone 02.B (IEEE Day Gold Flagship) -->
+        <article class="ieee-card ieee-card--day float-card">
+          <div class="ieee-card-top">
+            <div class="ieee-identity">
+              <span class="ieee-kite-crest" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4"/>
+                  <path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>
+                </svg>
+              </span>
+              <div class="ieee-period-wrap">
+                <span class="ieee-period">October // Flagship Ambassador</span>
+                <span class="ieee-org">IEEE Day Worldwide &bull; Region 8</span>
+              </div>
+            </div>
+            <span class="ieee-global-pin">
+              <span class="ieee-pin-beacon" aria-hidden="true"></span>
+              Global // IEEE Day Grid
+            </span>
+          </div>
+
+          <h3>IEEE Day Global Celebration &amp; 24h Hackathon</h3>
+          <p class="ieee-summary-text">
+            Spearheaded our signature IEEE Day celebration under the global theme &ldquo;Leveraging Technology for a
+            Better Tomorrow,&rdquo; uniting builders across partner branches in a 24-hour sprint.
+          </p>
+
+          <ol class="ieee-subtimeline" aria-label="IEEE Day event timeline">
+            <li class="ieee-substep">
+              <span class="substep-tag">00h // Kickoff</span>
+              <span class="substep-label">Global Region 8 livestream</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">12h // Build</span>
+              <span class="substep-label">Mentor hardware clinics</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">24h // Demo</span>
+              <span class="substep-label">Jury awards &amp; showcase</span>
+            </li>
+          </ol>
+
+          <details class="ieee-drawer">
+            <summary class="ieee-drawer-summary">
+              <span class="drawer-text-closed">Expand Event Story, Metrics &amp; Snapshot</span>
+              <span class="drawer-text-open">Collapse Event Drawer</span>
+              <span class="drawer-toggle-badge" aria-hidden="true">&#9662;</span>
+            </summary>
+
+            <div class="ieee-drawer-panel">
+              <p class="ieee-story">
+                Designed the humanitarian-tech challenge prompts, secured hardware prototyping benches, and co-hosted
+                live cross-border check-ins with sister Student Branches to celebrate global IEEE community engineering.
+              </p>
+
+              <div class="ieee-metrics" aria-label="Impact metrics">
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">320+</span>
+                  <span class="ieee-metric-label">Builders</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">24h</span>
+                  <span class="ieee-metric-label">Sprint</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">12</span>
+                  <span class="ieee-metric-label">Branches</span>
+                </div>
+              </div>
+
+              <figure class="ieee-snapshot">
+                <img src="assets/ieee-photo-ieeeday.svg" alt="IEEE Day 24h Global Innovation Sprint horizon network illustration" width="640" height="280" loading="lazy">
+                <figcaption>IEEE Day Worldwide Celebration &mdash; 24-hour multi-branch innovation sprint.</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+
+        <!-- IEEE Milestone 02.C -->
+        <article class="ieee-card float-card">
+          <div class="ieee-card-top">
+            <div class="ieee-identity">
+              <span class="ieee-kite-crest" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="6" width="12" height="12" rx="2"/>
+                  <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+                </svg>
+              </span>
+              <div class="ieee-period-wrap">
+                <span class="ieee-period">2024 &ndash; 2025 // Lead Instructor</span>
+                <span class="ieee-org">IEEE CS &amp; RAS Joint Lab Series</span>
+              </div>
+            </div>
+            <span class="ieee-global-pin">
+              <span class="ieee-pin-beacon" aria-hidden="true"></span>
+              Labs // Tech Workshops
+            </span>
+          </div>
+
+          <h3>Embedded Systems &amp; Cloud Bootcamp Series</h3>
+          <p class="ieee-summary-text">
+            Authored and taught a hands-on engineering workshop curriculum guiding student developers from bare-metal
+            microcontroller firmware to live cloud telemetry dashboards.
+          </p>
+
+          <ol class="ieee-subtimeline" aria-label="Workshop curriculum stages">
+            <li class="ieee-substep">
+              <span class="substep-tag">Track 01</span>
+              <span class="substep-label">ESP32 sensors &amp; RTOS</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">Track 02</span>
+              <span class="substep-label">REST, MQTT &amp; Docker</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">Track 03</span>
+              <span class="substep-label">Live capstone demo day</span>
+            </li>
+          </ol>
+
+          <details class="ieee-drawer">
+            <summary class="ieee-drawer-summary">
+              <span class="drawer-text-closed">Expand Event Story, Metrics &amp; Snapshot</span>
+              <span class="drawer-text-open">Collapse Event Drawer</span>
+              <span class="drawer-toggle-badge" aria-hidden="true">&#9662;</span>
+            </summary>
+
+            <div class="ieee-drawer-panel">
+              <p class="ieee-story">
+                Built reusable starter kits, debugging checklists, and live oscilloscope walkthroughs so first-year
+                students shipped working end-to-end IoT prototypes by the end of each weekend bootcamp.
+              </p>
+
+              <div class="ieee-metrics" aria-label="Impact metrics">
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">15</span>
+                  <span class="ieee-metric-label">Sessions</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">210+</span>
+                  <span class="ieee-metric-label">Lab Kits</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">4.9&#9733;</span>
+                  <span class="ieee-metric-label">Rating</span>
+                </div>
+              </div>
+
+              <figure class="ieee-snapshot">
+                <img src="assets/ieee-photo-workshops.svg" alt="IEEE Embedded and Cloud Bootcamp hardware telemetry lab diagram" width="640" height="280" loading="lazy">
+                <figcaption>Joint CS/RAS Hardware Lab &mdash; Real-time ESP32 telemetry &amp; oscilloscope diagnostics.</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+
+        <!-- IEEE Milestone 02.D -->
+        <article class="ieee-card float-card">
+          <div class="ieee-card-top">
+            <div class="ieee-identity">
+              <span class="ieee-kite-crest" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"/>
+                </svg>
+              </span>
+              <div class="ieee-period-wrap">
+                <span class="ieee-period">2024 // Program &amp; Logistics</span>
+                <span class="ieee-org">IEEE Region 8 &bull; SYP Congress</span>
+              </div>
+            </div>
+            <span class="ieee-global-pin">
+              <span class="ieee-pin-beacon" aria-hidden="true"></span>
+              Regional // R8 SYP
+            </span>
+          </div>
+
+          <h3>Regional Student &amp; Young Professionals Congress</h3>
+          <p class="ieee-summary-text">
+            Co-organized technical keynote tracks, student paper reviews, and industry networking sessions connecting
+            university engineers with regional IEEE fellows.
+          </p>
+
+          <ol class="ieee-subtimeline" aria-label="Congress organizing phases">
+            <li class="ieee-substep">
+              <span class="substep-tag">Day 01</span>
+              <span class="substep-label">Opening plenary &amp; fellows</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">Day 02</span>
+              <span class="substep-label">AI &amp; systems paper tracks</span>
+            </li>
+            <li class="ieee-substep">
+              <span class="substep-tag">Day 03</span>
+              <span class="substep-label">Cross-section SYP forum</span>
+            </li>
+          </ol>
+
+          <details class="ieee-drawer">
+            <summary class="ieee-drawer-summary">
+              <span class="drawer-text-closed">Expand Event Story, Metrics &amp; Snapshot</span>
+              <span class="drawer-text-open">Collapse Event Drawer</span>
+              <span class="drawer-toggle-badge" aria-hidden="true">&#9662;</span>
+            </summary>
+
+            <div class="ieee-drawer-panel">
+              <p class="ieee-story">
+                Managed speaker coordination, track timing, and cross-university delegation pairing across three
+                high-energy conference days celebrating collaborative engineering across Region 8.
+              </p>
+
+              <div class="ieee-metrics" aria-label="Impact metrics">
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">18</span>
+                  <span class="ieee-metric-label">Campuses</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">26</span>
+                  <span class="ieee-metric-label">Speakers</span>
+                </div>
+                <div class="ieee-metric-box">
+                  <span class="ieee-metric-num">3 Days</span>
+                  <span class="ieee-metric-label">Program</span>
+                </div>
+              </div>
+
+              <figure class="ieee-snapshot">
+                <img src="assets/ieee-photo-congress.svg" alt="IEEE Region 8 Student and Young Professionals Congress constellation stage graphic" width="640" height="280" loading="lazy">
+                <figcaption>Region 8 SYP Congress &mdash; Inter-university delegations &amp; technical keynote tracks.</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======================================================================
+       Persistent Pure-HTML Spotify Playlist Dock (z-index: 9999 — 0% JS)
+       ====================================================================== -->
+  <details class="spotify-dock">
+    <summary class="spotify-dock-pill" aria-label="Toggle Spotify studio playlist player">
+      <span class="dock-mini-vinyl" aria-hidden="true"></span>
+      <span class="dock-pill-meta">
+        <span class="dock-now-playing">
+          <span class="dock-pulse-dot" aria-hidden="true"></span>
+          Now Playing
+        </span>
+        <span class="dock-label-closed">Studio Playlist</span>
+        <span class="dock-label-open">Hide Player</span>
+      </span>
+      <span class="dock-chevron" aria-hidden="true">&#9652;</span>
+    </summary>
+
+    <div class="spotify-dock-panel">
+      <div class="spotify-panel-bar">
+        <span class="spotify-panel-title">Studio Soundtrack // Spotify</span>
+        <span class="spotify-panel-badge">0% JS</span>
+      </div>
+      <!-- REPLACE_WITH_YOUR_SPOTIFY_PLAYLIST_URL -->
+      <iframe
+        class="spotify-embed-frame"
+        title="Living Portfolio Tree Spotify Playlist"
+        src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0XUsuxWHRQd?utm_source=generator&amp;theme=0"
+        width="100%"
+        height="352"
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </div>
+  </details>
+</body>
+</html>

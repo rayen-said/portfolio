@@ -1,0 +1,2137 @@
+/* ==========================================================================
+   Landing Page Canvas (#05070A + 40px Grid) & Matte Obsidian Root Scrollbar
+   ========================================================================== */
+body.landing-page {
+  background-color: #05070A;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: var(--text-heading);
+}
+
+html.page-landing::-webkit-scrollbar,
+body.landing-page::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+html.page-landing::-webkit-scrollbar-track,
+body.landing-page::-webkit-scrollbar-track {
+  background: #05070A;
+}
+
+html.page-landing::-webkit-scrollbar-thumb,
+body.landing-page::-webkit-scrollbar-thumb {
+  background: #262C36;
+  border-radius: 999px;
+}
+
+html.page-landing::-webkit-scrollbar-thumb:hover,
+body.landing-page::-webkit-scrollbar-thumb:hover {
+  background: #484F58;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html.page-landing,
+  body.landing-page {
+    scrollbar-width: thin;
+    scrollbar-color: #262C36 #05070A;
+  }
+}
+
+/* In-page smooth scroll ONLY when engaging .hero-scroll-cue on index.html
+   (keeps cross-page index.html#tree returns synchronous with zero Hero flash) */
+@media (prefers-reduced-motion: no-preference) {
+  html.page-landing:has(.hero-scroll-cue:hover, .hero-scroll-cue:focus-visible, .hero-scroll-cue:active) {
+    scroll-behavior: smooth;
+  }
+}
+
+/* ==========================================================================
+   Hero Intro Section, Pure-CSS Holographic Profile Card & Scroll Fly-Through
+   100% Pure HTML & CSS (0% JavaScript) — Foundation + Phase 2 Details
+   ========================================================================== */
+
+/* Register Custom Properties for Smooth Pure-CSS TCG Holofoil Diffraction & Glare */
+@property --glare-x {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 34%;
+}
+
+@property --glare-y {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 28%;
+}
+
+@property --foil-x {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 36%;
+}
+
+@property --foil-y {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 34%;
+}
+
+@property --sparkle-x {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 64%;
+}
+
+@property --sparkle-y {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 66%;
+}
+
+@property --holo-angle {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 124deg;
+}
+
+@property --shift-x {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+@property --shift-y {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+/* ==========================================================================
+   1. Tall Sticky Scroll Track & Viewport Stage
+   ========================================================================== */
+.hero-scroll-track {
+  position: relative;
+  width: 100%;
+  height: 240vh;
+  z-index: 2;
+  view-timeline-name: --hero-transition;
+  view-timeline-axis: block;
+  transition: opacity 0.35s ease, visibility 0s linear 0s;
+}
+
+.hero-sticky-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  perspective: 1200px;
+  display: grid;
+  place-items: center;
+  padding: clamp(1.25rem, 3vw, 2.5rem) var(--pad-x);
+  background-color: #05070A;
+  background-image:
+    radial-gradient(ellipse 68% 54% at 72% 46%, rgba(56, 189, 248, 0.08), transparent 64%),
+    radial-gradient(ellipse 56% 48% at 24% 62%, rgba(212, 175, 55, 0.05), transparent 62%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+/* Soft Bottom Seam Fade Blending Directly Into #tree-stage */
+.hero-sticky-stage::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 96px;
+  background: linear-gradient(to bottom, transparent, rgba(5, 7, 10, 0.85));
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ==========================================================================
+   2. Balanced 2-Column Hero Grid (Left Architectural Intro + Right 3D Card)
+   ========================================================================== */
+.hero-grid {
+  position: relative;
+  z-index: 4;
+  width: min(1140px, 100%);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) auto;
+  align-items: center;
+  gap: clamp(2.25rem, 5vw, 4.75rem);
+  transform-style: preserve-3d;
+  transform-origin: center center;
+}
+
+/* Left Column — Architectural Intro Typography */
+.hero-intro-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+  min-width: 0;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.36rem 0.82rem;
+  border-radius: 999px;
+  background: rgba(13, 18, 28, 0.82);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.12);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #BAE6FD;
+}
+
+.hero-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #38BDF8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.85);
+}
+
+.hero-headline-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 4.8vw, 3.85rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.032em;
+  color: #F8FAFC;
+}
+
+.hero-title-accent {
+  display: block;
+  margin-top: 0.28rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1.9vw, 1.42rem);
+  font-weight: 500;
+  letter-spacing: -0.012em;
+  color: #94A3B8;
+}
+
+.hero-bio {
+  max-width: 35rem;
+  font-family: var(--font-sans);
+  font-size: clamp(0.95rem, 1.3vw, 1.04rem);
+  line-height: 1.68;
+  color: #9CA3AF;
+}
+
+.hero-bio strong {
+  font-weight: 600;
+  color: #E5E7EB;
+}
+
+/* Pillar Spec Chips (Subtle Architectural Metadata Row) */
+.hero-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.15rem;
+}
+
+.hero-pillar-tag {
+  padding: 0.28rem 0.66rem;
+  border-radius: 6px;
+  background: rgba(15, 19, 28, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #CBD5E1;
+}
+
+/* Subtle Animated Pure-HTML Scroll Cue */
+.hero-scroll-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.68rem;
+  margin-top: 0.55rem;
+  padding: 0.56rem 1.08rem;
+  border-radius: 999px;
+  background: rgba(13, 17, 25, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #E2E8F0;
+  text-decoration: none;
+  transition:
+    border-color var(--duration-fast) ease,
+    background-color var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-out-expo),
+    box-shadow var(--duration-fast) ease;
+}
+
+.hero-scroll-cue:hover,
+.hero-scroll-cue:focus-visible {
+  border-color: rgba(56, 189, 248, 0.65);
+  background: rgba(16, 23, 36, 0.94);
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.18);
+  transform: translateY(2px);
+}
+
+.hero-scroll-arrow {
+  display: inline-block;
+  color: #38BDF8;
+  font-size: 0.92rem;
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes hero-cue-bob {
+    0%, 100% { transform: translateY(0px); }
+    50%      { transform: translateY(4px); }
+  }
+
+  .hero-scroll-arrow {
+    animation: hero-cue-bob 1.9s ease-in-out infinite;
+  }
+}
+
+/* ==========================================================================
+   3. Right Column — Pure-CSS 3D Three-Layer Holographic Profile Card
+      LAYER 1 (back)   .holo-layer--bg    Dev symbols only carry TCG holofoil
+      LAYER 2 (middle) .holo-layer--glass Standalone transparent glassmorphism pane
+      LAYER 3 (front)  .holo-layer--fg    Photo cutout + bottom nameplate (clean)
+   ========================================================================== */
+.hero-card-col {
+  display: grid;
+  place-items: center;
+}
+
+.holo-card-scene {
+  width: min(340px, 88vw);
+  perspective: 1100px;
+}
+
+.holo-card {
+  --rx: 0deg;
+  --ry: 0deg;
+  --shift-x: 0px;
+  --shift-y: 0px;
+  --glare-x: 34%;
+  --glare-y: 28%;
+  --foil-x: 36%;
+  --foil-y: 34%;
+  --sparkle-x: 64%;
+  --sparkle-y: 66%;
+  --holo-angle: 124deg;
+
+  position: relative;
+  width: 100%;
+  aspect-ratio: 34 / 47;
+  border-radius: 20px;
+  background: #060910;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 28px 64px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes holo-idle-shimmer {
+    0%, 100% {
+      --glare-x: 28%;
+      --glare-y: 24%;
+      --foil-x: 28%;
+      --foil-y: 26%;
+      --sparkle-x: 72%;
+      --sparkle-y: 74%;
+      --holo-angle: 114deg;
+    }
+    50% {
+      --glare-x: 72%;
+      --glare-y: 68%;
+      --foil-x: 72%;
+      --foil-y: 66%;
+      --sparkle-x: 28%;
+      --sparkle-y: 34%;
+      --holo-angle: 140deg;
+    }
+  }
+
+  .holo-card {
+    animation: holo-idle-shimmer 10s ease-in-out infinite;
+    transition:
+      transform 0.36s var(--ease-out-expo),
+      border-color 0.32s ease,
+      box-shadow 0.38s ease,
+      --shift-x 0.36s var(--ease-out-expo),
+      --shift-y 0.36s var(--ease-out-expo),
+      --glare-x 0.34s var(--ease-out-expo),
+      --glare-y 0.34s var(--ease-out-expo),
+      --foil-x 0.38s var(--ease-out-expo),
+      --foil-y 0.38s var(--ease-out-expo),
+      --sparkle-x 0.38s var(--ease-out-expo),
+      --sparkle-y 0.38s var(--ease-out-expo),
+      --holo-angle 0.4s var(--ease-out-expo);
+  }
+
+  .holo-card:hover,
+  .holo-card:focus-within {
+    animation: none;
+  }
+}
+
+.holo-card:hover,
+.holo-card:focus-within {
+  border-color: rgba(186, 230, 253, 0.38);
+  box-shadow:
+    0 34px 76px rgba(0, 0, 0, 0.88),
+    0 0 36px rgba(56, 189, 248, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.holo-layer {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 1 — Background: Matte Obsidian Plate + Dev Symbols With TCG Holofoil
+   Holographic effect is masked strictly to the vector dev symbols alone.
+   -------------------------------------------------------------------------- */
+.holo-layer--bg {
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 84% 68% at 50% 42%, #0E1422 0%, #070A12 64%, #05070C 100%);
+}
+
+.holo-symbols-stage {
+  position: absolute;
+  inset: -8px;
+  transform: translate3d(calc(var(--shift-x) * -0.5), calc(var(--shift-y) * -0.5), 0);
+}
+
+.holo-symbols-base,
+.holo-symbols-foil {
+  position: absolute;
+  inset: 8px;
+  -webkit-mask-image: url("../assets/holo-dev-symbols.svg");
+  mask-image: url("../assets/holo-dev-symbols.svg");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+/* Unlit die-stamped dark metallic symbol emboss so symbols stay crisp in shadow zones */
+.holo-symbols-base {
+  background: linear-gradient(155deg, rgba(148, 163, 184, 0.32) 0%, rgba(71, 85, 105, 0.18) 100%);
+}
+
+/* Isolated Pokemon Cosmos x Yu-Gi-Oh! Secret-Rare Foil Masked ONLY to the Symbols */
+.holo-symbols-foil {
+  isolation: isolate;
+  background:
+    radial-gradient(
+      circle 250px at var(--glare-x) var(--glare-y),
+      rgba(120, 148, 186, 0.85) 0%,
+      rgba(52, 66, 92, 0.92) 48%,
+      rgba(16, 22, 34, 0.98) 92%
+    );
+  opacity: 0.72;
+  transition: opacity 0.32s ease;
+}
+
+.holo-card:hover .holo-symbols-foil,
+.holo-card:focus-within .holo-symbols-foil {
+  opacity: 1;
+}
+
+.holo-symbols-diffraction,
+.holo-symbols-sparkles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Yu-Gi-Oh! Secret-Rare 45deg/-45deg Micro-Facet Grating + Sunpillars + Prismatic Spectrum */
+.holo-symbols-diffraction {
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.44) 0px,
+      rgba(255, 255, 255, 0.44) 1.4px,
+      rgba(4, 7, 12, 0.5) 1.4px,
+      rgba(4, 7, 12, 0.5) 3.4px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.36) 0px,
+      rgba(255, 255, 255, 0.36) 1.4px,
+      rgba(4, 7, 12, 0.44) 1.4px,
+      rgba(4, 7, 12, 0.44) 3.4px
+    ),
+    repeating-linear-gradient(
+      calc(var(--holo-angle) - 20deg),
+      rgba(5, 8, 14, 0.92) 0%,
+      rgba(255, 255, 255, 0.98) 14%,
+      rgba(10, 14, 24, 0.9) 26%,
+      rgba(226, 232, 240, 0.86) 38%,
+      rgba(5, 8, 14, 0.92) 50%
+    ),
+    repeating-linear-gradient(
+      var(--holo-angle),
+      #FF2A85 0%,
+      #FFBE0B 8.5%,
+      #06F7A1 17%,
+      #00D4FF 25.5%,
+      #4E65FF 34%,
+      #C738FF 42.5%,
+      #FF2A85 51%
+    );
+  background-size: 100% 100%, 100% 100%, 220% 220%, 260% 260%;
+  background-position: 0 0, 0 0, var(--sparkle-x) var(--sparkle-y), var(--foil-x) var(--foil-y);
+  background-blend-mode: overlay, overlay, hard-light, normal;
+  mix-blend-mode: color-dodge;
+  filter: brightness(0.92) contrast(2.35) saturate(1.45);
+}
+
+/* Pokemon Cosmos / Starlight Sparkle Glints Inside the Dev Symbols */
+.holo-symbols-sparkles {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M16 4 L17.4 14.6 L28 16 L17.4 17.4 L16 28 L14.6 17.4 L4 16 L14.6 14.6 Z' fill='%23FFFFFF'/%3E%3Cpath d='M48 36 L49 43 L56 44 L49 45 L48 52 L47 45 L40 44 L47 43 Z' fill='%237DD3FC'/%3E%3Ccircle cx='46' cy='16' r='4.5' fill='none' stroke='%23FDE68A' stroke-width='1.2'/%3E%3Ccircle cx='18' cy='48' r='3.5' fill='none' stroke='%23F472B6' stroke-width='1.1'/%3E%3C/svg%3E"),
+    radial-gradient(
+      circle 140px at var(--glare-x) var(--glare-y),
+      rgba(255, 255, 255, 0.78) 0%,
+      rgba(255, 255, 255, 0.25) 38%,
+      transparent 72%
+    );
+  background-size: 64px 64px, 100% 100%;
+  background-position: calc(var(--foil-x) * 0.55) calc(var(--foil-y) * 0.55), 0 0;
+  mix-blend-mode: screen;
+  opacity: 0.55;
+  transition: opacity 0.32s ease;
+}
+
+.holo-card:hover .holo-symbols-sparkles,
+.holo-card:focus-within .holo-symbols-sparkles {
+  opacity: 0.96;
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 2 — Middle: Standalone Transparent Glassmorphism Pane
+   Floats independently between Layer 1 (symbols) and Layer 3 (photo cutout).
+   Uses local-space frosted refraction aligned 1:1 to Layer 1 so glass blur
+   stays 100% uniform across all 25 3D tilt angles in every browser engine.
+   -------------------------------------------------------------------------- */
+.holo-layer--glass {
+  top: 10%;
+  left: 7.5%;
+  right: 7.5%;
+  bottom: 10%;
+  z-index: 2;
+  border-radius: 16px;
+  transform: translate3d(calc(var(--shift-x) * 0.32), calc(var(--shift-y) * 0.32), 0);
+  background: radial-gradient(ellipse 96% 82% at 50% 42%, #131B2E 0%, #0B101D 66%, #080C15 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.34);
+  border-left: 1px solid rgba(255, 255, 255, 0.26);
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.34),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    0 20px 42px rgba(0, 0, 0, 0.56);
+  overflow: hidden;
+}
+
+.holo-glass-refraction {
+  position: absolute;
+  left: calc(-7.5% / 0.85);
+  top: calc(-10% / 0.8);
+  width: calc(100% / 0.85);
+  height: calc(100% / 0.8);
+  transform: translate3d(calc(var(--shift-x) * -0.82), calc(var(--shift-y) * -0.82), 0);
+  filter: blur(4.8px) saturate(1.32) brightness(1.06);
+  pointer-events: none;
+}
+
+.holo-glass-refraction .holo-symbols-base,
+.holo-glass-refraction .holo-symbols-foil {
+  inset: 0;
+}
+
+.holo-glass-frost {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.13) 0%,
+    rgba(255, 255, 255, 0.035) 46%,
+    rgba(148, 163, 184, 0.085) 100%
+  );
+  pointer-events: none;
+}
+
+/* Neutral Pure-White Specular Glass Reflection Streak (Zero Rainbow on Glass) */
+.holo-layer--glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    calc(var(--holo-angle) + 8deg),
+    transparent 26%,
+    rgba(255, 255, 255, 0.16) 46%,
+    rgba(255, 255, 255, 0.04) 53%,
+    transparent 68%
+  );
+  background-size: 240% 240%;
+  background-position: var(--glare-x) var(--glare-y);
+  opacity: 0.65;
+  transition: opacity 0.32s ease;
+}
+
+/* Subtle Inner Architectural Glass Edge Highlight */
+.holo-layer--glass::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  z-index: 2;
+  border-radius: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.holo-card:hover .holo-layer--glass::before,
+.holo-card:focus-within .holo-layer--glass::before {
+  opacity: 1;
+}
+
+/* --------------------------------------------------------------------------
+   Invisible 5x5 Tilt & Parallax Sensors (25 Zones, z-index: 3)
+   -------------------------------------------------------------------------- */
+.holo-tilt-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  border-radius: 20px;
+  pointer-events: auto;
+}
+
+.tilt-cell {
+  width: 100%;
+  height: 100%;
+  pointer-events: auto;
+}
+
+/* Zero-JS :has() 5x5 Tilt, 3-Plane Parallax & Diffraction Angle Matrix (10 rules = 25 states) */
+.holo-card:has(.tilt-cell[data-c="1"]:hover) { --ry: -15deg;  --shift-x: -9px;   --glare-x: 12%; --foil-x: 10%; --sparkle-x: 90%; --holo-angle: 106deg; }
+.holo-card:has(.tilt-cell[data-c="2"]:hover) { --ry: -7.5deg; --shift-x: -4.5px; --glare-x: 31%; --foil-x: 30%; --sparkle-x: 70%; --holo-angle: 117deg; }
+.holo-card:has(.tilt-cell[data-c="3"]:hover) { --ry:  0deg;   --shift-x:  0px;   --glare-x: 50%; --foil-x: 50%; --sparkle-x: 50%; --holo-angle: 128deg; }
+.holo-card:has(.tilt-cell[data-c="4"]:hover) { --ry:  7.5deg; --shift-x:  4.5px; --glare-x: 69%; --foil-x: 70%; --sparkle-x: 30%; --holo-angle: 139deg; }
+.holo-card:has(.tilt-cell[data-c="5"]:hover) { --ry:  15deg;  --shift-x:  9px;   --glare-x: 88%; --foil-x: 90%; --sparkle-x: 10%; --holo-angle: 150deg; }
+
+.holo-card:has(.tilt-cell[data-r="1"]:hover) { --rx:  14deg; --shift-y: -8px; --glare-y: 12%; --foil-y: 12%; --sparkle-y: 88%; }
+.holo-card:has(.tilt-cell[data-r="2"]:hover) { --rx:  7deg;  --shift-y: -4px; --glare-y: 31%; --foil-y: 31%; --sparkle-y: 69%; }
+.holo-card:has(.tilt-cell[data-r="3"]:hover) { --rx:  0deg;  --shift-y:  0px; --glare-y: 50%; --foil-y: 50%; --sparkle-y: 50%; }
+.holo-card:has(.tilt-cell[data-r="4"]:hover) { --rx: -7deg;  --shift-y:  4px; --glare-y: 69%; --foil-y: 69%; --sparkle-y: 31%; }
+.holo-card:has(.tilt-cell[data-r="5"]:hover) { --rx: -14deg; --shift-y:  8px; --glare-y: 88%; --foil-y: 88%; --sparkle-y: 12%; }
+
+.holo-card:has(.holo-card-footer:hover) {
+  --rx: -10deg;
+  --ry: 8deg;
+  --shift-x: 5px;
+  --shift-y: 6px;
+  --glare-x: 74%;
+  --glare-y: 84%;
+  --foil-x: 78%;
+  --foil-y: 82%;
+  --sparkle-x: 22%;
+  --sparkle-y: 18%;
+  --holo-angle: 140deg;
+}
+
+/* --------------------------------------------------------------------------
+   LAYER 3 — Foreground: Photo Cutout + Bottom Nameplate (Zero Glass, Zero Foil)
+   -------------------------------------------------------------------------- */
+.holo-layer--fg {
+  inset: 0;
+  z-index: 4;
+  transform: translate3d(var(--shift-x), var(--shift-y), 0);
+}
+
+.holo-portrait {
+  position: absolute;
+  left: 50%;
+  bottom: 11.5%;
+  width: 84%;
+  max-width: none;
+  height: auto;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 18px 24px rgba(0, 0, 0, 0.72));
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Opaque Foreground Nameplate Flush With Glass & Photo Cutout Layer (85% Width) */
+.holo-card-footer {
+  position: absolute;
+  left: 7.5%;
+  right: 7.5%;
+  bottom: 4.2%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.24rem;
+  padding: 0.54rem 0.64rem;
+  border-radius: 12px;
+  text-align: left;
+  background: linear-gradient(180deg, #111725 0%, #080B13 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    0 -14px 28px rgba(0, 0, 0, 0.56),
+    0 12px 26px rgba(0, 0, 0, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  pointer-events: auto;
+  overflow: hidden;
+}
+
+.holo-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.42rem;
+  min-width: 0;
+}
+
+.holo-card-name {
+  min-width: 0;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  color: #F8FAFC;
+  white-space: nowrap;
+}
+
+.holo-card-role {
+  font-family: var(--font-mono);
+  font-size: 0.53rem;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+  color: #94A3B8;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.holo-contact-btn {
+  position: relative;
+  flex-shrink: 0;
+  padding: 0.3rem 0.6rem;
+  border-radius: 7px;
+  background: rgba(248, 250, 252, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #F8FAFC;
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    background-color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-out-expo),
+    box-shadow var(--duration-fast) ease;
+}
+
+.holo-contact-btn:hover,
+.holo-contact-btn:focus-visible {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: rgba(125, 211, 252, 0.82);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.32);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   4. Native HTML Contact Popover Modal (#hero-contact-popover)
+   CRITICAL: Never set display on .hero-contact-popover directly so native
+   [popover]:not(:popover-open) { display: none; } stays intact.
+   ========================================================================== */
+.hero-contact-popover {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(29rem, calc(100vw - 2rem));
+  max-height: min(86dvh, 36rem);
+  overflow-y: auto;
+  padding: 0;
+  border-radius: 16px;
+  background: rgba(10, 14, 22, 0.96);
+  border: 1px solid rgba(56, 189, 248, 0.36);
+  color: #F3F4F6;
+  box-shadow:
+    0 28px 70px rgba(0, 0, 0, 0.78),
+    0 0 36px rgba(56, 189, 248, 0.14);
+}
+
+.hero-contact-popover::backdrop {
+  background: rgba(5, 7, 10, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.hero-popover-sheet {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-popover-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(15, 20, 30, 0.85);
+}
+
+.hero-popover-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7DD3FC;
+}
+
+.hero-popover-close {
+  padding: 0.28rem 0.62rem;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #E2E8F0;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.hero-popover-close:hover,
+.hero-popover-close:focus-visible {
+  background: rgba(56, 189, 248, 0.18);
+  border-color: rgba(56, 189, 248, 0.75);
+}
+
+.hero-popover-body {
+  padding: 1.35rem 1.25rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hero-popover-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: #F8FAFC;
+}
+
+.hero-popover-lead {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #9CA3AF;
+}
+
+.hero-contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.hero-contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.78rem 0.95rem;
+  border-radius: 10px;
+  background: rgba(18, 24, 36, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+  color: #F3F4F6;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s var(--ease-out-expo);
+}
+
+.hero-contact-link:hover,
+.hero-contact-link:focus-visible {
+  border-color: rgba(56, 189, 248, 0.62);
+  background: rgba(24, 34, 50, 0.92);
+  transform: translateX(3px);
+}
+
+.hero-contact-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.hero-contact-k {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7DD3FC;
+}
+
+.hero-contact-v {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #F8FAFC;
+}
+
+.hero-contact-arrow {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #94A3B8;
+}
+
+/* ==========================================================================
+   5. Scroll-Driven Fly-Through Elements & Hero Exit (animation-timeline)
+   Wrapped in @supports & prefers-reduced-motion for graceful degradation.
+   ========================================================================== */
+.hero-fly-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+
+.hero-fly-relic {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.18;
+  will-change: transform, opacity;
+}
+
+.hero-fly-relic svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Edge-Anchored Starting Positions Matching the 4 Tree Quadrants */
+.fly-relic--tech-code {
+  left: 4.5%;
+  top: 9%;
+  width: clamp(78px, 7.6vw, 114px);
+  filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.55));
+}
+
+.fly-relic--tech-cube {
+  left: 16%;
+  top: 5.5%;
+  width: clamp(54px, 5vw, 76px);
+  filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.5));
+}
+
+.fly-relic--ieee-diamond {
+  right: 5%;
+  top: 10%;
+  width: clamp(64px, 5.8vw, 88px);
+  filter: drop-shadow(0 0 16px rgba(245, 166, 35, 0.55)) drop-shadow(0 0 18px rgba(0, 98, 155, 0.6));
+}
+
+.fly-relic--ieee-kite {
+  right: 17%;
+  top: 6%;
+  width: clamp(56px, 5vw, 76px);
+  filter: drop-shadow(0 0 14px rgba(245, 166, 35, 0.5));
+}
+
+.fly-relic--gold-laurel {
+  left: 5%;
+  bottom: 10%;
+  width: clamp(82px, 7.8vw, 118px);
+  filter: drop-shadow(0 0 16px rgba(212, 175, 55, 0.58));
+}
+
+.fly-relic--gold-trophy {
+  left: 17%;
+  bottom: 6.5%;
+  width: clamp(60px, 5.6vw, 84px);
+  filter: drop-shadow(0 0 14px rgba(255, 243, 196, 0.5));
+}
+
+.fly-relic--f1-helmet {
+  right: 3.5%;
+  top: 43%;
+  width: clamp(78px, 7.2vw, 108px);
+  filter: drop-shadow(0 0 16px rgba(220, 0, 0, 0.65));
+}
+
+.fly-relic--flag-brush {
+  right: 5.5%;
+  bottom: 12%;
+  width: clamp(92px, 8.6vw, 132px);
+  filter: drop-shadow(0 0 16px rgba(220, 0, 0, 0.6));
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes hero-scroll-exit {
+      0% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1) rotateX(0deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(0, -32px, -90px) scale(0.88) rotateX(8deg);
+      }
+    }
+
+    /* 1. Cyan {...} Code Block & Circuit Node: Top-Left -> Bottom-Center */
+    @keyframes fly-tech-code {
+      0%   { opacity: 0.2;  transform: translate3d(0, 0, -140px) rotate(0deg) scale(0.76); }
+      28%  { opacity: 0.96; transform: translate3d(14vw, 18vh, 80px) rotate(-6deg) scale(1.15); }
+      74%  { opacity: 0.92; transform: translate3d(34vw, 44vh, 280px) rotate(-13deg) scale(1.58); }
+      100% { opacity: 0;    transform: translate3d(44vw, 60vh, 380px) rotate(-18deg) scale(1.85); }
+    }
+
+    /* 2. Cyan Wireframe Cube & Circuit Shard: Upper-Left -> Lower-Center */
+    @keyframes fly-tech-cube {
+      0%   { opacity: 0.16; transform: translate3d(0, 0, -160px) rotate(0deg) scale(0.72); }
+      32%  { opacity: 0.92; transform: translate3d(11vw, 22vh, 60px) rotate(12deg) scale(1.12); }
+      76%  { opacity: 0.88; transform: translate3d(28vw, 52vh, 240px) rotate(26deg) scale(1.48); }
+      100% { opacity: 0;    transform: translate3d(36vw, 68vh, 340px) rotate(36deg) scale(1.72); }
+    }
+
+    /* 3. IEEE Blue & Gold Faceted Diamond: Swoops From Top-Right Across Screen */
+    @keyframes fly-ieee-diamond {
+      0%   { opacity: 0.22; transform: translate3d(0, 0, -130px) rotate(0deg) scale(0.78); }
+      30%  { opacity: 0.98; transform: translate3d(-20vw, 14vh, 110px) rotate(-14deg) scale(1.22); }
+      75%  { opacity: 0.94; transform: translate3d(-48vw, 30vh, 300px) rotate(-26deg) scale(1.68); }
+      100% { opacity: 0;    transform: translate3d(-62vw, 42vh, 410px) rotate(-36deg) scale(1.92); }
+    }
+
+    /* 4. IEEE Gold Kite & Wireframe Prism: Upper-Right -> Mid-Left */
+    @keyframes fly-ieee-kite {
+      0%   { opacity: 0.16; transform: translate3d(0, 0, -160px) rotate(0deg) scale(0.72); }
+      34%  { opacity: 0.9;  transform: translate3d(-16vw, 18vh, 70px) rotate(10deg) scale(1.12); }
+      78%  { opacity: 0.86; transform: translate3d(-38vw, 42vh, 230px) rotate(22deg) scale(1.46); }
+      100% { opacity: 0;    transform: translate3d(-50vw, 54vh, 330px) rotate(30deg) scale(1.68); }
+    }
+
+    /* 5. Metallic Gold Laurel Leaf Sprig: Drifts Upward/Inward From Bottom-Left */
+    @keyframes fly-gold-laurel {
+      0%   { opacity: 0.2;  transform: translate3d(0, 0, -140px) rotate(-8deg) scale(0.76); }
+      30%  { opacity: 0.96; transform: translate3d(14vw, -16vh, 95px) rotate(6deg) scale(1.18); }
+      76%  { opacity: 0.92; transform: translate3d(32vw, -38vh, 275px) rotate(20deg) scale(1.62); }
+      100% { opacity: 0;    transform: translate3d(42vw, -52vh, 380px) rotate(28deg) scale(1.86); }
+    }
+
+    /* 6. Metallic Gold Trophy Shard: Rises Upward/Inward From Lower-Left */
+    @keyframes fly-gold-trophy {
+      0%   { opacity: 0.16; transform: translate3d(0, 0, -155px) rotate(6deg) scale(0.72); }
+      34%  { opacity: 0.92; transform: translate3d(10vw, -20vh, 75px) rotate(-6deg) scale(1.14); }
+      78%  { opacity: 0.88; transform: translate3d(24vw, -44vh, 245px) rotate(-16deg) scale(1.5); }
+      100% { opacity: 0;    transform: translate3d(32vw, -58vh, 340px) rotate(-24deg) scale(1.74); }
+    }
+
+    /* 7. Rosso Corsa F1 Racing Helmet: Streaks Dynamically Right -> Left */
+    @keyframes fly-f1-helmet {
+      0%   { opacity: 0.22; transform: translate3d(0, 0, -120px) rotate(4deg) scale(0.8); }
+      28%  { opacity: 0.98; transform: translate3d(-24vw, -3vh, 120px) rotate(-4deg) scale(1.24); }
+      74%  { opacity: 0.94; transform: translate3d(-58vw, -8vh, 310px) rotate(-11deg) scale(1.68); }
+      100% { opacity: 0;    transform: translate3d(-76vw, -12vh, 420px) rotate(-16deg) scale(1.92); }
+    }
+
+    /* 8. Waving Checkered Flag Ribbon & Paintbrush Streak: Right -> Left */
+    @keyframes fly-flag-brush {
+      0%   { opacity: 0.2;  transform: translate3d(0, 0, -140px) rotate(-6deg) scale(0.76); }
+      32%  { opacity: 0.96; transform: translate3d(-22vw, -10vh, 95px) rotate(4deg) scale(1.2); }
+      76%  { opacity: 0.92; transform: translate3d(-54vw, -22vh, 285px) rotate(13deg) scale(1.62); }
+      100% { opacity: 0;    transform: translate3d(-70vw, -32vh, 390px) rotate(20deg) scale(1.86); }
+    }
+
+    .hero-grid {
+      animation: hero-scroll-exit linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 12% contain 95%;
+    }
+
+    .fly-relic--tech-code {
+      animation: fly-tech-code linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 4% contain 96%;
+    }
+
+    .fly-relic--tech-cube {
+      animation: fly-tech-cube linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 10% exit-crossing 76%;
+    }
+
+    .fly-relic--ieee-diamond {
+      animation: fly-ieee-diamond linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 5% contain 98%;
+    }
+
+    .fly-relic--ieee-kite {
+      animation: fly-ieee-kite linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 14% exit-crossing 80%;
+    }
+
+    .fly-relic--gold-laurel {
+      animation: fly-gold-laurel linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 6% contain 98%;
+    }
+
+    .fly-relic--gold-trophy {
+      animation: fly-gold-trophy linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 16% exit-crossing 82%;
+    }
+
+    .fly-relic--f1-helmet {
+      animation: fly-f1-helmet linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 8% contain 98%;
+    }
+
+    .fly-relic--flag-brush {
+      animation: fly-flag-brush linear both;
+      animation-timeline: --hero-transition;
+      animation-range: contain 12% exit-crossing 82%;
+    }
+  }
+}
+
+/* ==========================================================================
+   6. Responsive Tablet & Mobile Stacking + Reduced-Motion Safeguard
+   ========================================================================== */
+@media (max-width: 920px) {
+  .hero-sticky-stage {
+    padding: 0.9rem var(--pad-x) 4.35rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: clamp(0.75rem, 1.8dvh, 1.25rem);
+  }
+
+  .hero-intro-col {
+    align-items: center;
+    gap: clamp(0.4rem, 1.1dvh, 0.7rem);
+  }
+
+  .hero-pillars {
+    justify-content: center;
+  }
+
+  .hero-scroll-cue {
+    margin-top: 0.2rem;
+    padding: 0.46rem 0.95rem;
+  }
+
+  .holo-card-scene {
+    width: min(296px, 78vw, calc(43dvh * 34 / 47));
+  }
+
+  .holo-card-footer {
+    padding: 0.46rem 0.54rem;
+    border-radius: 11px;
+  }
+
+  .holo-card-name {
+    font-size: 0.85rem;
+  }
+
+  .holo-contact-btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.63rem;
+  }
+
+  .holo-card-role {
+    font-size: 0.49rem;
+    letter-spacing: 0.02em;
+  }
+}
+
+/* Compact Landscape Tablets & Short Viewports: Keep 2-Column Side-by-Side Hero */
+@media (max-width: 920px) and (min-width: 660px) and (max-height: 760px) {
+  .hero-sticky-stage {
+    padding: 1rem var(--pad-x) 3.75rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) auto;
+    text-align: left;
+    gap: 1.75rem;
+  }
+
+  .hero-intro-col {
+    align-items: flex-start;
+  }
+
+  .hero-pillars {
+    justify-content: flex-start;
+  }
+
+  .holo-card-scene {
+    width: min(252px, calc(74dvh * 34 / 47));
+  }
+
+  .holo-card-footer {
+    padding: 0.42rem 0.48rem;
+  }
+
+  .holo-card-name {
+    font-size: 0.76rem;
+  }
+
+  .holo-contact-btn {
+    padding: 0.22rem 0.44rem;
+    font-size: 0.6rem;
+  }
+
+  .holo-card-role {
+    font-size: 0.46rem;
+    white-space: normal;
+    line-height: 1.28;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-badge {
+    font-size: 0.64rem;
+    padding: 0.28rem 0.68rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.65rem, 7.6vw, 1.95rem);
+  }
+
+  .hero-title-accent {
+    font-size: 0.9rem;
+  }
+
+  .hero-bio {
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+
+  .hero-pillars {
+    display: none;
+  }
+
+  .hero-scroll-cue {
+    font-size: 0.64rem;
+    padding: 0.42rem 0.85rem;
+  }
+
+  .holo-card-scene {
+    width: min(268px, 76vw, calc(42dvh * 34 / 47));
+  }
+
+  .holo-card-footer {
+    padding: 0.4rem 0.48rem;
+    gap: 0.18rem;
+    border-radius: 10px;
+  }
+
+  .holo-name-row {
+    gap: 0.3rem;
+  }
+
+  .holo-card-name {
+    font-size: 0.74rem;
+  }
+
+  .holo-contact-btn {
+    padding: 0.2rem 0.42rem;
+    font-size: 0.58rem;
+    border-radius: 6px;
+  }
+
+  .holo-card-role {
+    font-size: 0.45rem;
+    letter-spacing: 0.012em;
+    white-space: normal;
+    line-height: 1.28;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-fly-relic {
+    opacity: 0.12;
+  }
+
+  .fly-relic--tech-cube,
+  .fly-relic--ieee-kite,
+  .fly-relic--gold-trophy {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-scroll-arrow,
+  .hero-grid,
+  .hero-fly-relic {
+    animation: none !important;
+  }
+
+  .holo-card {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* ==========================================================================
+   2. Full-Viewport 3D Volumetric Tree Stage (#tree)
+   Positioned immediately below .hero-scroll-track in natural scroll flow.
+   ========================================================================== */
+#tree {
+  position: relative;
+  z-index: var(--z-stage);
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  perspective: 1200px;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 2.5vw, 2rem);
+}
+
+/* Quiet Monochrome Stage Header (Scoped Inside #tree) */
+.stage-hud {
+  position: absolute;
+  top: clamp(1.1rem, 2.8vh, 2rem);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  text-align: center;
+  pointer-events: none;
+  width: min(92vw, 40rem);
+  transition: opacity 0.35s ease;
+}
+
+.stage-title {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-heading);
+}
+
+.stage-subtitle {
+  font-family: var(--font-mono);
+  font-size: clamp(0.64rem, 1.1vw, 0.72rem);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Subtle Monochrome Footer Hint (Scoped Inside #tree) */
+.stage-kbd-hint {
+  position: absolute;
+  bottom: clamp(1.1rem, 2.6vh, 1.75rem);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  padding: 0.38rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(15, 18, 24, 0.86);
+  border: 1px solid var(--border-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 0.3s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+#tree:has(.corner-node:focus-visible) .stage-kbd-hint {
+  border-color: rgba(255, 255, 255, 0.36);
+  color: var(--text-heading);
+}
+
+/* ==========================================================================
+   3. 3D Kinetic Architectural Rig (.tree-rig) & 3 Stacked translateZ Layers
+   Exact 1400 x 800 aspect-ratio keeps polygons, gear teeth & carbon weave
+   100% undistorted and mathematically locked to CSS % node coordinates.
+   ========================================================================== */
+.tree-rig {
+  position: relative;
+  width: min(1320px, calc((100vw - 556px) * 1.72), calc(81dvh * 1.75));
+  aspect-ratio: 1400 / 800;
+  transform-style: preserve-3d;
+  transform: rotateX(7deg) rotateY(-3deg);
+  opacity: 1;
+  filter: none;
+  overflow: visible;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tree-rig {
+    transition:
+      transform 0.65s var(--ease-out-expo),
+      opacity 0.55s ease,
+      filter 0.55s ease;
+  }
+
+  /* Subtle 3D Spatial Lean Toward Hovered or Focused Corner Node */
+  body.landing-page #tree:has(.node-tech:hover, .node-tech:focus-visible) .tree-rig {
+    transform: rotateX(9deg) rotateY(-6.5deg);
+  }
+
+  body.landing-page #tree:has(.node-ieee:hover, .node-ieee:focus-visible) .tree-rig {
+    transform: rotateX(9deg) rotateY(2deg);
+  }
+
+  body.landing-page #tree:has(.node-achievements:hover, .node-achievements:focus-visible) .tree-rig {
+    transform: rotateX(4.5deg) rotateY(-6.5deg);
+  }
+
+  body.landing-page #tree:has(.node-personal:hover, .node-personal:focus-visible) .tree-rig {
+    transform: rotateX(4.5deg) rotateY(2deg);
+  }
+}
+
+/* Expand Central Tree Rig Outward Behind Active Universe (Persistent Tree) */
+/* 3 Stacked Pure-CSS 3D Depth Layers Inside .tree-rig */
+.tree-depth-layer,
+.tree-core-layer,
+.tree-ui-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.tree-depth-layer {
+  transform: translateZ(-30px);
+  pointer-events: none;
+}
+
+.tree-core-layer {
+  transform: translateZ(0px);
+  pointer-events: none;
+}
+
+.tree-ui-layer {
+  transform-style: preserve-3d;
+  transform: translateZ(45px);
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.tree-depth-svg,
+.tree-core-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  display: block;
+}
+
+/* Branch Groups, Split Roots & Pedestal Traces Inside Master Core SVG */
+.branch-group {
+  transform-origin: 700px 420px;
+  transition: filter 0.35s ease, opacity 0.35s ease, transform 0.35s var(--ease-out-expo);
+}
+
+.tree-roots-gold,
+.tree-roots-carbon,
+.pedestal-traces-gold,
+.pedestal-traces-red {
+  transition: filter 0.35s ease, opacity 0.35s ease;
+}
+
+.depth-halo {
+  transition: opacity 0.35s ease;
+}
+
+/* Pure-CSS :has() Branch Hover & Keyboard Focus Illumination */
+#tree:has(.node-tech:hover, .node-tech:focus-visible) .branch-tech {
+  filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.85));
+  transform: translateZ(12px);
+}
+
+#tree:has(.node-ieee:hover, .node-ieee:focus-visible) .branch-ieee {
+  filter: drop-shadow(0 0 14px rgba(245, 166, 35, 0.82)) drop-shadow(0 0 20px rgba(0, 98, 155, 0.88));
+  transform: translateZ(12px);
+}
+
+#tree:has(.node-achievements:hover, .node-achievements:focus-visible) .branch-achievements {
+  filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.88));
+  transform: translateZ(12px);
+}
+
+#tree:has(.node-achievements:hover, .node-achievements:focus-visible) .tree-roots-gold,
+#tree:has(.node-achievements:hover, .node-achievements:focus-visible) .pedestal-traces-gold {
+  filter: drop-shadow(0 0 10px rgba(255, 243, 196, 0.65));
+}
+
+#tree:has(.node-personal:hover, .node-personal:focus-visible) .branch-personal {
+  filter: drop-shadow(0 0 16px rgba(220, 0, 0, 0.9));
+  transform: translateZ(12px);
+}
+
+#tree:has(.node-personal:hover, .node-personal:focus-visible) .tree-roots-carbon,
+#tree:has(.node-personal:hover, .node-personal:focus-visible) .pedestal-traces-red {
+  filter: drop-shadow(0 0 10px rgba(255, 46, 46, 0.72));
+}
+
+/* Brighten Matching Relics & Quadrant Ambient Halos on Branch Hover or Focus */
+#tree:has(.node-tech:hover, .node-tech:focus-visible) .relic--tech,
+#tree:has(.node-ieee:hover, .node-ieee:focus-visible) .relic--ieee,
+#tree:has(.node-achievements:hover, .node-achievements:focus-visible) .relic--achievements,
+#tree:has(.node-personal:hover, .node-personal:focus-visible) .relic--personal {
+  opacity: 1;
+  filter: drop-shadow(0 0 12px var(--relic-glow, rgba(255, 255, 255, 0.5)));
+}
+
+#tree:has(.node-tech:hover, .node-tech:focus-visible) .depth-halo--tech,
+#tree:has(.node-ieee:hover, .node-ieee:focus-visible) .depth-halo--ieee,
+#tree:has(.node-achievements:hover, .node-achievements:focus-visible) .depth-halo--achieve,
+#tree:has(.node-personal:hover, .node-personal:focus-visible) .depth-halo--personal {
+  opacity: 1;
+  filter: brightness(1.35);
+}
+
+.depth-halo {
+  opacity: 0.85;
+  transition: opacity 0.35s ease, filter 0.35s ease;
+}
+
+/* Floating Thematic Micro-Relics on translateZ(45px) Layer (Below Clickable Cards) */
+.tree-relic {
+  position: absolute;
+  left: var(--rx, 50%);
+  top: var(--ry, 50%);
+  width: var(--rw, 48px);
+  z-index: 4;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0.92;
+  transition: opacity 0.3s ease, filter 0.3s ease;
+}
+
+.tree-relic svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.relic--tech {
+  --relic-glow: rgba(56, 189, 248, 0.6);
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.35));
+}
+
+.relic--ieee {
+  --relic-glow: rgba(245, 166, 35, 0.58);
+  filter: drop-shadow(0 0 8px rgba(0, 98, 155, 0.45));
+}
+
+.relic--achievements {
+  --relic-glow: rgba(212, 175, 55, 0.6);
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.35));
+}
+
+.relic--personal {
+  --relic-glow: rgba(220, 0, 0, 0.65);
+  filter: drop-shadow(0 0 8px rgba(220, 0, 0, 0.4));
+}
+
+/* Ambient Kinetic Life: Slow Diamond Pulse + Gentle Relic Float */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes diamond-pulse {
+    0%, 100% {
+      transform: rotate(45deg) scale(1);
+    }
+    50% {
+      transform: rotate(45deg) scale(1.14);
+    }
+  }
+
+  @keyframes relic-float {
+    0%, 100% {
+      translate: 0px -4px 0px;
+    }
+    50% {
+      translate: 0px 4px 0px;
+    }
+  }
+
+  body.landing-page .node-beacon-diamond {
+    animation: diamond-pulse 3.6s ease-in-out infinite;
+  }
+
+  body.landing-page .corner-node--ieee .node-beacon-diamond {
+    animation-delay: -0.9s;
+  }
+
+  body.landing-page .corner-node--achievements .node-beacon-diamond {
+    animation-delay: -1.8s;
+  }
+
+  body.landing-page .corner-node--personal .node-beacon-diamond {
+    animation-delay: -2.7s;
+  }
+
+  body.landing-page .tree-relic {
+    animation: relic-float var(--rdur, 5.5s) ease-in-out var(--rdelay, 0s) infinite;
+  }
+}
+
+/* ==========================================================================
+   4. 4 Glowing Interactive Corner Nodes (<a> Links on translateZ(45px) Layer)
+   Perspective-Compensated Coordinate Lock to Reference Branch Tips (1400 x 800):
+     Top-Left (Tech):         (274, 255) -> left: 20.4%;  top: 32.1%;
+     Top-Right (IEEE):        (1122, 244) -> right: 20.6%; top: 30.8%;
+     Bottom-Left (Achieve):   (312, 578) -> left: 23.0%;  top: 71.6%;
+     Bottom-Right (Personal): (1100, 578) -> right: 22.1%; top: 71.6%;
+   ========================================================================== */
+.corner-node {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.78rem;
+  cursor: pointer;
+  pointer-events: auto;
+  user-select: none;
+  color: inherit;
+  text-decoration: none;
+  transform-style: preserve-3d;
+  transform: translateY(-50%) translateZ(0px) rotateY(var(--node-ry, 0deg));
+  z-index: 6;
+}
+
+.corner-node:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .corner-node {
+    transition: transform 0.32s var(--ease-out-expo), opacity 0.3s ease;
+  }
+}
+
+/* Left Nodes: Diamond Anchored at Branch Tip, Plaque Faces & Extends Outward (Left) */
+.corner-node--left {
+  right: 78.9%;
+  left: auto;
+  margin-right: -11px;
+  margin-left: 0;
+  flex-direction: row-reverse;
+  text-align: right;
+  transform-origin: calc(100% - 11px) 50%;
+  --node-ry: -16deg;
+  --node-ry-hover: -10deg;
+}
+
+/* Right Nodes: Diamond Anchored at Branch Tip, Plaque Faces & Extends Outward (Right) */
+.corner-node--right {
+  left: 79.0%;
+  right: auto;
+  margin-left: -11px;
+  margin-right: 0;
+  flex-direction: row;
+  text-align: left;
+  transform-origin: 11px 50%;
+  --node-ry: 21deg;
+  --node-ry-hover: 15deg;
+}
+
+.corner-node--tech {
+  top: 32.7%;
+  --node-color: var(--node-tech);
+  --node-glow-tight: rgba(56, 189, 248, 0.85);
+  --node-glow-outer: rgba(56, 189, 248, 0.42);
+  --node-border: rgba(56, 189, 248, 0.72);
+  --node-border-hover: rgba(125, 211, 252, 0.98);
+  --node-halo: rgba(56, 189, 248, 0.24);
+  --node-halo-inset: rgba(56, 189, 248, 0.10);
+}
+
+.corner-node--ieee {
+  top: 31.6%;
+  --node-color: var(--node-ieee-gold);
+  --node-color-alt: var(--node-ieee-blue);
+  --node-glow-tight: rgba(245, 166, 35, 0.82);
+  --node-glow-outer: rgba(0, 98, 155, 0.68);
+  --node-border: rgba(56, 189, 248, 0.58);
+  --node-border-hover: rgba(245, 166, 35, 0.94);
+  --node-halo: rgba(0, 120, 190, 0.30);
+  --node-halo-inset: rgba(0, 98, 155, 0.14);
+}
+
+.corner-node--achievements {
+  right: 76.3%;
+  left: auto;
+  top: 71.8%;
+  --node-color: var(--node-achieve);
+  --node-glow-tight: rgba(212, 175, 55, 0.86);
+  --node-glow-outer: rgba(255, 243, 196, 0.42);
+  --node-border: rgba(212, 175, 55, 0.74);
+  --node-border-hover: rgba(255, 243, 196, 0.96);
+  --node-halo: rgba(212, 175, 55, 0.24);
+  --node-halo-inset: rgba(255, 243, 196, 0.09);
+}
+
+.corner-node--personal {
+  left: 77.5%;
+  right: auto;
+  top: 71.8%;
+  --node-color: var(--node-personal);
+  --node-glow-tight: rgba(220, 0, 0, 0.9);
+  --node-glow-outer: rgba(220, 0, 0, 0.45);
+  --node-border: rgba(220, 0, 0, 0.78);
+  --node-border-hover: rgba(255, 71, 71, 0.98);
+  --node-halo: rgba(220, 0, 0, 0.28);
+  --node-halo-inset: rgba(220, 0, 0, 0.11);
+}
+
+/* Matching Cross-Document View Transition Portal Names (Tree Nodes -> Subpage Header Badges) */
+@media (prefers-reduced-motion: no-preference) {
+  .corner-node--tech {
+    view-transition-name: portal-tech;
+  }
+
+  .corner-node--ieee {
+    view-transition-name: portal-ieee;
+  }
+
+  .corner-node--achievements {
+    view-transition-name: portal-achievements;
+  }
+
+  .corner-node--personal {
+    view-transition-name: portal-personal;
+  }
+}
+
+/* Crisp Geometric Glowing Diamond Connector Pin */
+.node-beacon {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+/* Horizontal Glowing Connector Bridge Linking Diamond Pin Into Card Border */
+.node-beacon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 1.5px;
+  transform: translateY(-50%);
+  background: var(--node-color);
+  box-shadow: 0 0 8px var(--node-glow-tight);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.corner-node--left .node-beacon::after {
+  right: calc(100% - 1px);
+  left: auto;
+}
+
+.corner-node--right .node-beacon::after {
+  left: calc(100% - 1px);
+  right: auto;
+}
+
+.node-beacon-diamond {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: var(--node-color);
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 0 12px var(--node-glow-tight),
+    0 0 26px var(--node-glow-outer);
+  transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s ease;
+}
+
+/* Dual IEEE Blue & Gold Beacon Facet */
+.corner-node--ieee .node-beacon-diamond {
+  background: linear-gradient(135deg, var(--node-ieee-blue) 45%, var(--node-ieee-gold) 55%);
+  box-shadow:
+    0 0 12px rgba(245, 166, 35, 0.72),
+    0 0 28px rgba(0, 98, 155, 0.75);
+}
+
+/* Warm Champagne Gold Achievements Beacon */
+.corner-node--achievements .node-beacon-diamond {
+  background: linear-gradient(135deg, #FFF3C4 22%, #D4AF37 78%);
+}
+
+.node-beacon::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 3px;
+  transform: rotate(45deg);
+  border: 1px solid color-mix(in srgb, var(--node-color) 62%, transparent);
+  opacity: 0.82;
+  transition: transform 0.3s var(--ease-out-expo), opacity 0.3s ease;
+}
+
+/* Translucent Dark Glass Node Card (blur(12px), Crisp 1px Colored Border + Colored Halo) */
+.node-plaque {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  padding: 0.64rem 0.98rem;
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(14, 19, 30, 0.84) 0%, rgba(8, 11, 18, 0.78) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--node-border);
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.68),
+    0 0 20px var(--node-halo),
+    inset 0 0 14px var(--node-halo-inset);
+  transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.node-code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-heading);
+  white-space: nowrap;
+}
+
+.node-meta-sub {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  color: #9CA3AF;
+  white-space: nowrap;
+}
+
+/* Hover & Keyboard Focus States (Pull Forward in 3D Space) */
+@media (prefers-reduced-motion: no-preference) {
+  .corner-node:hover,
+  .corner-node:focus-visible {
+    transform: translateY(-50%) translateZ(26px) rotateY(var(--node-ry-hover, 0deg)) scale(1.05);
+  }
+}
+
+.corner-node:hover .node-plaque,
+.corner-node:focus-visible .node-plaque {
+  border-color: var(--node-border-hover);
+  background: rgba(13, 16, 24, 0.95);
+  box-shadow:
+    0 16px 34px rgba(0, 0, 0, 0.72),
+    0 0 20px color-mix(in srgb, var(--node-color) 24%, transparent);
+}
+
+.corner-node:hover .node-beacon-diamond,
+.corner-node:focus-visible .node-beacon-diamond {
+  box-shadow:
+    0 0 18px var(--node-glow-tight),
+    0 0 38px var(--node-glow-outer);
+}
+
+.corner-node:hover .node-beacon::before,
+.corner-node:focus-visible .node-beacon::before {
+  transform: rotate(45deg) scale(1.22);
+  opacity: 1;
+}
+
+/* Keyboard Focus Ring on Active Corner Node Plaque */
+.corner-node:focus-visible .node-plaque {
+  outline: 2px solid var(--node-color);
+  outline-offset: 3px;
+}
+
+/* ==========================================================================
+   6. Responsive Scaling for 3D Kinetic Tree Stage & Corner Nodes
+      - Tablet (768px..1120px): Keep all 4 diamonds locked to SVG branch tips
+        with compact outward-extending 3D-angled cards fitting cleanly in view.
+      - Phone (<=767px): Full-width zoomed 3D tree + all 22 relics above a
+        zero-overlap 2x2 glowing portal button deck directly beneath pedestal.
+   ========================================================================== */
+@media (max-width: 1120px) and (min-width: 768px) {
+  #tree {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .tree-rig {
+    flex-shrink: 0;
+    width: min(1020px, 91vw, calc(78dvh * 1.75));
+    transform: rotateX(5deg) rotateY(-2deg);
+  }
+
+  .tree-relic {
+    width: calc(var(--rw, 48px) * 0.82);
+  }
+
+  .corner-node {
+    gap: 0.52rem;
+  }
+
+  .corner-node--left {
+    margin-right: -9px;
+    transform-origin: calc(100% - 9px) 50%;
+    --node-ry: -15deg;
+    --node-ry-hover: -9deg;
+  }
+
+  .corner-node--right {
+    margin-left: -9px;
+    transform-origin: 9px 50%;
+    --node-ry: 19deg;
+    --node-ry-hover: 13deg;
+  }
+
+  .node-beacon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .node-beacon-diamond {
+    width: 12px;
+    height: 12px;
+  }
+
+  .node-beacon::after {
+    width: 10px;
+  }
+
+  .node-plaque {
+    width: max-content;
+    max-width: clamp(148px, 19.5vw, 208px);
+    padding: 0.44rem 0.64rem;
+  }
+
+  .node-code {
+    font-size: clamp(0.58rem, 0.85vw, 0.68rem);
+    letter-spacing: 0.04em;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  .node-meta-sub {
+    font-size: clamp(0.56rem, 0.8vw, 0.64rem);
+    white-space: normal;
+    line-height: 1.28;
+  }
+}
+
+@media (max-width: 767px) {
+  #tree {
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 1.15rem 0.85rem 4.85rem;
+    overflow-x: clip;
+  }
+
+  .stage-hud {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 100%;
+    padding-inline: 0.5rem;
+  }
+
+  .stage-title {
+    font-size: 0.88rem;
+    letter-spacing: 0.16em;
+  }
+
+  .stage-subtitle {
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+    line-height: 1.45;
+  }
+
+  .stage-kbd-hint {
+    display: none;
+  }
+
+  /* Zoom tree SVG to trim empty side margins -> ~55-65% larger on phone */
+  .tree-rig {
+    flex-shrink: 0;
+    width: min(142vw, 560px);
+    aspect-ratio: 1400 / 800;
+    transform: none;
+    margin-bottom: 144px;
+  }
+
+  .tree-relic {
+    width: calc(var(--rw, 48px) * 0.68);
+  }
+
+  /* Zero-overlap 2x2 glowing portal button deck directly below gear pedestal */
+  .corner-node {
+    width: min(44.8vw, 222px);
+    gap: 0.42rem;
+    margin: 0 !important;
+    flex-direction: row !important;
+    text-align: left !important;
+    transform: none !important;
+  }
+
+  .corner-node--tech {
+    top: 101%;
+    left: calc(50% - min(46.5vw, 232px));
+    right: auto;
+  }
+
+  .corner-node--ieee {
+    top: 101%;
+    right: calc(50% - min(46.5vw, 232px));
+    left: auto;
+  }
+
+  .corner-node--achievements {
+    top: calc(101% + 66px);
+    left: calc(50% - min(46.5vw, 232px));
+    right: auto;
+  }
+
+  .corner-node--personal {
+    top: calc(101% + 66px);
+    right: calc(50% - min(46.5vw, 232px));
+    left: auto;
+  }
+
+  .node-beacon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .node-beacon-diamond {
+    width: 10px;
+    height: 10px;
+  }
+
+  .corner-node--left .node-beacon::after,
+  .corner-node--right .node-beacon::after {
+    left: calc(100% - 1px);
+    right: auto;
+    width: 7px;
+  }
+
+  .node-plaque {
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+    min-height: 54px;
+    justify-content: center;
+    padding: 0.42rem 0.54rem;
+  }
+
+  .node-code {
+    font-size: 0.6rem;
+    line-height: 1.28;
+    letter-spacing: 0.04em;
+    white-space: normal;
+  }
+
+  .node-meta-sub {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .node-plaque {
+    padding: 0.36rem 0.44rem;
+  }
+
+  .node-code {
+    font-size: 0.56rem;
+  }
+}
+
+/* ==========================================================================
+   7. Prefers Reduced Motion Safeguard
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .tree-rig,
+  .branch-group,
+  .tree-relic,
+  .corner-node,
+  .node-beacon-diamond,
+  .node-beacon::before,
+  .node-plaque,
+  .stage-hud,
+  .stage-kbd-hint {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .tree-rig {
+    transform: none;
+  }
+
+  .corner-node,
+  .corner-node:hover,
+  .corner-node:focus-visible {
+    transform: translateY(-50%) !important;
+  }
+
+  .tree-relic {
+    translate: none !important;
+  }
+}
