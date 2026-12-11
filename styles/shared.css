@@ -414,9 +414,11 @@ body.universe-page .universe-backdrop {
   filter: blur(0.5px) drop-shadow(0 0 10px var(--icon-glow, transparent));
 }
 
-.drift-icon svg {
+.drift-icon svg,
+.drift-icon img {
   width: 100%;
   height: 100%;
+  object-fit: contain;
   display: block;
 }
 
@@ -504,6 +506,8 @@ body.universe-page .universe-backdrop {
 .branch-panel .float-card:nth-child(4) { --explode-delay: 0.32s; --float-dur: 6.8s; }
 .branch-panel .float-card:nth-child(5) { --explode-delay: 0.40s; --float-dur: 5.6s; }
 .branch-panel .float-card:nth-child(6) { --explode-delay: 0.48s; --float-dur: 6.5s; }
+.branch-panel .float-card:nth-child(7) { --explode-delay: 0.54s; --float-dur: 6.0s; }
+.branch-panel .float-card:nth-child(8) { --explode-delay: 0.60s; --float-dur: 5.9s; }
 
 @media (prefers-reduced-motion: no-preference) {
   @keyframes fragment-emerge {

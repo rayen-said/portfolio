@@ -243,6 +243,41 @@ body.universe-tech::-webkit-scrollbar-thumb:hover {
   }
 }
 
+#panel-tech .panel-header {
+  max-width: 100%;
+}
+
+.tech-interests-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1.1rem;
+}
+
+.tech-interest-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.62rem;
+  border-radius: 6px;
+  background: rgba(22, 27, 34, 0.9);
+  border: 1px solid #30363D;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #C9D1D9;
+}
+
+.tech-interest-tag::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--tech-accent-cyan);
+  flex-shrink: 0;
+}
+
 .tech-projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
@@ -460,10 +495,18 @@ body.universe-tech::-webkit-scrollbar-thumb:hover {
 }
 
 .lang-dot--cpp { --lang-color: #F34B7D; }
+.lang-dot--c   { --lang-color: #79C0FF; }
 .lang-dot--ts  { --lang-color: #3178C6; }
 .lang-dot--py  { --lang-color: #3572A5; }
 .lang-dot--rs  { --lang-color: #DEA584; }
 .lang-dot--go  { --lang-color: #00ADD8; }
+
+.terminal-links {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
 
 .github-repo-link {
   display: inline-flex;
@@ -500,6 +543,12 @@ body.universe-tech::-webkit-scrollbar-thumb:hover {
 @media (max-width: 640px) {
   .terminal-titlebar {
     padding: 12px 18px;
+    flex-wrap: wrap;
+    row-gap: 0.45rem;
+  }
+
+  .terminal-status {
+    font-size: 0.58rem;
   }
 
   .terminal-body {
@@ -595,11 +644,144 @@ body.universe-ieee::-webkit-scrollbar-thumb:hover {
   border: 0;
 }
 
+#panel-ieee .panel-header {
+  max-width: 100%;
+}
+
+.ieee-verify-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.15rem;
+}
+
+.ieee-verify-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.42rem 0.82rem;
+  border-radius: 999px;
+  background: rgba(0, 24, 44, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.36);
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #F3F8FD;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease;
+}
+
+.ieee-verify-link:hover,
+.ieee-verify-link:focus-visible {
+  background: rgba(245, 166, 35, 0.2);
+  border-color: var(--ieee-gold);
+  color: #FEF08A;
+}
+
 .ieee-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
   gap: 24px;
   align-items: start;
+}
+
+.ieee-card--full {
+  grid-column: 1 / -1;
+}
+
+.ieee-summary-text--flush {
+  margin-bottom: 0;
+}
+
+.ieee-drawer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.ieee-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.36rem 0.72rem;
+  border-radius: 6px;
+  background: rgba(0, 98, 155, 0.3);
+  border: 1px solid rgba(245, 166, 35, 0.42);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #FEF08A;
+  text-decoration: none;
+  transition: background-color var(--duration-fast) ease, border-color var(--duration-fast) ease;
+}
+
+.ieee-inline-link:hover,
+.ieee-inline-link:focus-visible {
+  background: rgba(245, 166, 35, 0.24);
+  border-color: #FEF08A;
+}
+
+.ieee-roster-groups {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: 0.9rem;
+}
+
+.ieee-roster-group {
+  padding: 0.95rem 1.05rem;
+  border-radius: 8px;
+  background: rgba(0, 22, 42, 0.56);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.ieee-roster-heading {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ieee-gold);
+  margin-bottom: 0.65rem;
+}
+
+.ieee-roster-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.ieee-roster-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.26rem 0.64rem;
+  border-radius: 999px;
+  background: rgba(0, 42, 72, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 500;
+  color: #E2F1FA;
+}
+
+.ieee-roster-badge--society {
+  border-color: rgba(56, 189, 248, 0.52);
+  background: rgba(0, 98, 155, 0.36);
+}
+
+.ieee-roster-badge--council {
+  border-color: rgba(245, 166, 35, 0.45);
+  background: rgba(245, 166, 35, 0.12);
+  color: #FEF3C7;
+}
+
+.ieee-roster-badge--affinity {
+  border-color: rgba(125, 211, 252, 0.48);
+  background: rgba(14, 116, 144, 0.28);
 }
 
 /* Translucent Deep-Blue Glass IEEE Card */
@@ -1440,6 +1622,30 @@ body.universe-achievements::-webkit-scrollbar-thumb:hover,
   color: #D4AF37;
 }
 
+.achieve-verify-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  margin-top: 0.2rem;
+  padding: 0.46rem 0.92rem;
+  border-radius: 4px;
+  background: #FAF8F5;
+  border: 1px solid #D4AF37;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--achieve-ink);
+  text-decoration: none;
+  transition: background-color var(--duration-fast) ease, color var(--duration-fast) ease, border-color var(--duration-fast) ease;
+}
+
+.achieve-verify-link:hover,
+.achieve-verify-link:focus-visible {
+  background: #D4AF37;
+  border-color: #B59124;
+  color: #FFFFFF;
+}
+
 .achieve-modal-footer {
   display: flex;
   align-items: center;
@@ -1557,6 +1763,36 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
 
 .personal-span-stage {
   grid-column: 1 / -1;
+}
+
+/* Key Marking Points 4-Column Horizontal Strip */
+.marking-strip-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.marking-strip-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.85rem 0.95rem;
+  border-radius: 8px;
+  background: rgba(10, 8, 10, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 2px solid var(--personal-warm);
+}
+
+.marking-strip-item strong {
+  color: #F8FAFC;
+  font-weight: 600;
+}
+
+.football-easter-eggs--flush {
+  padding-top: 0;
+  border-top: 0;
 }
 
 /* High-Contrast Carbon-Dark Glass Studio Card (overflow: visible for tooltips) */
@@ -1854,6 +2090,10 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   gap: 1.15rem;
 }
 
+.painting-gallery--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .framed-artwork {
   display: flex;
   flex-direction: column;
@@ -1880,15 +2120,20 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
 }
 
 .picture-aperture {
+  position: relative;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
   border: 1px solid #B7A489;
   box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.28);
+  background: #1C1815;
 }
 
-.picture-aperture img {
+.picture-aperture > img,
+.picture-aperture > .canvas-fallback-art {
   width: 100%;
-  height: auto;
+  height: 100%;
   display: block;
+  object-fit: cover;
 }
 
 .artwork-placard {
@@ -2331,26 +2576,27 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   padding: 0.8rem 0.85rem;
 }
 
-.fcb-crest-3d {
-  width: 36px;
-  height: 40px;
+.club-crest-img {
+  width: 48px;
+  height: 48px;
   flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  clip-path: polygon(0 0, 100% 0, 100% 66%, 50% 100%, 0 66%);
-  background: linear-gradient(135deg, var(--fcb-blue) 50%, var(--fcb-garnet) 50%);
-  border: 2px solid var(--fcb-gold);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  font-weight: 700;
-  color: #FFFDF0;
-  transition: transform 0.35s var(--ease-out-expo);
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
+  transition: transform 0.35s var(--ease-out-expo), filter 0.25s ease;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .club-badge--fcb:hover .fcb-crest-3d,
   .club-badge--fcb:focus-visible .fcb-crest-3d {
-    transform: perspective(400px) rotateY(16deg) scale(1.06);
+    transform: perspective(400px) rotateY(16deg) scale(1.08);
+    filter: drop-shadow(0 6px 14px rgba(237, 187, 0, 0.35));
+  }
+
+  .club-badge--ca:hover .ca-crest,
+  .club-badge--ca:focus-visible .ca-crest {
+    transform: perspective(400px) rotateY(-16deg) scale(1.08);
+    filter: drop-shadow(0 6px 14px rgba(227, 6, 19, 0.42));
   }
 }
 
@@ -2431,22 +2677,6 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   border-bottom: 2px solid var(--ca-red);
 }
 
-.ca-crest {
-  width: 36px;
-  height: 36px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(135deg, var(--ca-red) 50%, var(--ca-white) 50%);
-  border: 2px solid var(--ca-white);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 800;
-  color: #111113;
-  text-shadow: 0 0 6px #FFFFFF;
-}
-
 .ca-caption {
   padding: 0 0.85rem 0.78rem;
   font-family: var(--font-serif);
@@ -2505,10 +2735,16 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
 }
 
 .vinyl-slot {
-  position: relative;
-  padding-right: 3.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
   cursor: pointer;
   border-radius: 6px;
+}
+
+.vinyl-jacket {
+  position: relative;
+  padding-right: 3.1rem;
 }
 
 .vinyl-disc {
@@ -2583,13 +2819,29 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   width: 100%;
   border-radius: 6px;
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+  padding: 0;
+  background: #0B0B0E;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.52);
   transition: transform 0.4s var(--ease-out-expo);
+}
+
+.vinyl-sleeve::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, transparent 38%);
+  pointer-events: none;
+}
+
+.sleeve-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -2600,40 +2852,29 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   }
 }
 
-.sleeve-top {
-  position: relative;
-  z-index: 2;
+.vinyl-meta {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.4rem;
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.sleeve-title-block {
-  position: relative;
-  z-index: 2;
+  flex-direction: column;
+  gap: 0.16rem;
+  padding-right: 1rem;
 }
 
 .sleeve-artist {
   display: block;
   font-family: var(--font-display);
-  font-size: 1.18rem;
+  font-size: 0.96rem;
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.18;
+  color: #F3F4F6;
 }
 
 .sleeve-era {
   display: block;
-  margin-top: 0.2rem;
   font-family: var(--font-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.06em;
-  opacity: 0.86;
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  line-height: 1.38;
+  color: #D1C4C5;
 }
 
 .sleeve-reveal {
@@ -2643,12 +2884,18 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  gap: 0.32rem;
-  padding: 1rem;
-  background: rgba(10, 10, 12, 0.92);
+  gap: 0.26rem;
+  padding: 0.95rem;
+  background: linear-gradient(
+    to top,
+    rgba(8, 8, 12, 0.95) 0%,
+    rgba(8, 8, 12, 0.82) 50%,
+    rgba(8, 8, 12, 0.16) 82%,
+    transparent 100%
+  );
   color: #F3F4F6;
   opacity: 0;
-  transform: translateY(12px);
+  transform: translateY(10px);
   transition: opacity 0.25s ease, transform 0.3s var(--ease-out-expo);
 }
 
@@ -2670,140 +2917,40 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
 
 .reveal-track {
   font-family: var(--font-display);
-  font-size: 0.98rem;
+  font-size: 0.95rem;
   font-weight: 700;
   color: #FFFFFF;
 }
 
 .reveal-lyric {
-  font-size: 0.74rem;
-  line-height: 1.42;
-  color: #9CA3AF;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: #D1D5DB;
 }
 
-/* --- 6 Artist Sleeves --- */
-
-/* 1. Tame Impala */
+/* --- 6 Album-Matched Spinning Vinyl Center Labels --- */
 .vinyl-slot--tame {
-  --vinyl-label-color: var(--music-tame-magenta);
+  --vinyl-label-color: #D946EF;
 }
 
-.sleeve--tame {
-  color: #F3F4F6;
-  background:
-    radial-gradient(circle at 68% 36%, #E5E7EB 0%, #6B7280 12%, #1F2937 24%, transparent 25%),
-    repeating-linear-gradient(
-      -26deg,
-      rgba(109, 40, 217, 0.55) 0px,
-      rgba(190, 24, 93, 0.5) 7px,
-      rgba(217, 119, 6, 0.45) 14px,
-      rgba(15, 16, 22, 0.96) 22px
-    ),
-    #14131A;
-}
-
-/* 2. Travis Scott / Cactus Jack */
-.vinyl-slot--travis {
-  --vinyl-label-color: var(--music-cactus-sand);
-}
-
-.sleeve--travis {
-  color: #F5EFE6;
-  background:
-    repeating-linear-gradient(
-      0deg,
-      rgba(255, 255, 255, 0.025) 0 2px,
-      transparent 2px 6px
-    ),
-    linear-gradient(155deg, var(--music-cactus-brown) 0%, #261D15 58%, var(--music-cactus-olive) 100%);
-}
-
-.cactus-stamp {
-  align-self: flex-start;
-  padding: 0.22rem 0.5rem;
-  border: 1px dashed var(--music-cactus-sand);
-  transform: rotate(-3deg);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: var(--music-cactus-sand);
-}
-
-/* 3. KTYB */
 .vinyl-slot--ktyb {
-  --vinyl-label-color: var(--music-ktyb-red);
+  --vinyl-label-color: #2563EB;
 }
 
-.sleeve--ktyb {
-  color: #FAFAFA;
-  background:
-    linear-gradient(135deg, transparent 60%, rgba(220, 38, 38, 0.85) 60.2%, rgba(220, 38, 38, 0.85) 65%, transparent 65.2%),
-    var(--music-ktyb-ink);
-  border-color: rgba(220, 38, 38, 0.42);
-}
-
-.ktyb-cassette-reels {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.32rem 0.6rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.03);
-  width: fit-content;
-}
-
-.reel-hub {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  border: 2px dashed var(--music-ktyb-red);
-}
-
-/* 4. The Alchemist */
 .vinyl-slot--alchemist {
-  --vinyl-label-color: var(--music-alchemist-kraft);
+  --vinyl-label-color: #9333EA;
 }
 
-.sleeve--alchemist {
-  color: var(--music-alchemist-wax);
-  background:
-    radial-gradient(circle at 50% 48%, var(--music-alchemist-wax) 0 18%, transparent 18.5%),
-    radial-gradient(circle at 50% 48%, transparent 0 21%, rgba(31, 27, 24, 0.28) 21.2% 23%, transparent 23.2%),
-    repeating-linear-gradient(90deg, rgba(31, 27, 24, 0.04) 0 3px, transparent 3px 9px),
-    var(--music-alchemist-kraft);
+.vinyl-slot--travis {
+  --vinyl-label-color: #D97706;
 }
 
-/* 5. Kanye West */
 .vinyl-slot--kanye {
-  --vinyl-label-color: var(--music-ye-orange);
+  --vinyl-label-color: #EF4444;
 }
 
-.sleeve--kanye {
-  color: #18181B;
-  background: linear-gradient(180deg, var(--music-ye-ultralight) 0 64%, var(--music-ye-orange) 64% 100%);
-}
-
-.sleeve--kanye .sleeve-title-block {
-  color: #111113;
-}
-
-/* 6. Kendrick Lamar */
 .vinyl-slot--kendrick {
-  --vinyl-label-color: var(--music-kendrick-crimson);
-}
-
-.sleeve--kendrick {
-  color: var(--music-kendrick-mono);
-  background: #0F0F12;
-  border-top: 4px solid var(--music-kendrick-crimson);
-}
-
-.sleeve--kendrick .sleeve-artist {
-  font-family: var(--font-serif);
-  font-size: 1.36rem;
-  letter-spacing: 0.02em;
-  color: #EF4444;
+  --vinyl-label-color: #E4E4E7;
 }
 
 /* ==========================================================================
@@ -2811,6 +2958,10 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
    ========================================================================== */
 @media (max-width: 980px) {
   .vinyl-crate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .marking-strip-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -2821,7 +2972,16 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   }
 }
 
+@media (max-width: 680px) {
+  .painting-gallery--three {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 640px) {
+  .marking-strip-grid {
+    grid-template-columns: 1fr;
+  }
   .studio-card,
   .f1-gantry,
   .vinyl-crate-panel {
@@ -2871,6 +3031,9 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
     max-width: 270px;
     width: 100%;
     margin-inline: auto;
+  }
+
+  .vinyl-jacket {
     padding-right: 2.35rem;
   }
 
@@ -2899,7 +3062,7 @@ body.universe-personal::-webkit-scrollbar-thumb:hover {
   .vinyl-sleeve,
   .sleeve-reveal,
   .fcb-tooltip,
-  .fcb-crest-3d,
+  .club-crest-img,
   .picture-frame {
     transition-duration: 0.01ms !important;
   }

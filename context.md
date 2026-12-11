@@ -2,7 +2,7 @@
 
 > **Architecture:** 100% Pure HTML5, CSS3 & Inline/Vector SVG (**0% JavaScript**)  
 > **Type:** Spatial 3D Multi-Page Portfolio with Cross-Document View Transitions  
-> **Owner:** Mohamed Rayen Said — Software & Embedded Systems Engineer, Startup COO & Co-Founder, IEEE Student Leadership  
+> **Owner:** Mohamed Rayen Said — Business Computing student at ISIMM (Monastir), Co-Founder of AMR Solutions (Agritech AIoT), Fullstack & AI Systems builder, and IEEE IAS-PES (IA34/PE31) Advisor  
 > **Local Dev Server:** Serve over HTTP (e.g., VS Code Live Server at `http://127.0.0.1:5500`) so Cross-Document View Transitions run under same-origin HTTP rules.
 
 ---
@@ -21,6 +21,9 @@ Projet_Web/
 │   ├── landing.css             # Landing #05070A grid & obsidian scrollbar, Hero intro, 3-layer TCG holo card, scroll-driven flying relics, 3D #tree stage
 │   └── universes.css           # Scoped html/body theme backgrounds & scrollbars, portal header badges, branch tendril colors, and all 4 universe component styles
 ├── assets/
+│   ├── album covers/           # 6 real .webp album covers for personal.html 3D vinyl crate (Currents, Shams w 9amar, Alfredo 2, Astroworld, Yeezus, TPAB)
+│   ├── barcelona logo.webp     # Official FC Barcelona transparent RGBA crest (3000×3000 WebP — used in index.html #tree & personal.html)
+│   ├── Club Africain.webp      # Official Club Africain transparent RGBA crest (3000×3000 WebP — used in index.html #tree & personal.html)
 │   ├── profile-pic.webp        # Foreground transparent portrait cutout (1752×2336 RGBA WebP, copied from root profile_pic.webp)
 │   ├── holo-dev-symbols.svg    # Pure-vector dev symbol mask (</>, {}, =>, >_, [], #, //, ++, !==, ===, ::, λ, ;) for Layer 1 symbol-only holofoil
 │   ├── tree-mark.svg           # Site favicon mark
@@ -52,12 +55,12 @@ Projet_Web/
 
 ### B. Hero Intro, Sticky Scroll Fly-Through & 3-Layer TCG Holographic Profile Card (`index.html` + `styles/landing.css`)
 - **Sticky Scroll-Driven Fly-Through:** `240vh` `.hero-scroll-track` (`view-timeline-name: --hero-transition`) holding a `100dvh` `.hero-sticky-stage`. Scrolling zooms out `.hero-grid` while 8 inline-SVG flying tree relics swoop past in 3D space toward `#tree`.
-- **Native HTML Contact Popover (`#hero-contact-popover`):** Triggered cleanly via `popovertarget="hero-contact-popover"` with Top-Layer blurred backdrop and native `ESC` / click-outside dismissal.
+- **Native HTML Contact Popover (`#contact-popover`):** Triggered cleanly via `popovertarget="contact-popover"` with Top-Layer blurred backdrop and native `ESC` / click-outside dismissal, listing GitHub (`github.com/rayen-said`), IEEE Collabratec (`MohamedrayenSaid956843`), AMR Solutions (`www.amrsolutions.tech`), Email, and LinkedIn.
 - **3-Layer 3D Profile Card (Zero JS, 5×5 `:has()` 25-Zone Sensor Matrix):**
   - Uses registered `@property` variables (`--shift-x`, `--shift-y`, `--glare-x`, `--glare-y`, `--foil-x`, `--foil-y`, `--sparkle-x`, `--sparkle-y`, `--holo-angle`) for smooth 60fps CSS transitions across 25 pointer zones (`data-r="1..5"`, `data-c="1..5"`) plus a subtle idle shimmer when unhovered.
   - **Layer 1 — Background (`.holo-layer--bg`):** Matte dark obsidian plate (`#060910`) counter-shifting at `-0.5×` parallax. A multi-pass **Pokémon Cosmos × Yu-Gi-Oh! Prismatic Secret-Rare holofoil** (`45°/-45°` sparkling micro-facet lattice, counter-parallax sunpillar light beams, rotating `--holo-angle` tight multi-cycle diffraction spectrum, and winking 4-point starlight sparkles) is **masked strictly to the developer symbols alone** via `assets/holo-dev-symbols.svg` (`</>`, `{ }`, `=>`, `>_`, `[ ]`, `#`, `//`, `++`, `!==`, `===`, `::`, `λ`, `;`). Zero foil glow leaks onto the matte dark card stock around the symbols.
   - **Layer 2 — Middle (`.holo-layer--glass`):** Standalone floating transparent frosted-glass slab (`top: 10%; bottom: 10%; left: 7.5%; right: 7.5%; border-radius: 16px;`) moving independently at `+0.32×` parallax, with directional specular glass bevel borders, neutral white reflection sheen, inner hairline rim, and deep drop-shadow. Uses a 1:1 coordinate-locked local-space frosted refraction pass (`.holo-glass-refraction` with `filter: blur(4.8px)` and `-0.82×` counter-shift so `0.32 - 0.82 = -0.50` locks to Layer 1) to guarantee **100% uniform frosted glass blur across the entire pane at every 3D tilt angle** without Blink/Skia's 3D `backdrop-filter` clipping bug.
-  - **Layer 3 — Foreground (`.holo-layer--fg`):** Separated on the front parallax plane (`+1.0×` shift, `z-index: 4`) carrying your transparent cutout photo (`assets/profile-pic.webp`) completely untouched by both glassmorphism and holographic foil. Anchored at the bottom of the photo by an opaque dark 2-row nameplate (`Mohamed Rayen Said`, `Contact` button, and untruncated `COO & Co-Founder • Full-Stack & AIoT`) pinned flush to the glass/photo horizontal inset (`left: 7.5%; right: 7.5%;` = exact `85%` card width) across desktop, tablet, landscape, and phone viewports.
+  - **Layer 3 — Foreground (`.holo-layer--fg`):** Separated on the front parallax plane (`+1.0×` shift, `z-index: 4`) carrying your transparent cutout photo (`assets/profile-pic.webp`) completely untouched by both glassmorphism and holographic foil. Anchored at the bottom of the photo by an opaque dark 3-row nameplate (`@rayen-said` + pulsing green `Open to Build` indicator, `Mohamed Rayen Said` + `Contact` button, and `Business Computing · AI & Fullstack Builder`) pinned flush to the glass/photo horizontal inset (`left: 7.5%; right: 7.5%;` = exact `85%` card width) across desktop, tablet, landscape, and phone viewports.
 
 ### C. Multi-Page Architecture & Zero-JS Cross-Document View Transitions (`styles/shared.css` + all 5 HTML pages)
 - Removed the legacy single-page `<input type="radio">` (`#view-tree`, `#view-tech`, etc.) state machine and `<form id="app-view-form">`.
@@ -121,27 +124,25 @@ Projet_Web/
 
 ---
 
-## 5. Needed Work (Personalization, Content & Pre-Launch Roadmap)
+## 5. Needed Work (Remaining User-Fillable Placeholders & Deployment Prep)
 
-### High Priority — Replace Placeholder Content with Real Data
-1. **Contact Channels (`index.html`, `#hero-contact-popover` around lines 1451–1475):**
-   - Replace `rayen.said@example.com` (`mailto:rayen.said@example.com`) with your real email address.
-   - Verify/update the GitHub (`https://github.com/rayensaid`) and LinkedIn (`https://linkedin.com/in/rayensaid`) URLs, and optionally add a direct downloadable CV / Resume PDF link.
-2. **Real Projects & Repositories (`tech.html`):**
-   - Replace the 6 placeholder `https://github.com/portfolio-tree/...` repository links, sample project descriptions, tech tags, and latency/uptime stats with your real full-stack, AIoT, embedded, and startup projects.
-3. **Real IEEE Photos & Volunteering Milestones (`ieee.html` + `assets/ieee-photo-*.svg`):**
-   - Replace the 4 placeholder SVG illustrations (`assets/ieee-photo-leadership.svg`, `ieee-photo-ieeeday.svg`, `ieee-photo-workshops.svg`, `ieee-photo-congress.svg`) with optimized real `.webp` event photos, and update role dates/metrics to match your exact Student Branch & Region 8 track record.
-4. **Real Achievements & Verified Dossiers (`achievements.html`, `#achieve-modal-1`..`4`):**
-   - Populate the 4 museum-plaque cards and their native `[popover]` inspection dossiers with your real hackathon awards, IEEE honors, certifications, and academic distinctions (with optional certificate verification links).
-5. **Spotify Playlist URL (All 5 HTML files):**
-   - Search for `<!-- REPLACE_WITH_YOUR_SPOTIFY_PLAYLIST_URL -->` in `index.html`, `tech.html`, `ieee.html`, `achievements.html`, and `personal.html` and swap the placeholder embed URL (`37i9dQZF1DX0XUsuxWHRQd`) for your curated Spotify playlist embed URL.
-6. **Personal Artwork Scans (`personal.html` + `assets/art-*.svg`):**
-   - Optionally replace `assets/art-mediterranean-dusk.svg` and `assets/art-circuit-study.svg` with optimized `.webp` photos/scans of your own paintings or studio sketches, and customize the 6 vinyl crate records/tracks if desired.
+All real personal, technical, IEEE, achievement, and personal-studio content from `portfolio_content_update.md` has been applied across all 5 HTML pages (including SEO disambiguation `<title>`/`<meta name="description">` tags and strict privacy hygiene with zero street address or phone number). Only these explicit user-fillable placeholders remain:
+
+### High Priority — Owner-Specific Links & Media Slots
+1. **Email & LinkedIn Placeholders (`index.html`, `#contact-popover`):**
+   - Replace `[REPLACE_WITH_YOUR_EMAIL]` (`mailto:[REPLACE_WITH_YOUR_EMAIL]`) with your real email address.
+   - Replace `[REPLACE_WITH_YOUR_LINKEDIN_URL]` with your real LinkedIn profile URL.
+2. **Exact GitHub Repo URLs (`tech.html`, Cards 3 & 4):**
+   - Search for `<!-- REPLACE_WITH_EXACT_REPO_URL -->` in `tech.html` and swap `https://github.com/rayen-said?tab=repositories` for the direct repository links of **Quantized YOLOv8n Robotic Deterrent** and **Dual-Mode HTTP & WebSocket Server**.
+3. **Spotify Playlist Embed URL (All 5 HTML files):**
+   - Search for `<!-- REPLACE_WITH_YOUR_SPOTIFY_PLAYLIST_EMBED_URL -->` in `index.html`, `tech.html`, `ieee.html`, `achievements.html`, and `personal.html` and swap the placeholder embed URL for your curated Spotify playlist embed URL.
+4. **Original Painting Photos (`personal.html`, Painting Mini-Gallery):**
+   - Add `assets/painting-1.jpg`, `assets/painting-2.jpg`, and `assets/painting-3.jpg` and uncomment the pre-styled `<img>` tags inside the 3 matted picture frames (`Canvas Studies`, `Color & Contrast`, `Studio Sketches`) whenever ready (clean SVG canvas fallback artwork renders in the meantime with zero 404s).
 
 ### Medium Priority — Polish & Deployment Prep
-7. **Social & SEO Meta Tags (All 5 HTML pages):**
+5. **Social & OpenGraph Tags (All 5 HTML pages):**
    - Add OpenGraph (`og:title`, `og:description`, `og:image`, `og:url`) and Twitter Card metadata plus a social preview banner image before sharing the live link.
-8. **Cross-Device & Browser QA:**
+6. **Cross-Device & Browser QA:**
    - Verify touch interaction on physical iOS Safari and Android Chrome (mobile stacking of the 3-layer hero card, tap-to-focus on F1 gantry / vinyl crate / 3D driver flip cards, and graceful non-VT fallback in Firefox/older Safari).
-9. **Deployment Directory Hygiene:**
+7. **Deployment Directory Hygiene:**
    - Before deploying publicly (GitHub Pages, Netlify, Vercel, or Cloudflare Pages), move or exclude planning/reference files (`tree-reference.jpeg`, root duplicate `profile_pic.webp`, `prompt.md`, `*_specification.md`, `context.md`) from the production bundle if you don't want them publicly accessible at the web root.
