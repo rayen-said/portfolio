@@ -1,6 +1,6 @@
 # Mohamed Rayen Said - Living Portfolio
 
-A multi-page, spatial portfolio for Mohamed Rayen Said: Business Computing student at ISIMM Monastir, co-founder of AMR Solutions, fullstack and AI systems builder, and IEEE IAS-PES leader.
+A multi-page, spatial portfolio for Mohamed Rayen Said: Business Computing student at ESSAT Gabes, co-founder of AMR Solutions, fullstack and AI systems builder, and IEEE IAS-PES leader.
 
 The site uses a 3D architectural portfolio tree as its main navigation and moves through five themed experiences.
 
